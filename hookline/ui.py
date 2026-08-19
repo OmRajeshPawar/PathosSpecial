@@ -5,6 +5,8 @@ designed success state, not an error."""
 
 from __future__ import annotations
 
+import html as _html
+
 import gradio as gr
 
 from . import config
@@ -70,6 +72,16 @@ CUSTOM_CSS = """
 """
 
 
+def _e(value) -> str:
+    """Escape untrusted text before it ever reaches gr.HTML(). Article
+    titles, URLs, pitch text, and quoted segments all originate from public
+    RSS feeds -- untrusted input per SPEC.md's own threat model -- so every
+    one of them must be escaped here, not just the LLM-facing prompt layer.
+    Without this, a hostile article (e.g. a title containing
+    '<img src=x onerror=...>') would execute in the rendered board."""
+    return _html.escape(str(value), quote=True)
+
+
 def _render_mode_badge() -> str:
     label = "REPLAY · no API key" if config.MODE == "replay" else config.MODE.upper()
     return f'<span id="mode-badge">{label}</span>'
@@ -91,19 +103,30 @@ def _render_empty_state(board: HookBoard) -> str:
     return (
         f'<div class="empty-state">'
         f'<div class="headline">No hook today</div>'
-        f'<div class="sub">{board.abstain_reason}</div>'
+        f'<div class="sub">{_e(board.abstain_reason)}</div>'
         f"</div>"
     )
+
+
+def _safe_href(url: str) -> str:
+    """HTML-escaping alone doesn't stop a javascript: URI from executing on
+    click -- a hostile RSS <link> could set exactly that. Only ever render
+    an href for http(s); anything else renders as plain (escaped) text via
+    the caller instead."""
+    if url.lower().startswith(("http://", "https://")):
+        return _e(url)
+    return ""
 
 
 def _render_card(card) -> str:
     citations_html = ""
     for vc in card.verified_claims:
+        seg_ids = ", ".join(str(i) for i in vc.source_segment_ids)  # ints, safe unescaped
         citations_html += (
             f'<div class="citation-chip">'
-            f"<div>{vc.claim}</div>"
-            f'<div class="quote">“{vc.verbatim_quote}” '
-            f'<span style="color: var(--hl-muted)">(segment {", ".join(str(i) for i in vc.source_segment_ids)})</span></div>'
+            f"<div>{_e(vc.claim)}</div>"
+            f'<div class="quote">“{_e(vc.verbatim_quote)}” '
+            f'<span style="color: var(--hl-muted)">(segment {seg_ids})</span></div>'
             f"</div>"
         )
 
@@ -114,12 +137,25 @@ def _render_card(card) -> str:
             f"citation didn't resolve to a real segment, so they never made it into this pitch.</div>"
         )
 
+    # angle is a Pydantic Literal (models.py) -- constrained to a fixed set
+    # of safe identifiers, so it's the one field here that doesn't need
+    # escaping. Everything else on this card came from a public RSS article
+    # (card.title, card.url) or LLM output grounded in that untrusted text
+    # (subject_line, pitch_body, claim, verbatim_quote) and must be escaped.
+    safe_href = _safe_href(card.url)
+    title_html = (
+        f'<a href="{safe_href}" target="_blank" rel="noopener noreferrer" '
+        f'style="color: inherit; text-decoration: none;">{_e(card.title)}</a>'
+        if safe_href
+        else _e(card.title)
+    )
+
     return (
         f'<div class="hook-card">'
         f'<div class="relevance">{card.relevance}/100 · {card.angle.replace("_", " ")}</div>'
-        f'<h3><a href="{card.url}" target="_blank" style="color: inherit; text-decoration: none;">{card.title}</a></h3>'
-        f'<div class="subject">{card.subject_line}</div>'
-        f'<div class="pitch">{card.pitch_body}</div>'
+        f"<h3>{title_html}</h3>"
+        f'<div class="subject">{_e(card.subject_line)}</div>'
+        f'<div class="pitch">{_e(card.pitch_body)}</div>'
         f'<div class="citations">{citations_html}</div>'
         f"{rejected_html}"
         f"</div>"

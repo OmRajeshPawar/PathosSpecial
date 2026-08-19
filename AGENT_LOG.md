@@ -145,6 +145,38 @@ inline rather than presented as if it had always been the design.
   README rather than claimed as "the citation resolver defeated injection
   attacks," which would overstate what this run actually demonstrated.
 
+### 8. XSS: the UI rendered untrusted RSS content as raw, unescaped HTML
+
+Caught on request, in a final review pass -- not caught by me proactively,
+and not caught by any test until this point. `hookline/ui.py` built the
+hook-card HTML with plain f-strings and interpolated `card.title`,
+`card.url`, `pitch_body`, and quoted article segments directly into
+`gr.HTML()` output with no escaping. Every one of those fields originates
+from public RSS content or LLM output grounded in it -- exactly the
+"untrusted input" SPEC.md's own threat model describes -- so a hostile
+article title containing `<img src=x onerror=...>` would have executed in
+the rendered board. The citation-by-construction guarantee (this repo's
+whole reason for existing) says nothing about HTML injection; it only
+prevents *fabricated* claims, not *malicious formatting* in claims that are
+otherwise real. Two defenses added: `_e()` (`html.escape`) on every
+untrusted string reaching the page, and `_safe_href()`, which only ever
+renders an `<a href>` for `http(s)://` -- HTML-escaping alone does not stop
+a `javascript:` URI from executing on click, so a non-http(s) URL now
+renders as plain escaped text instead of a link. Added
+`tests/test_ui_escaping.py` (9 cases: hostile title/pitch/subject/quote,
+`javascript:`/`data:` URI schemes, attribute-breakout via a quote character
+in a URL) so this can't silently regress. Two of my own test assertions in
+that new file were also wrong on the first run (`"onerror=" not in html`
+fails even when the string is fully HTML-escaped and inert, because
+`onerror=` still appears as literal text) -- fixed to assert on the actual
+exploit primitive (`<img`, `<script>`) rather than a substring that's safe
+once escaped.
+
+This is exactly the kind of gap a scope-limited threat model creates: SPEC.md
+correctly identified article text as untrusted and built real structural
+defenses at the LLM boundary, but the same untrusted data flows through to
+the browser and that boundary had no equivalent defense until asked.
+
 ## Summary
 
 Seven real, specific mistakes across the build, each caught before the next
