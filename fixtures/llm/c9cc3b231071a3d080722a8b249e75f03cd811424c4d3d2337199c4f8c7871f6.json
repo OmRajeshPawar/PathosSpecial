@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on students’ financial shocks and advice, with no mention of cybersecurity, data breaches, or related topics. It offers no angle for Helios Cyber’s expertise, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[56]}",
+  "input_tokens": 751,
+  "output_tokens": 130
+}

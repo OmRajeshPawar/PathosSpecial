@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on U.S. military budgeting and defense contracting, with no mention of freight, shipping, supply chain disruptions, retail pricing, or automation in warehousing—none of which align with Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 1444,
+  "output_tokens": 261
+}

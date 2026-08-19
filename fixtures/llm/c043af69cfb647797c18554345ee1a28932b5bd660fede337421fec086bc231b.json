@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on UK Treasury policy and political dynamics, with no mention of freight, logistics, supply chain disruptions, or automation. It offers no angle for Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 766,
+  "output_tokens": 159
+}

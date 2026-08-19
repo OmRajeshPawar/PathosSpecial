@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"regulatory_reaction\",\"rationale\":\"The story centers on a UK competition watchdog probe into hidden fees for Trainline, Virgin Atlantic and Red Driving School, with no mention of freight, rail, port, tariffs, cross-border trade or warehousing automation—areas where Daniel Osei has expertise. Thus it offers no credible angle for Northwind Logistics.\",\"evidence_segment_ids\":[34]}",
+  "input_tokens": 773,
+  "output_tokens": 473
+}

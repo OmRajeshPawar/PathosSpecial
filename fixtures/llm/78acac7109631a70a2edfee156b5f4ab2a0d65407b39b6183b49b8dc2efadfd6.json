@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article is about Google acquiring Spirit Airlines employee data, which has no connection to freight, shipping, or supply‑chain disruptions. It offers no angle for Northwind’s spokesperson to provide credible commentary.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 805,
+  "output_tokens": 621
+}

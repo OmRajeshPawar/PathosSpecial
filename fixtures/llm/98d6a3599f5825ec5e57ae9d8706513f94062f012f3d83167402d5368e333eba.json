@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article focuses on reusable rockets and space launch developments, which have no connection to freight, logistics, or supply‑chain operations relevant to Northwind Logistics. No segment provides a supply‑chain angle or data point that Daniel Osei could comment on.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 887,
+  "output_tokens": 447
+}

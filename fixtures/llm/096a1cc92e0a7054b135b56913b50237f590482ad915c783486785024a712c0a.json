@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article discusses Britain’s gas supply risks and energy transition, with no mention of cybersecurity, data breaches, or AI-driven threats. It offers no angle for Helios Cyber’s expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 812,
+  "output_tokens": 354
+}

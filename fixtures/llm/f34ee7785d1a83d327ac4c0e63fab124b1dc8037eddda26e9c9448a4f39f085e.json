@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses reusable rocket launches in China, with no mention of cybersecurity incidents, threats, or data protection issues. Helios Cyber’s expertise in ransomware, AI phishing, breach disclosure, or cloud misconfiguration does not apply here, so it is not a suitable hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 883,
+  "output_tokens": 169
+}

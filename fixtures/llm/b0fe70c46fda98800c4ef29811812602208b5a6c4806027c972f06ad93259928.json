@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses passenger traffic at an airport, with no mention of cybersecurity incidents, threats, or data protection issues. It offers no angle for Helios Cyber’s expertise, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 685,
+  "output_tokens": 181
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"regulatory_reaction\",\"rationale\":\"The article focuses on a lawsuit against Meta over social media addiction, with no mention of freight, logistics, supply chain disruptions, or retail pricing. It offers no angle for Northwind Logistics’ expertise in physical goods movement or automation.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 770,
+  "output_tokens": 504
+}

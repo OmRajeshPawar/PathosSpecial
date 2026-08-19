@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The story centers on AI hiring tools and discrimination lawsuits, with no mention of cybersecurity, data breaches, or Helios Cyber’s expertise. It offers no angle for Amara Nkosi to provide unique commentary.\",\"evidence_segment_ids\":[1234]}",
+  "input_tokens": 841,
+  "output_tokens": 514
+}

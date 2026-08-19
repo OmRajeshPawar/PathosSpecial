@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":true,\"relevance\":80,\"angle\":\"expert_commentary\",\"rationale\":\"The article reports a real ransomware incident affecting a hospital network, directly within Helios Cyber’s domain of ransomware and incident response. Amara Nkosi can provide credible, actionable commentary on the attack’s implications, response strategies, and regulatory considerations, making this a clear newsjacking opportunity.\",\"evidence_segment_ids\":[1]}",
+  "input_tokens": 667,
+  "output_tokens": 248
+}

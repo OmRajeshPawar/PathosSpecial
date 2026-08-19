@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses FCC broadband policy changes, not cybersecurity incidents or technology. Helios Cyber’s expertise in ransomware, AI phishing, breach response, or cloud misconfiguration does not apply here.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 877,
+  "output_tokens": 196
+}

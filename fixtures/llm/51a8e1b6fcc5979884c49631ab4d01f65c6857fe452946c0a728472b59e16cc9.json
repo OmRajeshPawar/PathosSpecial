@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses Meta smartglasses and privacy concerns, which are unrelated to freight, supply chain, or logistics. It offers no angle for Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 867,
+  "output_tokens": 348
+}

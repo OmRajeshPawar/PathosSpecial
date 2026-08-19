@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article concerns a dog food recall due to a recipe change, with no mention of freight, shipping, logistics, retail pricing, cross-border trade, or automation. It offers no angle for Northwind Logistics’ expertise in supply‑chain disruption or technology, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 758,
+  "output_tokens": 404
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The story focuses on election fraud investigations and federal agency use of data, with no mention of freight, shipping, rail, ports, tariffs, cross‑border trade, or warehouse automation—none of which fall within Northwind Logistics’ expertise. Thus it offers no credible angle for Daniel Osei to comment on.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 2190,
+  "output_tokens": 411
+}

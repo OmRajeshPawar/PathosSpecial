@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article concerns a pet food recall and an eye condition in dogs, with no mention of cybersecurity, data breaches, or technology. It offers no angle for Helios Cyber’s expertise in ransomware, AI phishing, or data protection. Therefore it is not a newsjacking hook for the client.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 754,
+  "output_tokens": 163
+}

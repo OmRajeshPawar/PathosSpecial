@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses a star orbiting a supermassive black hole, with no mention of freight, logistics, supply chain disruptions, or retail economics. It offers no angle for Northwind Logistics’ expertise, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 907,
+  "output_tokens": 333
+}

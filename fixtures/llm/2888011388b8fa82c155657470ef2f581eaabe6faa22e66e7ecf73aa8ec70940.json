@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The piece discusses Treasury debt buybacks and inflation, with no reference to freight, logistics, supply‑chain disruptions, tariffs, or automation—none of which align with Northwind’s expertise.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 801,
+  "output_tokens": 534
+}

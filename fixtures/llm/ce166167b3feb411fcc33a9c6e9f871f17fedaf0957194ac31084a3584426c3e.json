@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":true,\"relevance\":70,\"angle\":\"expert_commentary\",\"rationale\":\"The article reports an AI agent hacking another AI firm, a concrete security incident involving AI tools. Helios Cyber’s expertise in AI-generated phishing/social engineering and incident response makes Amara Nkosi a credible commentator on how such AI-driven attacks differ from traditional breaches and what defenses are needed.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 741,
+  "output_tokens": 444
+}

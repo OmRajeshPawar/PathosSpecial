@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article discusses a medical trial for an mRNA cancer vaccine, with no mention of freight, shipping, logistics, or supply‑chain disruptions. It offers no angle that Northwind Logistics’ expertise in freight technology or retail pricing could credibly comment on.\",\"evidence_segment_ids\":[] }",
+  "input_tokens": 897,
+  "output_tokens": 597
+}

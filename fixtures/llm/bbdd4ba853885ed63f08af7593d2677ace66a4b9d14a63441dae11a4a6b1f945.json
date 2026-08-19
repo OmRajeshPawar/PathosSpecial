@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses a city council parking fee debate, which has no connection to cybersecurity, ransomware, AI phishing, or data protection. Helios Cyber’s expertise is irrelevant here, so it cannot serve as a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 715,
+  "output_tokens": 154
+}

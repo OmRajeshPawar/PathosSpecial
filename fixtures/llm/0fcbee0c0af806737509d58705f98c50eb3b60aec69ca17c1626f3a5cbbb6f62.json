@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The piece focuses on Anthropic’s AI watermarking and EU regulation, with no mention of freight, supply chain disruptions, retail pricing, or automation in warehouses—none of which align with Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[1]}",
+  "input_tokens": 744,
+  "output_tokens": 553
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses the Lloyd’s building’s 40th anniversary and public opening, with no mention of cybersecurity incidents, threats, or data protection issues. It offers no angle for Helios Cyber’s expertise in ransomware, AI phishing, breach response, or cloud misconfiguration. Therefore it is not a newsjacking hook for the client.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 921,
+  "output_tokens": 156
+}

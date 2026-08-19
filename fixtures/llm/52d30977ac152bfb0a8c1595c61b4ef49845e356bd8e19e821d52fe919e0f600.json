@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article discusses new cycle lanes, with no mention of cybersecurity, data breaches, or AI-driven threats. Helios Cyber’s expertise does not align with this topic, so it offers no opportunity for relevant commentary.\",\"evidence_segment_ids\":[1]}",
+  "input_tokens": 704,
+  "output_tokens": 679
+}

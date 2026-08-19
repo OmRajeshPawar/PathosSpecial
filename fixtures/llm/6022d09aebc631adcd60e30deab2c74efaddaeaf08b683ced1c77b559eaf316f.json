@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses political implications of North Sea drilling and potential electoral shifts, with no mention of cybersecurity, data breaches, or technology threats. Helios Cyber’s expertise in ransomware, AI phishing, or cloud misconfiguration does not apply here, so it is not a suitable hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 843,
+  "output_tokens": 151
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":true,\"relevance\":80,\"angle\":\"expert_commentary\",\"rationale\":\"The derailment on a major rail line directly impacts freight movement and supply chain reliability, a core area for Northwind. Daniel Osei can credibly discuss how such incidents disrupt logistics, affect costs, and highlight the need for better rail safety and technology solutions.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 762,
+  "output_tokens": 270
+}

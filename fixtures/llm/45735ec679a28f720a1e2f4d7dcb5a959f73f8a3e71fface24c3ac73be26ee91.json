@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on consumer pricing practices and regulatory enforcement in the UK, with no mention of freight, shipping, logistics, or supply‑chain disruptions. It offers no angle for Northwind Logistics’ expertise in freight technology or retail pricing impacts, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[] }",
+  "input_tokens": 899,
+  "output_tokens": 243
+}

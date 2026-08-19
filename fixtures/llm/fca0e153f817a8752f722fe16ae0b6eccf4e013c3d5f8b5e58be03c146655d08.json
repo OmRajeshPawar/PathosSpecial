@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"subject_line\":\"Expert insight on heat‑related rail defect and its supply‑chain impact\",\"suggested_angle\":\"Northwind Logistics' supply‑chain strategist can explain how extreme heat‑induced track failures like the Lewes derailment threaten freight reliability and what proactive monitoring can do to safeguard retailer deliveries.\",\"claims\":[{\"claim\":\"Network Rail and Southern’s GTR issued public apologies after investigators highlighted a possible heat‑buckled track as a factor in the incident.\",\"source_segment_ids\":[1]},{\"claim\":\"An interim RAIB report confirmed that CCTV footage showed a track geometry irregularity existed before the derailment near Lewes, which injured 30 people.\",\"source_segment_ids\":[3]},{\"claim\":\"The derailment occurred on the hottest day of the year so far, and a track defect on the approach was identified as a key cause.\",\"source_segment_ids\":[2]}]}",
+  "input_tokens": 657,
+  "output_tokens": 856
+}

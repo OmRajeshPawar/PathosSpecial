@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":10,\"angle\":\"trend_context\",\"rationale\":\"The article discusses a new OpenAI product for teens, not a security breach, attack, or data handling issue. Helios Cyber’s expertise on ransomware, incident response, AI phishing, or regulatory disclosure does not apply here, so it’s not a newsjacking hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 790,
+  "output_tokens": 525
+}

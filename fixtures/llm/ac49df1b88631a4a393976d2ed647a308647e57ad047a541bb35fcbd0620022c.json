@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on sexual abuse allegations within a youth sports organization, with no mention of freight, logistics, supply chain disruptions, or related regulatory changes. It offers no angle for Northwind Logistics’ expertise in freight technology or retail pricing. Therefore, it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 2362,
+  "output_tokens": 193
+}

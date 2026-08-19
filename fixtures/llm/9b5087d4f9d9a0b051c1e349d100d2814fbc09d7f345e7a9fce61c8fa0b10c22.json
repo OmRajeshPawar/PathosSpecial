@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses a tourist incident at a mountain hut, with no mention of cybersecurity, data breaches, or technology threats. It offers no angle for Helios Cyber’s expertise, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 797,
+  "output_tokens": 392
+}

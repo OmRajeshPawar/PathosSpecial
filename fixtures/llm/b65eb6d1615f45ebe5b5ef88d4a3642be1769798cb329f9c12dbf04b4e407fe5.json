@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article centers on a Meta whistleblower’s testimony about child safety, not on cybersecurity incidents, data breaches, or AI phishing. Helios Cyber’s expertise does not align with this story, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 797,
+  "output_tokens": 954
+}

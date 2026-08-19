@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":5,\"angle\":\"expert_commentary\",\"rationale\":\"The story concerns a BIOS update that bricks laptops, a hardware reliability issue. Helios Cyber’s expertise is in ransomware, incident response, AI phishing, breach disclosure, and cloud misconfigurations—none of which apply to a firmware bug. No angle exists for Amara Nkosi to comment on, so it’s not a newsjacking hook.\",\"evidence_segment_ids\":[12]}",
+  "input_tokens": 818,
+  "output_tokens": 519
+}

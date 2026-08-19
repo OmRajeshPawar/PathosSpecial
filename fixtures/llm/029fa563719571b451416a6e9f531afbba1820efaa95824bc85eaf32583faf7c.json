@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"regulatory_reaction\",\"rationale\":\"The story concerns a water reuse system and drinking‑water regulations, with no mention of data breaches, ransomware, AI phishing, or cloud misconfigurations. Helios Cyber’s expertise does not align with this topic, so it offers no credible angle for Amara Nkosi.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 777,
+  "output_tokens": 533
+}

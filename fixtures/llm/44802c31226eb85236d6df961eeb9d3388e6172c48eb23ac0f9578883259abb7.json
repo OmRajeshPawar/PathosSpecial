@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":10,\"angle\":\"regulatory_reaction\",\"rationale\":\"The story centers on U.S. senators questioning government data‑sharing agreements and privacy risks, not on a specific cyber incident, breach, or attack technique. Helios Cyber’s expertise in ransomware, incident response, AI‑generated phishing, and breach disclosure does not align with the policy‑focused narrative, so the client has no unique angle to add.\",\"evidence_segment_ids\":[101819]}",
+  "input_tokens": 2097,
+  "output_tokens": 489
+}

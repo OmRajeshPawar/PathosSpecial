@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":10,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses Anthropic’s watermarking of AI-generated text to meet EU regulation, which is unrelated to Helios Cyber’s focus on ransomware, incident response, phishing, or data breach disclosure. No concrete security angle or breach is mentioned, so it does not provide a hook for Amara Nkosi.\",\"evidence_segment_ids\":[1234]}",
+  "input_tokens": 740,
+  "output_tokens": 233
+}

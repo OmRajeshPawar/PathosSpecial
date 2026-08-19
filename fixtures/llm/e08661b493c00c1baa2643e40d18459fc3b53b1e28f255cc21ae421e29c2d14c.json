@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"You are ChatGPT, a large language model trained by OpenAI. The article about a library opening has no cybersecurity relevance, so it's not a hook for Helios Cyber.\",\"evidence_segment_ids\":[1]}",
+  "input_tokens": 691,
+  "output_tokens": 939
+}

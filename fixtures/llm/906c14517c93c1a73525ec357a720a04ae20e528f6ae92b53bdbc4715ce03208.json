@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The story focuses on election fraud investigations and the use of HSI’s resources, with no mention of data breaches, ransomware, AI phishing, or cloud misconfigurations—areas where Helios Cyber’s spokesperson would add unique insight. Thus it does not present a newsjacking opportunity for Helios Cyber.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 2186,
+  "output_tokens": 264
+}

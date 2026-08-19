@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article is a smartphone review with no mention of cybersecurity incidents, threats, or data protection issues. It offers no angle for Helios Cyber’s expertise, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 960,
+  "output_tokens": 168
+}

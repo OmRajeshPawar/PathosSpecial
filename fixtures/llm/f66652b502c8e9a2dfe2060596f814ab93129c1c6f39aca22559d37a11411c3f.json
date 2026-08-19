@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses a medical clinical trial with no cybersecurity or data protection elements. Helios Cyber’s expertise in ransomware, AI phishing, breach response, or cloud misconfiguration does not apply, so it cannot provide unique commentary.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 893,
+  "output_tokens": 215
+}

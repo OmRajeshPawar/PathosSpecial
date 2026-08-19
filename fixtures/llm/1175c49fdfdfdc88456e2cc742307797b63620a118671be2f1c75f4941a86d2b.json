@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article centers on a humanoid robot firm's stock surge and viral robot performances, with no reference to freight, logistics, supply‑chain disruptions, or warehouse automation—none of which align with Northwind’s expertise.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 788,
+  "output_tokens": 589
+}

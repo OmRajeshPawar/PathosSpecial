@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":10,\"angle\":\"trend_context\",\"rationale\":\"The story focuses on consumer privacy concerns around Meta Glasses, not on a corporate breach, attack technique, or data handling issue where Helios Cyber’s expertise would add unique insight. It lacks a concrete security angle relevant to Helios Cyber’s focus.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 863,
+  "output_tokens": 372
+}

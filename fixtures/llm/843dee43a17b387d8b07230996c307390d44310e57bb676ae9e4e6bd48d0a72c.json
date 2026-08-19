@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article covers a charity fun run with no cybersecurity or data protection content, so Helios Cyber has no relevant angle to comment on.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 731,
+  "output_tokens": 469
+}

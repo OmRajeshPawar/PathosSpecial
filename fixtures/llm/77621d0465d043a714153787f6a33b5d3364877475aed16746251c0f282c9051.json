@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses a film trailer and plot details, with no mention of cybersecurity, data breaches, or related threats. It offers no angle for Helios Cyber’s expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 932,
+  "output_tokens": 136
+}

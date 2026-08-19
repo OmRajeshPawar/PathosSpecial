@@ -26,21 +26,42 @@ ARTICLES_FIXTURE_DIR = FIXTURES_DIR / "articles"
 INJECTION_FIXTURE_DIR = FIXTURES_DIR / "injection"
 CLIENTS_DIR = ROOT / "clients"
 
-SCORE_MODEL = "claude-haiku-4-5-20251001"
-PITCH_MODEL = "claude-sonnet-4-6"
-MAX_TOKENS_SCORE = 400
-MAX_TOKENS_PITCH = 700
+# Groq's free-tier, OpenAI-compatible API. Two model tiers mirror the
+# original design intent (a cheap fast scorer, a stronger pitch drafter)
+# even though both happen to be free on Groq today -- see evals/run_eval.py
+# for why reporting cost-per-board is still worth doing regardless.
+# Model availability on Groq's catalog shifts; confirmed live against
+# client.models.list() at build time (see AGENT_LOG.md) rather than assumed.
+SCORE_MODEL = "openai/gpt-oss-20b"
+PITCH_MODEL = "openai/gpt-oss-120b"
+# gpt-oss models spend part of max_tokens on internal reasoning before the
+# visible JSON output, so these are set well above the visible-output size
+# alone would suggest -- 400/700 caused hard "max tokens reached before
+# generating a valid document" errors during recording; see AGENT_LOG.md.
+MAX_TOKENS_SCORE = 1200
+MAX_TOKENS_PITCH = 2000
 
 # Below this relevance score, an article is scored but does not become a
 # hook card — it's counted in `abstained`. Tuned against evals/golden_pairs.jsonl;
 # see evals/scorecard.md for the false-hook-rate this threshold produces.
 HOOK_RELEVANCE_THRESHOLD = 55
 
-# Approximate published per-1M-token pricing (USD) used for the cost-per-board
-# figure in the scorecard. Not billing-accurate; illustrative only, and stated
-# as such in README.md.
-PRICE_PER_1M_INPUT_USD = {"claude-haiku-4-5-20251001": 1.0, "claude-sonnet-4-6": 3.0}
-PRICE_PER_1M_OUTPUT_USD = {"claude-haiku-4-5-20251001": 5.0, "claude-sonnet-4-6": 15.0}
+# ProPublica long-form pieces in the fixture set run up to 136 segments --
+# sending all of them to the model on every score+pitch call was needlessly
+# slow and expensive during recording (see AGENT_LOG.md) for a newsjacking
+# tool whose relevant signal is almost always in the lead paragraphs. Segments
+# beyond this cap are simply not offered to the model or citable; the
+# resolver still only ever sees the same truncated list, so no id can ever
+# point past what was actually shown.
+MAX_SEGMENTS_PER_ARTICLE = 25
+
+# Published per-1M-token pricing (USD) for the cost-per-board figure in the
+# scorecard. Groq's free tier is $0 today; these are the STANDARD (non-free)
+# published rates so the number stays meaningful if pricing changes or if
+# the same architecture were pointed at a paid model — stated as such in
+# README.md rather than reporting a permanent "$0.00".
+PRICE_PER_1M_INPUT_USD = {"openai/gpt-oss-20b": 0.10, "openai/gpt-oss-120b": 0.15}
+PRICE_PER_1M_OUTPUT_USD = {"openai/gpt-oss-20b": 0.50, "openai/gpt-oss-120b": 0.75}
 
 # Frozen clock for replay mode so byte-identical-output tests don't flap at
 # midnight. Anything that wants "now" for a HookBoard.generated_at should

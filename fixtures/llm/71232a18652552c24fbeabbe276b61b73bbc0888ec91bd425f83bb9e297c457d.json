@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"regulatory_reaction\",\"rationale\":\"The article focuses on FCC broadband policy, not freight, shipping, or retail logistics. It contains no supply‑chain disruption, tariff, or automation details relevant to Northwind Logistics.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 881,
+  "output_tokens": 509
+}

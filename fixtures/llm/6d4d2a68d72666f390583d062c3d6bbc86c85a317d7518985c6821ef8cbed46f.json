@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses astronomical observations of stars near the Milky Way’s central black hole, with no mention of cybersecurity, data breaches, or technology. It offers no angle for Helios Cyber’s expertise in ransomware, AI phishing, or data protection. Thus it is not a newsjacking hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 903,
+  "output_tokens": 153
+}

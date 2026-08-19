@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses routine infrastructure maintenance at a utility company, with no mention of a cyber incident, breach, or security technology. It offers no concrete security angle for Helios Cyber’s expertise, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[12]}",
+  "input_tokens": 674,
+  "output_tokens": 189
+}

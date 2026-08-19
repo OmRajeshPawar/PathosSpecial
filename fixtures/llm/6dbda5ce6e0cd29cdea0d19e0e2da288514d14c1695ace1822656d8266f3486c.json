@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on U.S. health data privacy and international aid agreements, with no mention of freight, shipping, logistics, or supply‑chain automation. It offers no angle that Northwind Logistics’ expertise could credibly comment on, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 2101,
+  "output_tokens": 205
+}

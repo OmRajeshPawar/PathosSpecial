@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on Meta’s influencer marketing strategy, not on cybersecurity incidents, threats, or data protection. Helios Cyber’s expertise in ransomware, AI phishing, breach response, or cloud misconfiguration does not apply here, so it offers no hook for Amara Nkosi.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 771,
+  "output_tokens": 301
+}

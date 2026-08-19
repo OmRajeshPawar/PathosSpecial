@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":10,\"angle\":\"trend_context\",\"rationale\":\"The piece focuses on UK inflation driven by energy costs, with no mention of freight, shipping, or supply‑chain disruptions. Northwind’s expertise on logistics and retail pricing isn’t directly relevant here.\",\"evidence_segment_ids\":[45]}",
+  "input_tokens": 812,
+  "output_tokens": 419
+}

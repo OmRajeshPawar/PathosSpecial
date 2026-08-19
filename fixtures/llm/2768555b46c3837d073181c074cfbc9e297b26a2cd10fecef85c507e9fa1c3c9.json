@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on London's Ulez clean‑air initiative and its health impacts, with no mention of cybersecurity, data breaches, or related technical threats. Helios Cyber’s expertise in ransomware, AI phishing, or cloud misconfigurations does not apply here, so it offers no hook for Amara Nkosi.\",\"evidence_segment_ids\":[123456]}",
+  "input_tokens": 994,
+  "output_tokens": 351
+}

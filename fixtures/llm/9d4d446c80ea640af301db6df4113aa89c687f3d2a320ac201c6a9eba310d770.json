@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The piece discusses food security and community resilience, with no reference to cybersecurity, data breaches, or related threats. Helios Cyber’s expertise in ransomware, AI phishing, and breach response does not align with this topic, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 884,
+  "output_tokens": 385
+}

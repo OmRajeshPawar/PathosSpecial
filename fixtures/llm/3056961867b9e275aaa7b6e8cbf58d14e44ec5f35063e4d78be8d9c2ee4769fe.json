@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article is a philosophical discussion about AI and democracy, with no mention of cybersecurity incidents, techniques, or regulatory issues relevant to Helios Cyber. Thus it offers no angle for Amara Nkosi to comment on.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 1129,
+  "output_tokens": 506
+}

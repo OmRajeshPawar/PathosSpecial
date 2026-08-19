@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The story focuses on OpenAI’s AI development slowdown after a hack, with no reference to freight, shipping, rail, port, tariffs, or warehouse automation—none of which fall within Northwind Logistics’ expertise. Thus it offers no credible angle for the spokesperson.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 745,
+  "output_tokens": 600
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article concerns a rail derailment caused by a track defect, with no mention of cybersecurity, data breaches, or related threats. Helios Cyber’s expertise does not align with this incident, so it is not a suitable hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 758,
+  "output_tokens": 195
+}

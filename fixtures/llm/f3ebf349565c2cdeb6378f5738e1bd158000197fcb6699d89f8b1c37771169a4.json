@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article concerns a BIOS update issue for a consumer laptop, unrelated to freight, shipping, supply‑chain disruptions, or automation in warehousing. It offers no angle for Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 822,
+  "output_tokens": 205
+}

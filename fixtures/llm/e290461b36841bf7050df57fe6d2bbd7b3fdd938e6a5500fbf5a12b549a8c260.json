@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"Article focuses on student banking perks, no supply‑chain or freight content. No angle for Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 816,
+  "output_tokens": 390
+}

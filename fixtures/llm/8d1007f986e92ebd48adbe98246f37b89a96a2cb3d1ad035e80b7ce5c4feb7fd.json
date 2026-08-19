@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The story focuses on measles and vaccination, with no mention of freight, logistics, supply chain disruptions, or regulatory changes affecting cross-border trade. It offers no angle for Northwind Logistics’ expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 2034,
+  "output_tokens": 558
+}

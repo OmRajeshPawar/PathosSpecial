@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses solely on a robotics company's stock performance and viral videos; it contains no cybersecurity incidents, threats, or regulatory issues that Helios Cyber could comment on. Thus it offers no hook for Amara Nkosi.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 752,
+  "output_tokens": 233
+}

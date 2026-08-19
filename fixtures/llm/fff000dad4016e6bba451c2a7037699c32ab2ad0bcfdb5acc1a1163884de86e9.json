@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":5,\"angle\":\"expert_commentary\",\"rationale\":\"The story centers on aviation safety, whistleblower death, and regulatory oversight, with no mention of cyber incidents, data breaches, or technology security. Helios Cyber’s expertise in ransomware, AI phishing, breach disclosure, and cloud misconfiguration does not align with this topic, so it offers no credible angle for Amara Nkosi.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 923,
+  "output_tokens": 261
+}

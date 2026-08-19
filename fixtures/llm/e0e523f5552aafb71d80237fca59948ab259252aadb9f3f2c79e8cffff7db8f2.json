@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"Article focuses on inflation and energy costs, with no mention of cybersecurity, data breaches, or AI-driven threats. Helios Cyber’s expertise is irrelevant here.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 817,
+  "output_tokens": 351
+}

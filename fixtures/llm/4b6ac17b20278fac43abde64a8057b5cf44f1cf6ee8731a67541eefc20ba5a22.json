@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on U.S. military budgeting and contracting, with no mention of cybersecurity, data breaches, or related risks. Helios Cyber’s expertise in ransomware, incident response, AI phishing, or cloud misconfiguration does not apply here, so it offers no hook for Amara Nkosi.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 1440,
+  "output_tokens": 446
+}

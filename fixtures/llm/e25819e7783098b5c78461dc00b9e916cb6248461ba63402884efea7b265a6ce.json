@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article focuses on political promises and policy discussion, with no mention of cybersecurity, data breaches, or related threats. It offers no angle for Helios Cyber’s expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 749,
+  "output_tokens": 158
+}

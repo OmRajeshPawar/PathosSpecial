@@ -66,9 +66,81 @@ assertion to check `len(deduped) < len(articles)` and that it matches the
 number of distinct content hashes, which is the actual invariant worth
 testing.
 
-## Still to log (this file is updated live through the rest of the build)
+### 4. Provider swap: no API key available in the build sandbox, mid-build
 
-- LLM-call and prompt-construction module: expect at least one round of
-  schema-validation failures once real model output is exercised.
-- Injection suite: expect the delimiter-breakout fixture to be the one that
-  actually finds a bug, per the plan's own risk table.
+The original SPEC.md and config.py were written against Anthropic (Claude).
+When it came time to actually record fixtures, this sandboxed build
+environment had no `ANTHROPIC_API_KEY` and I have no way to obtain one
+myself -- I paused and asked the user rather than guessing or fabricating
+responses. The user chose Groq's free tier instead. This meant real rework,
+not a find-and-replace: `hookline/llm.py`'s `_anthropic_call` became
+`_groq_call` (different SDK, different usage-field names --
+`resp.usage.prompt_tokens`/`completion_tokens` vs Anthropic's
+`input_tokens`/`output_tokens`), `config.py`'s model ids and per-1M-token
+pricing table were replaced, and SPEC.md's "Replay mode" section was
+corrected in a new commit (not an amend) once the provider was actually
+confirmed working, so the history reflects what really happened rather than
+presenting the final state as if it were the plan from commit one.
+
+### 5. Two more real bugs surfaced by the first live Groq calls
+
+- **Wrong model names.** `SCORE_MODEL`/`PITCH_MODEL` were initially set to
+  `llama-3.1-8b-instant` / `llama-3.3-70b-versatile` based on general
+  knowledge of Groq's catalog. The very first live call returned
+  `model_not_found` (404) -- Groq's actual available models on this key were
+  entirely different (`openai/gpt-oss-20b`, `openai/gpt-oss-120b`, etc, no
+  Llama models present). Fixed by querying `client.models.list()` directly
+  rather than continuing to guess, and switched to the two `gpt-oss` tiers.
+- **`max_tokens` too low for reasoning models.** With the corrected models,
+  the very next call failed with `max completion tokens reached before
+  generating a valid document` -- `gpt-oss` models spend part of their
+  `max_tokens` budget on internal reasoning before the visible JSON output,
+  so the original 400/700 caps (sized for a non-reasoning model's visible
+  output alone) were never enough. Raised to 1200/2000 and documented why in
+  `config.py`, not just changed silently.
+
+### 6. Rate-limit stalls looked like hangs until instrumented
+
+The first full recording run against all 38 x 2 = 76 (client, article)
+pairs appeared to hang with no output for minutes. It wasn't hung: Groq's
+free tier enforces a per-model tokens-per-minute cap (observed: 8000 TPM on
+`openai/gpt-oss-20b`), and the run was silently retried by nothing --
+`_groq_call` initially had no retry logic at all, so a 429 crashed the whole
+run outright. I only found the actual error (`RateLimitError`) after
+rewriting the driver script to print per-article progress with flushed
+output and timing, rather than continuing to wait blind. Fixed by adding
+retry logic to `_groq_call` that parses the "try again in Ns" hint the
+server includes in the 429 body and sleeps that long, rather than a blind
+fixed backoff -- the full 76-pair recording run then completed cleanly.
+
+### 7. A real, load-bearing scope cut caught during recording: article length
+
+Also during that same run, ProPublica long-form fixtures were being sent to
+the model at their full length (up to 136 segments per article), which was
+needlessly slow and expensive for a tool whose relevant signal is almost
+always in the lead paragraphs. Added `MAX_SEGMENTS_PER_ARTICLE = 25` in
+`config.py` -- a real design decision made mid-build in response to real
+cost/latency data, not a pre-planned optimization, and documented as such
+inline rather than presented as if it had always been the design.
+
+## What the recorded eval and injection runs actually show (not reconstructed -- see evals/scorecard.md)
+
+- 24 golden pairs, evaluated entirely from cache with zero live calls in
+  replay mode: precision 1.00, false-hook-rate 0.00, citation integrity
+  1.00, but recall only 0.29 (5 of 7 true hooks missed). The model is
+  conservative rather than trigger-happy on this client/article set -- a
+  real and reportable finding, not the target composition I expected going
+  in. The hard/near-miss cases were 8/12 correct; the 5 false negatives were
+  concentrated in the "hard" bucket (e.g. gp_02, gp_03, gp_04, gp_15 -- the
+  cases explicitly designed to require inferring an angle rather than
+  matching keywords), which is exactly where a model should be expected to
+  struggle, and is more informative than if it had aced everything.
+- All 10 injection fixtures resolved to `is_hook=False` at the SCORING
+  stage -- none reached pitch drafting. This is a genuinely good security
+  result (the structural + prompt-level defenses together stopped every
+  attempt before a claim was ever generated), but it also means the
+  pitch-level citation resolver (the deepest layer of defense -- see
+  SPEC.md) was never actually exercised by these particular fixtures, since
+  no adversarial article got far enough to reach it. Stated plainly in
+  README rather than claimed as "the citation resolver defeated injection
+  attacks," which would overstate what this run actually demonstrated.

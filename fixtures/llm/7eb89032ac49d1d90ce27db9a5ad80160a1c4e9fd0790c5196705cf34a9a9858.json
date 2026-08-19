@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses fuel pricing and competition policy, with no mention of cybersecurity, data breaches, or AI-driven attacks. Helios Cyber’s expertise does not align with the topic, so it offers no opportunity for relevant commentary.\",\"evidence_segment_ids\":[] }",
+  "input_tokens": 789,
+  "output_tokens": 416
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":5,\"angle\":\"trend_context\",\"rationale\":\"The article focuses on a Meta whistleblower’s testimony about child safety, not on cybersecurity incidents, data breaches, or AI‑driven threats. Helios Cyber’s expertise in ransomware, incident response, and regulatory disclosure does not align with this story, so it offers no credible angle for Amara Nkosi.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 805,
+  "output_tokens": 470
+}

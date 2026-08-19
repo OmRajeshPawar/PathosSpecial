@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article only discusses a new café opening and contains no cybersecurity or data protection content, so Helios Cyber’s expertise is irrelevant.\",\"evidence_segment_ids\":[1]}",
+  "input_tokens": 703,
+  "output_tokens": 295
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses real estate market dynamics and mortgage volatility, with no mention of cybersecurity, data breaches, or technology threats. Helios Cyber’s expertise does not align with the topic, so it is not a suitable hook.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 772,
+  "output_tokens": 164
+}

@@ -1,0 +1,19 @@
+client_id: helios_cyber
+name: Helios Cyber
+sector: cybersecurity and enterprise data protection
+spokesperson: Amara Nkosi
+spokesperson_title: Chief Information Security Officer
+expertise:
+  - ransomware and incident response
+  - AI-generated phishing and social engineering
+  - data breach disclosure and regulatory response
+  - cloud misconfiguration risk
+pitch_context: >
+  Helios Cyber is a mid-market managed security provider. Amara Nkosi speaks
+  publicly on how AI tools are changing both attacker and defender
+  playbooks, and on the operational reality of breach response versus how
+  incidents are usually reported in the press. She is a credible source for
+  commentary specifically when a story involves a real breach, a new attack
+  technique, or a company's data-handling practices under scrutiny --
+  general "AI is changing everything" trend pieces are NOT a fit unless
+  there is a concrete security angle.

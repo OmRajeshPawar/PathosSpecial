@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"regulatory_reaction\",\"rationale\":\"The article discusses a competition watchdog probe into hidden fees, unrelated to cybersecurity, data breaches, or Helios Cyber’s expertise. No angle exists for Amara Nkosi to comment on.\",\"evidence_segment_ids\":[34]}",
+  "input_tokens": 769,
+  "output_tokens": 484
+}

@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article focuses on AI hiring tools and discrimination lawsuits, with no mention of freight, shipping, supply chain disruptions, tariffs, or warehouse automation—none of which align with Northwind Logistics’ expertise. Thus it offers no credible angle for Daniel Osei to comment on.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 845,
+  "output_tokens": 461
+}

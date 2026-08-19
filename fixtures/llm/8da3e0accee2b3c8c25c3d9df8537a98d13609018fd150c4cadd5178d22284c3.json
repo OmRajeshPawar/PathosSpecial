@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article discusses Chery’s R&D expansion in the UK, a topic unrelated to freight, shipping, or retail logistics where Northwind’s expertise lies. No supply‑chain disruption, tariff, or automation angle is present.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 771,
+  "output_tokens": 453
+}

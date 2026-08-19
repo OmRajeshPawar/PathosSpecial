@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"trend_context\",\"rationale\":\"The article discusses a social etiquette change in pubs, with no mention of cybersecurity, data breaches, or technology threats. Helios Cyber’s expertise does not align with this topic, so it offers no opportunity for Amara Nkosi to provide relevant commentary.\",\"evidence_segment_ids\":[123]}",
+  "input_tokens": 775,
+  "output_tokens": 463
+}

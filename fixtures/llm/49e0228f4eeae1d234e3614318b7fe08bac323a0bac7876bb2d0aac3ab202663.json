@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article only reports earnings; it contains no cybersecurity incident, threat, or regulatory context relevant to Helios Cyber’s expertise. No angle for Amara Nkosi to comment on.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 689,
+  "output_tokens": 212
+}

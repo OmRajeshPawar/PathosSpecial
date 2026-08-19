@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article centers on sexual abuse in youth sports, with no cybersecurity or data breach angle. Helios Cyber’s expertise in ransomware, AI phishing, incident response, or regulatory data disclosure does not apply, so it is not a newsjacking hook.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 2358,
+  "output_tokens": 494
+}

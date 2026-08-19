@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article discusses UK inflation and energy prices, with no mention of cybersecurity, data breaches, or related threats. It offers no angle for Helios Cyber’s expertise.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 808,
+  "output_tokens": 186
+}
