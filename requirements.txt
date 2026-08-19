@@ -1,6 +1,6 @@
-gradio==5.9.1
-feedparser==6.0.11
-groq==0.13.0
-pydantic==2.10.3
-PyYAML==6.0.2
-pytest==8.3.4
+gradio==6.25.0
+feedparser==6.0.14
+groq==1.6.0
+pydantic==2.13.4
+PyYAML==6.0.3
+pytest==9.1.1

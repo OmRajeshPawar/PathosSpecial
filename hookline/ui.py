@@ -181,7 +181,7 @@ def build_app() -> gr.Blocks:
     clients = load_all_clients()
     client_choices = [(c.name, c.client_id) for c in clients]
 
-    with gr.Blocks(css=CUSTOM_CSS, title="Hookline") as app:
+    with gr.Blocks(title="Hookline") as app:
         gr.HTML(
             '<div class="hookline-title">Hookline</div>'
             '<div class="hookline-sub">Newsjacking, verified. Every claim in every pitch traces '

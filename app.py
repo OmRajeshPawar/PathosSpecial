@@ -2,9 +2,9 @@
 logic lives in hookline/. HF Spaces (Gradio SDK) requires this exact
 filename at repo root."""
 
-from hookline.ui import build_app
+from hookline.ui import CUSTOM_CSS, build_app
 
 app = build_app()
 
 if __name__ == "__main__":
-    app.launch()
+    app.launch(css=CUSTOM_CSS)
