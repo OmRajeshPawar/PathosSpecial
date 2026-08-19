@@ -144,3 +144,18 @@ inline rather than presented as if it had always been the design.
   no adversarial article got far enough to reach it. Stated plainly in
   README rather than claimed as "the citation resolver defeated injection
   attacks," which would overstate what this run actually demonstrated.
+
+## Summary
+
+Seven real, specific mistakes across the build, each caught before the next
+step compounded it: a rejected initial RSS feed set (checked before writing
+any pipeline code, not after), two wrong test expectations (caught by
+running tests immediately, not batched), a real cross-posting duplicate the
+first dedupe test didn't anticipate, a full provider swap forced mid-build
+by missing credentials, two Groq-specific integration bugs (wrong model
+names, `max_tokens` too low for a reasoning model), and a rate-limit stall
+that looked like a hang until the driver script was rewritten to show
+progress instead of running silently. None of these were hidden or smoothed
+over in the final code or in this log -- the citation resolver, the abstain
+path, and the honest scorecard numbers are the actual deliverable; the rest
+is how getting there really went.
