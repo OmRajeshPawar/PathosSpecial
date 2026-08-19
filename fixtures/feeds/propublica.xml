@@ -1,0 +1,2065 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0"><channel><title>ProPublica</title><link>https://www.propublica.org/</link><description>frozen fixture, trimmed</description><item><title>Senators Criticize Trump Administration’s Demands to Access Health Data as a Condition for Lifesaving Aid</title><link>https://www.propublica.org/article/senators-letter-health-data-africa-humanitarian-aid</link><description>&lt;figure&gt;&lt;img alt="A close-up image of hands, with one holding a vial and the other writing on a form, is overlaid with snippets from a letter written by a group of senators." src="https://www.propublica.org/wp-content/uploads/2026/08/Africa_Data_Letter_04.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt; Roberto “Bear” Guerra/ProPublica. Source image: Getty Images&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;strong&gt;What Happened:&lt;/strong&gt; Citing reporting by ProPublica, eight Democratic U.S. senators have criticized the Trump administration’s demands to access the health data of millions of people as a condition of giving lifesaving aid to other countries. In &lt;a href="https://www.warnock.senate.gov/wp-content/uploads/2026/08/Letter-to-Secretary-Rubio-on-Health-Data-Sharing-Agreements-with-African-Countries.pdf"&gt;a letter to Secretary of State Marco Rubio&lt;/a&gt;, the senators, including minority leader Chuck Schumer, said the U.S. demands were “unprecedented and at odds with U.S. policy concerning the data of American citizens.”&lt;/p&gt;
+
+
+
+&lt;div class="wp-block-propublica-lead-in bb--size-xsmall-right p-bb--size-xsmall-right"&gt;
+&lt;h3 class="wp-block-heading" id="h-read-more"&gt;Read More&lt;/h3&gt;
+
+
+
+&lt;p&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-propublica-story-promo"&gt;
+	&lt;a class="story-promo" href="https://www.propublica.org/article/trump-state-department-africa-uganda-aid-medical-data-privacy"&gt;
+				&lt;div class="story-promo__art"&gt;
+			&lt;img alt="" class="attachment-propublica-story-promo size-propublica-story-promo wp-post-image" height="306" src="https://www.propublica.org/wp-content/uploads/2026/06/Africa-Data-Deals-002.jpg?w=459&amp;amp;h=306&amp;amp;crop=1" width="459" /&gt;		&lt;/div&gt;
+				&lt;div class="story-promo__info"&gt;
+			&lt;strong class="story-promo__hed"&gt;“Digital Colonialism”: U.S. Demands to Access Africans’ Data Raise Privacy, Sovereignty Concerns&lt;/strong&gt;
+		&lt;/div&gt;
+	&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;The inquiry into the administration’s approach to foreign health data referred to a ProPublica &lt;a href="https://www.propublica.org/article/trump-state-department-africa-uganda-aid-medical-data-privacy"&gt;story published in June about agreements the U.S. struck with African countries&lt;/a&gt; — and the risks they posed to people there. Experts told ProPublica that the deals are vague and lack language used in most data-sharing agreements to adequately limit what information is collected and how it can be used. As a result, they said, there is an increased risk that individuals’ personal data could be exposed, misused or commercialized without their consent.&lt;/p&gt;
+
+
+
+&lt;p&gt;The senators — who include Tim Kaine of Virginia; Chris Van Hollen of Maryland; Brian Schatz of Hawaii; Amy Klobuchar of Minnesota; Christopher Coons of Delaware; Jeff Merkley of Oregon and Raphael Warnock of Georgia, who led the effort — requested a briefing on the healthcare agreements’ data requirements. They also asked Rubio to respond in writing to a list of questions by the end of August.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;What They Said:&lt;/strong&gt; In the letter, which was sent last week, the senators expressed concern that the requirement to access foreign health data might reverberate beyond the countries where the aid agreements were struck and “set international precedents that ultimately harm Americans.” They noted that the demands for data appear to be at odds with the &lt;a href="https://www.whitehouse.gov/wp-content/uploads/2026/03/president-trumps-cyber-strategy-for-america.pdf"&gt;Trump administration’s National Cyber Strategy&lt;/a&gt;, which emphasizes the right to privacy for Americans and their data.&lt;/p&gt;
+
+
+
+&lt;p&gt;“These new demands set an alarming precedent that is seemingly contrary to the Administration’s longstanding support for the privacy of U.S. citizens’ data,” they wrote.&lt;/p&gt;
+
+
+
+&lt;p&gt;The senators also laid out the details of a data-sharing agreement between the U.S. and Uganda that were first reported by ProPublica. The deal demanded that Uganda provide the U.S. — and its contractors — with logins “or other secure access mechanisms” to directly enter the nation’s health data systems.&lt;/p&gt;
+
+
+
+&lt;p&gt;“While global health programs have historically included data sharing components,” the senators wrote, “they have never required direct access to privileged electronic systems for U.S. government representatives.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The letter ends with more than a dozen questions for Rubio, including why the State Department has not made the health care agreements public, as federal law requires, and whether any of the data will be shared with “U.S.-based third parties for any commercial purpose, including to train any artificial intelligence models.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The senators also asked what privacy rights foreign citizens will have over data that is transferred to the U.S. and how those rights will be enforced in the case of a data breach or another unethical use of their personal information.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;Background:&lt;/strong&gt; After the Trump administration &lt;a href="https://www.propublica.org/series/the-end-of-aid"&gt;dismantled the U.S. Agency for International Development&lt;/a&gt; and drastically reduced funding for international health work done by the Centers for Disease Control and Prevention, Congress required the executive branch to continue providing foreign aid. The State Department has since faced the challenge of finding new ways to get the funding to countries, ensure that it was being spent wisely and address potential pandemics. The task has been especially challenging because the administration cut ties with most of the international partners and fired staff the government had previously relied on to carry out this complex work.&lt;/p&gt;
+
+
+
+&lt;p&gt;In the past, &lt;a href="https://www.state.gov/pepfar"&gt;PEPFAR&lt;/a&gt;, the U.S. program that provides aid for treating and preventing HIV around the world, built its own systems to handle anonymized data, separate from foreign government health records. In contrast, the Ugandan agreement provides the U.S. with direct access to the government’s own health data systems.&lt;/p&gt;
+
+
+
+&lt;p&gt;Through separate agreements, the U.S. has also arranged for countries to provide it with specimens of pathogens that could cause pandemics, along with related information.&lt;/p&gt;
+
+
+
+&lt;p&gt;The effort to establish these new aid arrangements was led by Brad Smith, an entrepreneur who founded three healthcare companies, one of which sold for a reported $2.7 billion. Before joining the State Department, Smith &lt;a href="https://www.nytimes.com/2024/12/06/us/politics/elon-musk-doge-brad-smith-trump.html"&gt;led the government efficiency panel&lt;/a&gt; that would become the Department of Government Efficiency and oversaw some &lt;a href="https://www.hhs.gov/hhs-big-wins-maha/index.html#:~:text=April%2015:%20Secretary%20Kennedy%20joined,B%20in%20COVID%2Drelated%20grants"&gt;$67 billion&lt;/a&gt; in cuts to the Department of Health and Human Services.&lt;/p&gt;
+
+
+
+&lt;p&gt;The U.S. agreement with Uganda provides up to $1.7 billion in aid for HIV, tuberculosis and malaria, among other diseases. As a condition, the deal calls for the sharing of aggregated data with all personally identifiable information removed and specifies that the information should be used for delivering and auditing healthcare services. But experts told ProPublica that it is possible to reverse-engineer data that has been anonymized.&lt;/p&gt;
+
+
+
+&lt;p&gt;The shift in the approach to health data is part of the &lt;a href="https://www.state.gov/america-first-global-health-strategy"&gt;America First Global Health Strategy&lt;/a&gt;, which is intended to make America “more prosperous” and “promote American health innovations.” Rubio &lt;a href="https://www.state.gov/wp-content/uploads/2025/09/America-First-Global-Health-Strategy-Report.pdf"&gt;explained in September&lt;/a&gt; that under this new strategy, aid will be given “in a way that directly benefits the American people and directly promotes our national interest.”&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;Why It Matters:&lt;/strong&gt; Privacy experts say that, if health data is mishandled under the agreements, it could have serious consequences. Revealing healthcare histories, including whether someone has had an abortion, a mental health condition, substance-use treatment or a sexually transmitted disease can be devastating anywhere. In Africa, research has shown it can lead to discrimination and &lt;a href="https://pubmed.ncbi.nlm.nih.gov/27037140/"&gt;violence&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;In the age of artificial intelligence, health data has become especially valuable. But the agreements reviewed by ProPublica provide no guarantee that Africans subject to them will have a say in how their data is used or whether they would receive any potential financial benefits.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;Response:&lt;/strong&gt; The State Department declined to answer specific questions about the senators’ letter, saying that it does not respond to questions about congressional correspondence. In a statement sent to ProPublica, a State Department spokesperson defended the data requirements in the health agreements.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Neither the U.S. government nor any private American companies receive or review any personally identifiable information (PII) under these data sharing agreements,” the statement said, going on to note that the new deals “share only the same kinds of aggregated, de-identified data that has been shared and used for years in the fight against HIV/AIDS, malaria, tuberculosis, and other diseases. All data sharing is consistent with each country’s laws and approvals.” The spokesperson also said no country has been coerced to sign the agreements with the U.S.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/senators-letter-health-data-africa-humanitarian-aid"&gt;Senators Criticize Trump Administration’s Demands to Access Health Data as a Condition for Lifesaving Aid&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Wed, 19 Aug 2026 10:00:00 +0000</pubDate></item><item><title>The $1 Trillion Black Box</title><link>https://www.propublica.org/article/military-defense-spending-budget-series</link><description>&lt;figure&gt;&lt;img alt="A bar chart showing appropriations for select government agencies and departments in 2026. Appropriations for the Department of Defense were over $1 trillion, resulting in one long bar that dwarfs the bars representing appropriations for every other major agency and department. The proposed increase for the Department of Defense in 2027 would bring that number to nearly 1.5 trillion." src="https://www.propublica.org/wp-content/uploads/2026/08/Screenshot-2026-08-18-at-2.07.15-PM.png?w=1149" /&gt;&lt;/figure&gt;
+&lt;p&gt;The sums are vast, but the explanations for the spending range from vague to inscrutable. Consider these items in &lt;a href="https://www.congress.gov/bill/119th-congress/house-bill/7148?s=7&amp;amp;r=3"&gt;the law&lt;/a&gt; that funded the Department of Defense this year:&lt;/p&gt;
+
+
+
+&lt;p&gt;For “Other Procurement, Air Force”: $32.6 billion. For “Research, Development, Test and Evaluation, Defense-Wide”: $35.2 billion. And for “supplies and associated support services” related to U.S. Code Title 10 Section 3601 subsection(c)(3)(B) clauses (i) through (iv): a mere $650 million.&lt;/p&gt;
+
+
+
+&lt;p&gt;Determining what, exactly, all this public money is paying for requires cross-referencing thousands of pages of financial tables, accounting records and congressional committee documents that will leave all but the most determined budgeting sleuth at a loss. Yet this is how the U.S. government explains its funding decisions for the most expensive military in the world. And the cost is growing.&lt;/p&gt;
+
+
+
+&lt;p&gt;“There’s no way that you can follow the money, because it keeps getting twisted like a Rubik&amp;#8217;s Cube,” said John Ferrari, a retired Army major general and now a nonresident&amp;nbsp; senior fellow at the American Enterprise Institute. “None of it is set up to be transparent.”&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica is setting out to untwist this Rubik&amp;#8217;s Cube in a series of investigative articles, and &lt;a href="https://www.propublica.org/getinvolved/share-military-defense-spending-tips"&gt;we’re asking for your help&lt;/a&gt;. In the months to come, we will grapple with how President Donald Trump is spending taxpayer money at the Department of Defense (or the Department of War, as his administration calls it). With your assistance, we hope to emerge with vital, previously untold investigative stories.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;While accounting is rarely the stuff of action thrillers, the black box that is the Pentagon budget contains a world of grandiose plans and staggering consequences, from extraordinarily expensive jets, ships and missiles, to high-stakes projects gone terribly awry, to closed-door dealmaking with the world’s most powerful arms sellers. (Consider our first story in this series, about the &lt;a href="https://www.propublica.org/article/general-dynamics-artillery-factory-failed"&gt;epic dysfunction of an artillery factory bankrolled by $533 million from the U.S. Army&lt;/a&gt;.)&lt;/p&gt;
+
+
+
+&lt;aside class="wp-block-propublica-aside bb--size-small-right p-bb--size-small-right"&gt;
+	
+	
+
+&lt;h3 class="wp-block-heading" id="h-what-is-propublica"&gt;What Is ProPublica?&lt;/h3&gt;
+
+
+
+&lt;p&gt;ProPublica is a nonpartisan, nonprofit newsroom that publishes investigative reporting in the public interest. Since 2008 we’ve produced in-depth reporting on the military, including &lt;a href="https://www.propublica.org/article/how-navy-spent-billions-littoral-combat-ship"&gt;our investigation&lt;/a&gt; into billions of dollars that the Navy spent on warships with rampant and serious flaws and &lt;a href="https://www.propublica.org/series/navy-accidents-pacific-7th-fleet"&gt;our series on&lt;/a&gt; fatal Navy accidents, which &lt;a href="https://www.pulitzer.org/winners/t-christian-miller-megan-rose-and-robert-faturechi-propublica"&gt;won the Pulitzer Prize&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-what-happens-if-i-reach-out-to-you"&gt;What Happens if I Reach Out to You?&lt;/h3&gt;
+
+
+
+&lt;p&gt;Our reporters speak to people every day who want to share information but fear retribution. Our reputation is built on protecting sources, and we take that responsibility seriously. You can request to speak on background, which means you would not be named in our stories.&lt;/p&gt;
+
+
+
+&lt;p&gt;Here is more information on &lt;a href="https://www.propublica.org/tips/"&gt;getting in touch securely&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex"&gt;
+&lt;div class="wp-block-button"&gt;&lt;a class="wp-block-button__link wp-element-button" href="https://signal.me/#eu/f5-Vi5Ix8PRVkiTi7KNaUyXypqYsnSW3jJaTZxyZs9AiKY0Bsx9GwLwXERpS729f"&gt;Contact Us on Signal&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+	&lt;/aside&gt;
+
+
+
+&lt;p&gt;The scale is hard to fathom. Congress appropriated $1 trillion for defense this year, &lt;a href="https://www.whitehouse.gov/wp-content/uploads/2026/04/budget_fy2027.pdf#page=83"&gt;more than&lt;/a&gt; the combined appropriations for agencies overseeing health, veterans affairs, education, housing, agriculture and justice — twice as much, in fact. If the president prevails in his priorities for next year’s budget, defense spending will soar dramatically higher still, to $1.5 trillion. That &lt;a href="https://www.taxpayer.net/national-security/pentagon-budget-hearings-scratch-the-surface/"&gt;would be more&lt;/a&gt;, adjusted for inflation, than the country spent annually on defense during the height of World War II. The Pentagon’s balance sheets are opaque even to the Pentagon itself: The agency as a whole &lt;a href="https://www.pogo.org/fact-sheets/fact-sheet-auditing-the-department-of-defense"&gt;has never received a passing grade&lt;/a&gt; on a comprehensive financial audit. (The Department of Defense did not respond to a request for comment.)&lt;/p&gt;
+
+
+
+&lt;p&gt;One thing is clear: Vast sums are funneled into developing costly weapons systems that often come in over budget, get delivered behind schedule or are rendered obsolete by the time they’re finished — if they’re finished at all.&lt;/p&gt;
+
+
+
+&lt;p&gt;These poor outcomes follow grand promises. The Zumwalt class of naval destroyers was &lt;a href="https://investor.northropgrumman.com/news-releases/news-release-details/photo-release-us-navy-awards-northrop-grumman-90-million-long"&gt;lauded for its&lt;/a&gt; &amp;#8220;affordable and flexible design.&amp;#8221; A ground-control system for GPS satellites called Next Generation Operational Control System &lt;a href="https://raytheon.mediaroom.com/index.php?s=43&amp;amp;item=1504"&gt;was billed&lt;/a&gt; the “best-value GPS control system for the future.” And the F-35 jet was &lt;a href="https://www.deseret.com/2001/10/29/19613588/lockheed-gets-fighter-contract/"&gt;promised as&lt;/a&gt; “a truly remarkable, capable and affordable multirole fighter” that would be built “on schedule and on cost.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Each of these programs went years past their original delivery deadlines and cost far more than originally budgeted. In 1998, the price tag for Zumwalts was estimated at $1.5 billion per ship, &lt;a href="https://www.gao.gov/assets/gao-24-106831.pdf#page=145"&gt;according to the Government Accountability Office&lt;/a&gt;. Now the expected price exceeds $10 billion per ship (in part because the Navy reduced the quantity it ordered). Expected costs for the GPS control system &lt;a href="https://www.gao.gov/assets/gao-26-108457.pdf#page=195"&gt;increased&lt;/a&gt; from $4.5 billion to over $7.5 billion. And developing, producing and maintaining the F-35 is anticipated to &lt;a href="https://www.gao.gov/blog/f-35-will-now-exceed-2-trillion-military-plans-fly-it-less"&gt;require $2 trillion&lt;/a&gt;, making it the DOD&amp;#8217;s most expensive weapon system in history,&lt;a href="https://www.gao.gov/products/gao-23-106098"&gt; according to the GAO&lt;/a&gt;. (A Lockheed Martin spokesperson called the jet “a critical capability for the United States and our allies” and said the company “is proud to serve as its prime contractor.”)&lt;/p&gt;
+
+
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="Three charts showing the amount by which the F-35 fighter jet, GPS control system and Zumwalt-class destroyer overran their early cost estimates. The F-35 fighter jet went from $101 million per plane to $181 million. The GPS control system grew from 4.5 billion to 7.6 billion. The Zumwalt jumped from $1.5 billion to $10.4 billion per ship. " class="wp-image-91085" height="1016" src="https://www.propublica.org/wp-content/uploads/2026/08/cost_increase_fallback.png?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;Estimates include research and development costs. The Zumwalt increase was in part because the program was reduced from 32 ships to three. All numbers are in 2024 dollars.&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;After the delays and cost increases, these projects have not exactly delivered reliable marvels. Only three of the originally expected 32 Zumwalts have been built. &lt;a href="https://www.spaceforce.mil/News/Article-Display/Article/4465024/ussf-terminates-program-for-the-global-positioning-system-next-generation-opera/"&gt;The GPS system was canceled&lt;/a&gt; — after 16 years and $6.27 billion in program costs, including payments to defense contractor RTX (formerly Raytheon Technologies). And F-35s are able to perform all of their missions &lt;a href="https://www.businessinsider.com/falling-f-35-mission-capable-rates-report-2026-6"&gt;only a quarter&lt;/a&gt; of the time.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Experts in defense spending cite many systemic causes for such outcomes, including the Pentagon’s frequent preference for &lt;a href="https://www.pogo.org/analyses/exquisite-defense-fails-in-practice"&gt;complex designs&lt;/a&gt;, its habit of &lt;a href="https://www.jalopnik.com/the-pentagons-concurrency-myth-is-now-available-in-supe-1689810660/"&gt;starting production&lt;/a&gt; before the design has been finalized and, not least, its dependency on companies operating virtual monopolies over niche defense products. There are few lasting consequences for contractors who fail to deliver, the experts said. “Industry just says, ‘Shucks, write us another check,’” said one defense congressional staffer, who requested anonymity to speak about internal defense spending deliberations. “Congress just throws cash at the problem.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Other types of notable figures abound, like the &lt;a href="https://openthebooks.substack.com/p/pentagon-should-focus-on-defense"&gt;$7 million&lt;/a&gt; that the Pentagon reportedly spent on lobster tail in one month last year, the &lt;a href="https://www.federaltimes.com/acquisition/regulations/2022/11/28/far-too-complicated-procurement-rules-hurt-contracting-report-says/"&gt;thousands of pages&lt;/a&gt; of regulations that would-be Pentagon contractors must navigate, the &lt;a href="https://www.washingtonpost.com/business/2019/06/08/military-parts-supplier-transdigm-draws-scrutiny-over-prices/"&gt;4,000%&lt;/a&gt; by which a company was found to be marking up products sold to the DOD and the $111 million that RTX fraudulently extracted from the Pentagon by misleading the agency, &lt;a href="https://www.justice.gov/usao-edny/pr/raytheon-company-pay-over-950-million-connection-foreign-bribery-export-control-and"&gt;according to the Department of Justice&lt;/a&gt;. (In 2024, RTX admitted to engaging in two schemes to defraud the Pentagon, including for Patriot missile systems, and paid over $950 million to resolve federal investigations. RTX did not respond to a request for comment.)&lt;/p&gt;
+
+
+
+&lt;p&gt;Those in positions to reform U.S. military spending can benefit from the high-spending status quo. Former four-star generals, Pentagon officials and congressional staffers alike find a &lt;a href="https://quincyinst.org/research/march-of-the-four-stars-the-role-of-retired-generals-and-admirals-in-the-arms-industry/#"&gt;welcome reception&lt;/a&gt; in the industry they once oversaw. Defense spending bills present &lt;a href="https://www.taxpayer.net/national-security/the-rising-cost-of-backdoor-earmarks-in-the-pentagon-budget/"&gt;excellent opportunities&lt;/a&gt; for members of Congress to direct jobs to their districts. And the largest defense firms &lt;a href="https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"&gt;enjoy&lt;/a&gt; &lt;a href="https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm"&gt;annual&lt;/a&gt; &lt;a href="https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"&gt;profits&lt;/a&gt; in the &lt;a href="https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm"&gt;billions&lt;/a&gt; of &lt;a href="https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"&gt;dollars&lt;/a&gt;.&lt;/p&gt;
+
+
+
+
+
+&lt;p&gt;This windfall ends up in the hands of a powerful few. From 2020 to 2024, just five companies — Lockheed Martin, Boeing, General Dynamics, RTX and Northrop Grumman — received DOD contracts worth a combined &lt;a href="https://costsofwar.watson.brown.edu/paper/profits-war-top-beneficiaries-pentagon-spending-2020-2024"&gt;$771 billion&lt;/a&gt;. (General Dynamics and Boeing declined to comment. Northrop Grumman and Lockheed Martin did not respond to requests for comment on the value of their DOD contracts.)&lt;/p&gt;
+
+
+
+&lt;p&gt;None of this is a secret. It was four decades ago, during another military buildup under a Republican president, that reports of the Pentagon paying &lt;a href="https://www.nytimes.com/1984/06/13/us/congress-the-provacative-saga-of-the-400-hammer.html"&gt;$400 for a hammer&lt;/a&gt; led a presidential commission to study wasteful defense spending. It’s because this dynamic has been allowed to persist (despite periodic reform efforts) that ProPublica believes the topic deserves renewed attention.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The current administration, for its part, says that it is undertaking its own reforms, &lt;a href="https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-prioritizes-the-warfighter-in-defense-contracting/"&gt;limiting stock buybacks&lt;/a&gt; by defense contractors, &lt;a href="https://www.wsj.com/politics/national-security/pentagon-weapon-purchases-startups-4919d870"&gt;boosting new entrants&lt;/a&gt; to the defense industry and &lt;a href="https://www.war.gov/News/News-Stories/Article/Article/4221071/dod-will-pass-audit-by-2028-comptroller-confirms/"&gt;promising new financial accountability&lt;/a&gt;. Yet some fear Pentagon spending is becoming even more unrestrained in the second Trump era. Two of Trump’s marquee Pentagon programs, &lt;a href="https://www.csis.org/analysis/golden-fleets-battleship-will-never-sail"&gt;panned&lt;/a&gt; by some as &lt;a href="https://jacobin.com/2025/11/trump-golden-dome-nuclear-defense"&gt;boondoggles&lt;/a&gt;, are estimated to collectively cost more than $1 trillion. Companies connected to the president’s &lt;a href="https://www.washingtonpost.com/technology/interactive/2026/07/13/trumps-sons-invest-heavily-defense-fathers-administration-pours-money/?itid=lk_inline_manual_2"&gt;family&lt;/a&gt; and &lt;a href="https://www.propublica.org/article/trump-administration-financial-disclosures-steve-feinberg"&gt;appointees&lt;/a&gt; have scooped up numerous DOD deals. The administration &lt;a href="https://federalnewsnetwork.com/defense-news/2026/07/cuts-to-dods-independent-testing-office-increase-risk-of-undetected-flaws-in-weapons/"&gt;gutted the office&lt;/a&gt; that tests weapons systems for safety and efficacy. All in all, Lockheed Martin CEO Jim Taiclet &lt;a href="https://www.thestreet.com/investing/stocks/lockheed-martin-ceo-sends-strong-2-word-message-on-middle-east"&gt;told investors&lt;/a&gt; in April: “This is a golden opportunity right now based on who’s in government.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Not everyone views U.S. military spending as excessive — some defense hawks have spent years clamoring for more of it. Measured as a percentage of gross domestic product, they note, U.S. defense spending has fallen from previous highs. A large chunk of the defense budget goes toward paying the salaries of service members. And even if they take longer and cost more than expected, American defense products are sought after the world over. “Weapons are expensive because our standards are high,” said longtime defense lobbyist Jim Dyer. “The outcomes are good.”&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica is setting out to examine military spending and its outcomes. If you have worked in the world of defense budgeting, spending or contracting, &lt;a href="https://www.propublica.org/getinvolved/share-military-defense-spending-tips"&gt;we’d like to hear from you&lt;/a&gt;.&lt;/p&gt;
+
+
+&lt;div class="wp-block-propublica-callout"&gt;
+	
+&lt;div class="wp-block-group story-card is-layout-flow wp-block-group-is-layout-flow"&gt;
+
+
+&lt;div class="wp-block-group story-card__description is-layout-flow wp-block-group-is-layout-flow"&gt;&lt;h2 class="story-card__hed wp-block-post-title"&gt;&lt;a href="https://www.propublica.org/getinvolved/share-military-defense-spending-tips" target="_self"&gt;Do You Know About U.S. Military Spending? Help ProPublica Understand Where the Money Goes.&lt;/a&gt;&lt;/h2&gt;
+
+
+&lt;p class="story-card__dek wp-block-propublica-dek"&gt;
+	Many Pentagon projects face delays, budget increases and performance issues. The causes of these problems are often opaque to the taxpayers who foot the bill. Help point us to the most important stories.&lt;/p&gt;
+
+
+
+&lt;div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex"&gt;
+&lt;div class="wp-block-button callout-button"&gt;&lt;a class="wp-block-button__link wp-element-button" href="https://www.propublica.org/getinvolved/share-military-defense-spending-tips"&gt;Share Your Experience&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/military-defense-spending-budget-series"&gt;The $1 Trillion Black Box&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate></item><item><title>Do You Know About U.S. Military Spending? Help ProPublica Understand Where the Money Goes.</title><link>https://www.propublica.org/getinvolved/share-military-defense-spending-tips</link><description>&lt;figure&gt;&lt;img alt="A grid of images including a toppling stack of coins, the Pentagon and fighter jets. They are overlaid with bright purple and orange colors." src="https://www.propublica.org/wp-content/uploads/2026/07/20260727-Gordon-DoD-callout-lead_maxHeight_3000_maxWidth_3000.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt; Illustration by Shoshana Gordon/ProPublica. Source images: Air Force photo by Airman 1st Class Francine D. Martin, Army National Guard photo by Sgt. 1st Class Brandon Nelson, Stuart Lutz/Gado/Getty Images, Jake Warga/Corbis via Getty Images, Mondadori Portfolio via Getty Images, Getty, U.S. Treasury via Wikimedia Commons.&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;ProPublica is examining U.S. military budgeting, spending and contracting, and we’re asking for your help.&lt;/p&gt;
+
+
+
+&lt;p&gt;We’ve spent years talking to people who’ve worked in &lt;a href="https://www.propublica.org/series/disposable-army"&gt;the defense industry&lt;/a&gt;, &lt;a href="https://www.propublica.org/series/navy-accidents-pacific-7th-fleet"&gt;the Pentagon&lt;/a&gt; and &lt;a href="https://www.propublica.org/article/hell-at-abbey-gate-chaos-confusion-and-death-in-the-final-days-of-the-war-in-afghanistan"&gt;the armed services&lt;/a&gt;, so we know that these topics are critically important.&lt;strong&gt; &lt;/strong&gt;Every day, Pentagon contracting officers, defense industry workers, congressional staffers and others make decisions that affect the most expensive military in the world, with great consequences for the safety of soldiers and for the country at large. Yet it’s well documented that, even when those involved have good intentions,&lt;strong&gt; &lt;/strong&gt;many Pentagon projects end up &lt;a href="https://www.propublica.org/article/how-navy-spent-billions-littoral-combat-ship"&gt;mired in delays&lt;/a&gt;, &lt;a href="https://www.stripes.com/theaters/us/2025-09-03/f35-fighter-modernization-gao-report-18969803.html"&gt;cost overruns&lt;/a&gt; and &lt;a href="https://thedefensepost.com/2026/07/10/us-army-ivas-goggles-gao/"&gt;performance issues&lt;/a&gt;. The causes of these problems are often opaque to the taxpayers who foot the bill.&lt;/p&gt;
+
+
+
+&lt;p&gt;“There’s no way that you can follow the money, because it keeps getting twisted like a Rubik&amp;#8217;s Cube,” said John Ferrari, a retired Army major general and now a nonresident senior fellow at the American Enterprise Institute. “None of it is set up to be transparent.”&lt;/p&gt;
+
+
+
+&lt;aside class="wp-block-propublica-aside bb--size-small-right p-bb--size-small-right"&gt;
+	
+	
+
+&lt;h3 class="wp-block-heading" id="h-what-is-propublica"&gt;What Is ProPublica?&lt;/h3&gt;
+
+
+
+&lt;p&gt;ProPublica is a nonpartisan, nonprofit newsroom that publishes investigative reporting in the public interest. Since 2008 we’ve produced in-depth reporting on the military, including &lt;a href="https://www.propublica.org/article/how-navy-spent-billions-littoral-combat-ship"&gt;our investigation&lt;/a&gt; into billions of dollars that the Navy spent on warships with rampant and serious flaws and &lt;a href="https://www.propublica.org/series/navy-accidents-pacific-7th-fleet"&gt;our series on&lt;/a&gt; fatal Navy accidents, which &lt;a href="https://www.pulitzer.org/winners/t-christian-miller-megan-rose-and-robert-faturechi-propublica"&gt;won the Pulitzer Prize&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-what-happens-if-i-reach-out-to-you"&gt;What Happens if I Reach Out to You?&lt;/h3&gt;
+
+
+
+&lt;p&gt;Our reporters speak to people every day who want to share information but fear retribution. Our reputation is built on protecting sources, and we take that responsibility seriously. You can request to speak on background, which means you would not be named in our stories.&lt;/p&gt;
+
+
+
+&lt;p&gt;Here is more information on &lt;a href="https://www.propublica.org/tips/"&gt;getting in touch securely&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex"&gt;
+&lt;div class="wp-block-button"&gt;&lt;a class="wp-block-button__link wp-element-button" href="https://signal.me/#eu/f5-Vi5Ix8PRVkiTi7KNaUyXypqYsnSW3jJaTZxyZs9AiKY0Bsx9GwLwXERpS729f"&gt;Contact Us on Signal&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+	&lt;/aside&gt;
+
+
+
+&lt;p&gt;ProPublica is setting out to untwist this Rubik&amp;#8217;s Cube with the help of those who understand the issues best. These topics are especially relevant right now, with Congress considering the president’s proposal to increase the defense budget to &lt;a href="https://www.war.gov/News/News-Stories/Article/Article/4465551/15-trillion-budget-request-prioritizes-service-members-modernization/"&gt;a record $1.5 trillion&lt;/a&gt; next year. To help the public understand what’s really at stake here, we need to speak to experts in this world,which means anyone who knows how the Pentagon is spending taxpayer money and what defense contractors are doing with it.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;We especially want to learn from those who can help us understand whether things are working as they should. In &lt;a href="https://www.propublica.org/article/general-dynamics-artillery-factory-failed"&gt;our first story&lt;/a&gt; in this series, we spoke to dozens of people who’ve worked for General Dynamics, the Army and the Pentagon. Many of them spoke to us because they felt that things they were seeing on the job weren’t good uses of taxpayer money or weren’t helping to keep the country safe.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;You can reach us any time on Signal at 917-512-0201. Signal is encrypted, which means your messages cannot be read by anyone other than you and ProPublica. &lt;/strong&gt;ProPublica also accepts documents and tips via &lt;a href="https://www.propublica.org/tips/"&gt;SecureDrop and postal mail&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;Protecting sources is vital to our work. We understand how sensitive and important this issue is.&lt;/p&gt;
+
+
+
+&lt;p&gt;If you are less concerned about keeping communication confidential, you can also reach us &lt;a href="mailto:jesse.coburn@propublica.org"&gt;via email&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;We’re interested in any information you can share.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/getinvolved/share-military-defense-spending-tips"&gt;Do You Know About U.S. Military Spending? Help ProPublica Understand Where the Money Goes.&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate></item><item><title>Measles Used to Be in Our Rearview Mirror. Now Cases Are Reaching Record Highs.</title><link>https://www.propublica.org/article/measles-cases-vaccines</link><description>&lt;figure&gt;&lt;img alt="There is a large sign in the foreground pointing toward the direction of the emergency room of a hospital, while another sign in the background points to a measles testing location." src="https://www.propublica.org/wp-content/uploads/2026/08/GettyImages-2201702057_e9c0b4.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt;Hospitals set up special testing sites to prevent measles patients from spreading the disease in waiting rooms. The virus can linger in the air for up to two hours after an infected person leaves. Jan Sonnenmair/Getty Images&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The U.S. recently reached a grim milestone: As of July 23, more measles cases have been reported to the Centers for Disease Control and Prevention than in any year since 1991. It took less than seven months to blow past the three-decade high recorded last year.&lt;/p&gt;
+
+
+
+&lt;p&gt;This potentially deadly disease is easily prevented. Shots are widely available and, in many cases, free. Still, since the beginning of last year, more than 4,850 people here have been infected, and three have died. Among them were two unvaccinated girls in West Texas whose deaths made national headlines.&lt;/p&gt;
+
+
+
+&lt;p&gt;It may feel like the continuous stream of cases is just the way things are now. But it is dangerous to shrug off the resurgence of measles. &lt;a href="https://www.propublica.org/article/rfk-jr-vaccine-agenda-childhood-plagues"&gt;In a story I reported earlier this year&lt;/a&gt;, I showed what’s happened in parts of the world that have let their guard down to vaccine-preventable diseases. My reporting found that long-forgotten scourges roared back, killing and disabling children. Even countries that made what seemed like subtle changes to immunization policies suffered disastrous consequences years later. &lt;/p&gt;
+
+
+
+&lt;div class="wp-block-propublica-lead-in"&gt;
+&lt;h3 class="wp-block-heading" id="h-read-more"&gt;Read More&lt;/h3&gt;
+
+
+
+&lt;p&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-propublica-story-promo"&gt;
+	&lt;a class="story-promo" href="https://www.propublica.org/article/rfk-jr-vaccine-agenda-childhood-plagues"&gt;
+				&lt;div class="story-promo__art"&gt;
+			&lt;img alt="" class="attachment-propublica-story-promo size-propublica-story-promo wp-post-image" height="306" src="https://www.propublica.org/wp-content/uploads/2026/03/20260316-HHS-doomsday-rubella.jpg?w=459&amp;amp;h=306&amp;amp;crop=1" width="459" /&gt;		&lt;/div&gt;
+				&lt;div class="story-promo__info"&gt;
+			&lt;strong class="story-promo__hed"&gt;How Robert F. Kennedy Jr.’s Vaccine Agenda Risks a Resurgence of Deadly Childhood Plagues&lt;/strong&gt;
+		&lt;/div&gt;
+	&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;Babies were born blind, deaf and with intellectual disabilities because their mothers caught rubella in the early weeks of pregnancy. Parents saw why diphtheria used to be known as “the strangling angel of children.” Doctors told me they couldn’t undo the damage when these horrors returned. Modern medicine can do a lot of things, but it can’t reverse paralysis from polio.&lt;/p&gt;
+
+
+
+&lt;p&gt;The story also showed how Robert F. Kennedy Jr., the nation’s top health official, and President Donald Trump have been transforming a government that for decades promoted the lifesaving benefits of shots into one that sows doubts about their safety. Last week, the president issued another &lt;a href="https://www.whitehouse.gov/presidential-actions/2026/08/delivering-gold-standard-childhood-vaccine-recommendations-for-americans/"&gt;executive order&lt;/a&gt; that’s sure to fuel further hesitancy about the shot that has &lt;a href="https://www.factcheck.org/2026/08/trumps-false-mmr-vaccine-claims/"&gt;protected children from measles, mumps and rubella for decades&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;It’s a sharp departure for a government that, since the 1960s and with bipartisan support, built vaccination programs that shielded kids from deadly and disabling diseases. Federal and state health leaders strengthened those policies based on lessons learned from measles outbreaks. That’s because measles, among the most contagious diseases in history, is almost always the first vaccine-preventable disease to strike when immunization rates fall.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-full bb--size-medium p-bb--size-medium"&gt;&lt;img alt="A woman removes a sign, while a second sign announces a vaccine clinic outside a middle school." class="wp-image-90327" height="1707" src="https://www.propublica.org/wp-content/uploads/2026/08/GettyImages-2237276902_b3362f.jpg?w=2560" width="2560" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;Some U.S. schools have set up vaccination clinics as immunization rates have dropped in many parts of the country.&lt;/span&gt; &lt;span class="attribution__credit"&gt;Sarah L. Voisin/The Washington Post via Getty Images&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;In my many months of reporting for that story, I learned that measles is like the bright dye that plumbers flush through pipes to find leaks in a complex system. The continued appearance of the virus’ telltale rash in state after state since last year warns of cracks in our once-solid protection, leaving communities vulnerable to other deadly contagions.&lt;/p&gt;
+
+
+
+&lt;p&gt;My reporting also found that access to vaccines may be in peril: Since last year, Kennedy has been considering changes to an obscure but crucial government program that could prompt the few companies that make vaccines for American kids to flee the U.S. market. If that were to happen, even parents who still want vaccines for their kids wouldn’t be able to get them.&lt;/p&gt;
+
+
+
+&lt;p&gt;A spokesperson for the Department of Health and Human Services said the agency has not limited access to vaccines. In an email, the spokesperson wrote, “Secretary Kennedy believes that trust is rebuilt through an open review of safety data, the willingness to ask the hard questions, and ensuring the American people have all emerging information as soon as we know it.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Several dozen people who’ve worked on U.S. government vaccination programs here and around the world conveyed to me a sense of foreboding about America. They fear that children will wind up fighting for their lives against infections that have long been preventable.&lt;/p&gt;
+
+
+
+&lt;p&gt;“I think there always was a worst-case scenario,” said Dr. Melinda Wharton, who retired last September after more than three decades leading CDC immunization programs. “I don’t think I imagined it could or would be this bad.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Doctors I spoke to told me they had seen images of those diseases in textbooks, but these were problems medicine had solved long ago. They never thought they’d see an actual patient until an unvaccinated child lay before them, gravely ill with one of these ancient scourges.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;I’ll never forget what one German doctor, whose hospital treated an unvaccinated boy who later died of diphtheria, told me of the infection: “It was taught as history,” he said.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Here in the U.S., measles was taught as history, too. Now it isn’t.&lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity" /&gt;
+
+
+
+&lt;p&gt;We’ve been covering public health and vaccine policies for years. Let me walk you through reporting from my colleagues and me that helps show how we ended up here and where we might go.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="is-style-heading-kicker is-style-heading-kicker--1"&gt;Oct. 15, 2020&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading is-style-explanatory-hed is-style-explanatory-hed--2" id="h-inside-the-fall-of-the-cdc"&gt;&lt;a href="https://www.propublica.org/article/inside-the-fall-of-the-cdc"&gt;Inside the Fall of the CDC&lt;/a&gt;&lt;/h3&gt;
+
+
+
+&lt;p&gt;In 2020, I reported with my colleagues on how the world’s greatest public health organization was brought to its knees by COVID-19, the president and the capitulation of its own leaders. And we also foreshadowed how the government’s response to COVID-19 led to a loss of trust in public health institutions — a lingering resentment that RFK Jr. has tapped into. (The CDC and the White House declined to comment on this story.)&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p class="is-style-heading-kicker is-style-heading-kicker--3"&gt;March 28, 2025&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading is-style-explanatory-hed is-style-explanatory-hed--4" id="h-the-cdc-buried-a-measles-forecast-that-stressed-the-need-for-vaccinations"&gt;&lt;a href="https://www.propublica.org/article/measles-vaccine-rfk-cdc-report"&gt;The CDC Buried a Measles Forecast That Stressed the Need for Vaccinations&lt;/a&gt;&lt;/h3&gt;
+
+
+
+&lt;p&gt;At the beginning of the second Trump administration, I learned that CDC leaders ordered staff not to release their experts’ assessment that found the risk of catching measles was high in areas near outbreaks where vaccination rates were lagging.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;In an aborted plan to roll out the news, the agency would have emphasized the importance of vaccinating people against the disease that had then infected fewer than 500 people in 19 states, the records show. (At the time, the CDC told us that the agency decided against releasing the assessment “because it does not say anything that the public doesn’t already know” and that the agency continued to recommend vaccines as “the best way to protect against measles.”)&lt;/p&gt;
+
+
+
+&lt;p class="is-style-heading-kicker is-style-heading-kicker--5"&gt;July 17, 2025&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading is-style-explanatory-hed is-style-explanatory-hed--6" id="h-rfk-jr-wants-to-change-a-program-that-stopped-vaccine-makers-from-leaving-the-u-s-market-they-could-flee-again"&gt;&lt;a href="https://www.propublica.org/article/rfk-childhood-vaccines-vicp"&gt;RFK Jr. Wants to Change a Program That Stopped Vaccine Makers From Leaving the U.S. Market. They Could Flee Again.&lt;/a&gt;&lt;/h3&gt;
+
+
+
+&lt;p&gt;Not long after I broke the news about the buried measles forecast, I learned more about a vaccine program that RFK Jr. plans to overhaul, one that’s vital to Americans’ access to immunizations. I showed how dramatic changes to this little-known program — which offers payouts for people who suffer rare side effects from shots without having to prove that drugmakers were negligent — &lt;a href="https://www.propublica.org/article/rfk-childhood-vaccines-vicp"&gt;could prompt vaccine makers to stop selling them here&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;(HHS declined to answer detailed questions about Kennedy’s plans. Previously, an HHS spokesperson had said that Kennedy is “not anti-vaccine — he is pro-safety.”)&lt;/p&gt;
+
+
+
+&lt;p&gt;That story laid bare how surprisingly fragile the nation’s vaccine system is. Kennedy still hasn’t revealed what he plans to do.&lt;/p&gt;
+
+
+
+&lt;p class="is-style-heading-kicker is-style-heading-kicker--7"&gt;March 27, 2026&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading is-style-explanatory-hed is-style-explanatory-hed--8" id="h-what-could-happen-if-americans-who-wanted-vaccines-couldn-t-get-them"&gt;&lt;a href="https://projects.propublica.org/childhood-vaccines-deaths-modeling/"&gt;What Could Happen if Americans Who Wanted Vaccines Couldn’t Get Them?&lt;/a&gt;&lt;/h3&gt;
+
+
+
+&lt;p&gt;Two Stanford epidemiologists had modeled the scenario. My colleague Lucas Waldron created a chilling visualization that allowed us to depict &lt;a href="https://projects.propublica.org/childhood-vaccines-deaths-modeling/"&gt;how many people could die or be disabled&lt;/a&gt; in 25 years if vaccines for polio, measles, rubella or diphtheria were no longer available.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica shared the key findings of that scenario with HHS. An agency spokesperson didn’t address the modeling but said “HHS has not limited access or insurance coverage to any FDA-approved vaccines” and routinely recommends the shots for children.&lt;/p&gt;
+
+
+
+&lt;p class="is-style-heading-kicker is-style-heading-kicker--9"&gt;June 8, 2026&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading is-style-explanatory-hed is-style-explanatory-hed--10" id="h-what-propublica-found-in-the-genetic-code-of-america-s-measles-outbreaks"&gt;&lt;a href="https://projects.propublica.org/measles-outbreak-analysis-utah-texas/"&gt;What ProPublica Found in the Genetic Code of America’s Measles Outbreaks&lt;/a&gt;&lt;/h3&gt;
+
+
+
+&lt;p&gt;As measles cases continued to rise, a team at the CDC was investigating whether the disease has become endemic in this country again. In June, my colleague Nat Lash and I showed how hard it will be for them to prove that it isn’t, after what Nat found when he &lt;a href="https://projects.propublica.org/measles-outbreak-analysis-utah-texas/"&gt;analyzed the genetic code of cases around the country&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;A CDC spokesperson told ProPublica that the agency was conducting a more comprehensive investigation and that genetic sequences “alone cannot determine whether” measles is endemic.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/measles-cases-vaccines"&gt;Measles Used to Be in Our Rearview Mirror. Now Cases Are Reaching Record Highs.&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Tue, 18 Aug 2026 09:00:00 +0000</pubDate></item><item><title>At “Quasi-Public” Private Schools, 100% of Students Get Tuition Vouchers. There’s Almost No Accountability.</title><link>https://www.propublica.org/article/private-schools-vouchers-wisconsin-atlas-preparatory</link><description>&lt;figure&gt;&lt;img alt="A two-story brick building with a set of brown doors and a sign that says Atlas Preparatory Academy." src="https://www.propublica.org/wp-content/uploads/2026/07/20260711-Alvarado-Vouchers-028_maxHeight_3000_maxWidth_3000.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt;Atlas Preparatory Academy, a private school in Milwaukee, Wisconsin. Every student relies on taxpayer dollars from one of the state’s four voucher programs to pay all or part of their tuition. Caleb Alvarado for ProPublica&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;At some point, my reporting colleagues and I began referring to them as the “100% schools.”&lt;/p&gt;
+
+
+
+&lt;p&gt;We were following the money that flows from states’ public coffers into private schools through vouchers when we noticed a subset of educational facilities where tax dollars cover all or a big part of the tuition for every student.&lt;/p&gt;
+
+
+
+&lt;p&gt;In essence, these were schools that were funded like public schools but didn’t operate with the same oversight or transparency.&lt;/p&gt;
+
+
+
+&lt;p&gt;Our reporting found that these types of private schools exist throughout the country and that in Wisconsin — where I’m based — there were 39 that fell into that category during the most recent school year. Together, they were educating 7,923 children and taking in roughly $87 million from vouchers offered by the state.&lt;/p&gt;
+
+
+
+&lt;p&gt;Atlas Preparatory Academy in Milwaukee was a 100% school in my city that had low test scores and declining enrollment while also receiving more than $4.3 million in voucher money for 357 students in grades K-12. It was one of the first schools I dug into, and immediately some of the facts I unearthed in public documents made me curious.&lt;/p&gt;
+
+
+
+&lt;p&gt;There was, for instance, the money being made by its board chair, who also appeared to serve as a school administrator. His compensation was more than $150,000 in 2024.&lt;/p&gt;
+
+
+
+&lt;p&gt;This dual role would be prohibited at a traditional public school in Wisconsin, though there are no such rules for private schools.&lt;/p&gt;
+
+
+
+&lt;p&gt;In another transaction that would raise alarm in a public school setting, the same board chair’s accounting firm received tens of thousands of dollars from the school for accounting and consulting.&lt;/p&gt;
+
+
+
+&lt;p&gt;During my reporting, it became clear that the school’s operations were not only discordant with public school policies but with basic governing standards for nonprofits, experts told me.&lt;/p&gt;
+
+
+
+&lt;p&gt;More than a decade ago, a Wisconsin Department of Public Instruction &lt;a href="https://web.archive.org/web/20160503192234/http://dpi.wi.gov/sites/default/files/imce/policy-budget/pdf/budget_voucher_memo.pdf#gsc.tab=0"&gt;research paper&lt;/a&gt; on what it called “choice schools” asked: “When is a private school really a public school?”&lt;/p&gt;
+
+
+
+&lt;p&gt;Though that question still resonates today, public officials supporting vouchers have yet to provide a clear answer.&lt;/p&gt;
+
+
+&lt;div class="wp-block-propublica-callout bb--size-small-right p-bb--size-small-right"&gt;
+	
+&lt;div class="wp-block-group story-card is-layout-flow wp-block-group-is-layout-flow"&gt;
+
+
+&lt;div class="wp-block-group story-card__description is-layout-flow wp-block-group-is-layout-flow"&gt;&lt;h2 class="story-card__hed wp-block-post-title"&gt;&lt;a href="https://www.propublica.org/getinvolved/help-propublica-report-on-education" target="_self"&gt;Help ProPublica Report on Education&lt;/a&gt;&lt;/h2&gt;
+
+
+&lt;p class="story-card__dek wp-block-propublica-dek"&gt;
+	Have you had trouble finding a school or using a voucher-style program? Do you have concerns about schools — public or private — in your area? Help us understand how families across the country are navigating their school options.&lt;/p&gt;
+
+
+
+&lt;div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex"&gt;
+&lt;div class="wp-block-button callout-button"&gt;&lt;a class="wp-block-button__link wp-element-button" href="https://airtable.com/appZB1CwhEVz9XzEq/pagLr7CSAR8lvPhQz/form"&gt;Share Your Experience&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+
+
+&lt;p&gt;Nor has there been any progress in Wisconsin or elsewhere in lining up the standards of private and public schools on a range of issues, even with the spectacular growth of private schools funded by taxpayer dollars.&lt;/p&gt;
+
+
+
+&lt;p&gt;Voucher schools, for instance, are not required to serve all children with disabilities. Public schools are.&lt;/p&gt;
+
+
+
+&lt;p&gt;Another major difference is transparency. In Wisconsin and elsewhere, information about public schools — good, bad or mundane — can be gleaned through open meetings, district YouTube channels and robust websites with detailed agendas, minutes, reports, statistics and information about enrollment, curriculum, special education services and more.&lt;/p&gt;
+
+
+
+&lt;p&gt;Districts have to abide by Wisconsin’s open records law, meaning that reams of records are available to anyone who formally requests them. Not so for the private schools. Voucher schools must, by law, have at least two opportunities a year for parents to meet with the governing board. But the schools do not have to make those meetings accessible to the general public.&lt;/p&gt;
+
+
+
+&lt;p&gt;In many states, private schools also don’t have to administer standardized tests or report those scores — in sharp contrast to the mandates for public schools. Wisconsin is different because it does require both students using vouchers and public school students to be tested, though parents can and do opt out.&lt;/p&gt;
+
+
+
+&lt;p&gt;In recent years, Atlas Prep has fared poorly on the state’s report card for schools, garnering the lowest rating: “fails to meet expectations,” or one star out of a possible five.&lt;/p&gt;
+
+
+
+&lt;p&gt;Not far from Atlas, Bay View High School, a public school, also has earned only one star on the state report card. Its website connects the public to the school’s improvement plan — its strategy to reduce dropouts and improve school culture — as well as information about local school council meetings and discipline methods, and about its science, technology, engineering, arts and math programming.&lt;/p&gt;
+
+
+
+&lt;p&gt;The Atlas Prep website includes a tab labeled “Build Your Own Curriculum.” When you click on it, nothing loads.&lt;/p&gt;
+
+
+
+&lt;p&gt;Though every student at the 100% schools we looked at relies on public funds for tuition, the money does not necessarily make up the institution’s total budget. The schools can take in additional revenue from investments, fundraising, grants or other means, but they are heavily dependent on tax dollars to maintain operations.&lt;/p&gt;
+
+
+
+&lt;p&gt;“If the choice schools are really some kind of quasi-public schools, then in keeping with national efforts to turnaround struggling schools, it may be necessary to subject low-performing choice schools to financial sanctions, turnaround efforts or even closure,” the state Department of Public Instruction suggested in its research paper.&lt;/p&gt;
+
+
+
+&lt;p&gt;That was back in 2011. Those types of accountability measures still do not exist.&lt;/p&gt;
+
+
+
+&lt;p&gt;Some key financial documents are available, however, for Wisconsin voucher schools — if you know where to look.&lt;/p&gt;
+
+
+
+&lt;div class="wp-block-propublica-lead-in bb--size-small-right p-bb--size-small-right"&gt;
+&lt;h3 class="wp-block-heading" id="h-read-more"&gt;Read More&lt;/h3&gt;
+
+
+
+&lt;p&gt;&lt;/p&gt;
+
+
+&lt;div class="wp-block-propublica-story-promo"&gt;
+	&lt;a class="story-promo" href="https://www.propublica.org/article/how-to-research-private-schools"&gt;
+				&lt;div class="story-promo__art"&gt;
+			&lt;img alt="" class="attachment-propublica-story-promo size-propublica-story-promo wp-post-image" height="306" src="https://www.propublica.org/wp-content/uploads/2026/07/propublica-final-2-2.jpg?w=459&amp;amp;h=306&amp;amp;crop=1" width="459" /&gt;		&lt;/div&gt;
+				&lt;div class="story-promo__info"&gt;
+			&lt;strong class="story-promo__hed"&gt;How to Research Private Schools Like an Investigative Reporter&lt;/strong&gt;
+		&lt;/div&gt;
+	&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+
+
+
+&lt;p&gt;Annual IRS information filings for many nonprofit schools are easily obtainable through ProPublica’s &lt;a href="https://projects.propublica.org/nonprofits/"&gt;Nonprofit Explorer page&lt;/a&gt;. And independent financial audits, required by the state, are available through the state Department of Public Instruction. I requested those for a handful of Wisconsin’s 100% schools, and I visited four.&lt;/p&gt;
+
+
+
+&lt;p&gt;One warm day in June, I stood in the lobby of one such school in Milwaukee, near a large fish tank. I’d sought days earlier to contact the woman running the school. An audit showed she was paying her own company rent for the building ($128,000 in one recent year). She put me off. “I’m not interested, ma&amp;#8217;am,&amp;#8221; she said via a phone in the foyer. “Please do not call us back again.”&lt;/p&gt;
+
+
+
+&lt;p&gt;On the other side of town, I rang the bell at Atlas Prep’s high school building and asked to speak to the executive director, Michelle Lukacs. I was informed she was headed to a meeting and could not speak with me.&lt;/p&gt;
+
+
+
+&lt;p&gt;By then, I was digging into Atlas’ finances, a process that would last several weeks and continue into July.&lt;/p&gt;
+
+
+
+&lt;p&gt;Over multiple emails, I shared with Lukacs what I was learning, including the compensation of the board chair, Steven E. Menden. A licensed certified public accountant, Menden had compiled the school’s IRS filing since its formation in 2001.&lt;/p&gt;
+
+
+
+&lt;p&gt;At times since then, Menden has been listed on the school&amp;#8217;s website as “board advisor.” His daughter, Kaitlyn Menden, was also among the school’s most highly compensated employees in 2024. Her package was $127,674 in salary and benefits for a job in “business services.” (In an email to me, she described her role as wearing “many hats” beyond that, citing human resources duties, “oversight of the school’s technology hardware and cloud resources” and “special projects.”)&lt;/p&gt;
+
+
+
+&lt;p&gt;In the past couple of years, records show, Steven Menden has taken on the role of board chairman. The fiscal year 2025 IRS form showed Menden putting in a 40-hour workweek for Atlas and earning $132,505 in pay plus $19,916 in additional benefits. What’s more, his accounting firm, Menden &amp;amp; Associates, had an $87,250 contract.&lt;/p&gt;
+
+
+
+&lt;p&gt;Lukacs defended the school’s compensation practices, noting in an email: “Every person on our team, regardless of their role, earns their compensation and is not overpaid.”&lt;/p&gt;
+
+
+
+&lt;p&gt;She explained that Menden is not compensated for his board service but for “Executive Management Services.”&lt;/p&gt;
+
+
+
+&lt;p&gt;It would be forbidden for a public school board member in Wisconsin to also have a district management job under a legal doctrine regarding roles that are “incompatible.”&lt;/p&gt;
+
+
+
+&lt;p&gt;“In essence, one cannot supervise oneself, which would include hiring and firing and disciplining oneself,” said Dan Rossmiller, executive director of the Wisconsin Association of School Boards.&lt;/p&gt;
+
+
+
+&lt;p&gt;State law governing public officials also prohibits school board members from having a private interest in any contract over $15,000 that they bid for, vote on, negotiate or participate in. Violators can be charged with &lt;a href="https://codes.findlaw.com/wi/crimes-ch-938-to-951/wi-st-946-13/"&gt;a low-level felony.&lt;/a&gt; There is no similar law that pertains to private school operators in Wisconsin.&lt;/p&gt;
+
+
+
+&lt;p&gt;In an email to me, Menden explained how the Atlas board handles potential conflicts of interest.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Any conflicts of interest for either related or unrelated parties are resolved in favor of Atlas Preparatory Academy as outlined in our IRS mandated Conflict of Interest Policy,” he wrote. “This means that conflicted persons recuse themselves from the situation and do not vote or participate and the final decision that is made is strictly in the best financial interest of the school.”&lt;/p&gt;
+
+
+
+&lt;p&gt;This organizational structure does not comport with best practices for the governance of a nonprofit organization, experts told me.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Board members are volunteers, and best practice is unambiguous that they should not simultaneously hold paid staff positions at the school they oversee — doing so collapses the separation between governance and management that gives a board its purpose in the first place,” said Chelsea Cross, a vice president at City Forward Collective in Milwaukee.&lt;/p&gt;
+
+
+
+&lt;p&gt;City Forward is a nonprofit group that champions high-quality school options for students and &lt;a href="https://cityforwardcollective.org/wp-content/uploads/2026/02/CFC-North-Side-Education-Crisis-Brief.pdf"&gt;has been critical of the performance of the Milwaukee Public Schools&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;Atlas Prep’s IRS filing indicated that Lukacs, the full-time executive director, earned $175,000 in salary and benefits and also had a board position. A third board member is listed as working only one hour a week for no pay.&lt;/p&gt;
+
+
+
+&lt;p&gt;In a public school setting, Lukacs’ situation would be akin to a district superintendent also sitting on the school board — an arrangement that would raise issues over proper checks and balances since superintendents typically are hired by and report to the school board.&lt;/p&gt;
+
+
+
+&lt;p&gt;Said Cross: “With 2/3 of its governing board also on the payroll — including the very executive the board exists to evaluate — Atlas Prep’s board cannot meaningfully hold its own leadership accountable.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Lukacs disagreed with that assessment. “This is a false statement,” she wrote in an email, saying that Atlas board members “model strong personal leadership showing integrity, confidence and consistency in their actions and decision making.”&lt;/p&gt;
+
+
+
+&lt;p&gt;She told me she does not vote to approve her own salary “or vote in any other situation where a conflict of interest exists.” And she noted that countless hours have been invested at Atlas Prep in improving curriculum and student support. “While our standardized test scores do not yet reflect the level of achievement we aspire to, our staff has remained steadfast in its commitment to continuous improvement,” she wrote.&lt;/p&gt;
+
+
+
+&lt;p&gt;I had asked Atlas Prep twice for a copy of the school’s conflict of interest policy, which Menden had mentioned. As of mid-August, I had not received it.&lt;/p&gt;
+
+
+
+&lt;p&gt;I also requested a copy of the school’s contract with Menden’s accounting firm. I did not receive that either.&lt;/p&gt;
+
+
+
+&lt;p&gt;At a public school, such contracts would be subject to open record laws. I easily found a link on the Milwaukee Public Schools website to a decade’s worth of contracts for school nurses, mental health services, fitness instructors, interpreters, color printers, portable toilets, busing, professional development and so on.&lt;/p&gt;
+
+
+
+&lt;p&gt;But Atlas does not post those records online. It doesn’t have to.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full bb--size-medium bb--size-large p-bb--size-medium p-bb--size-large"&gt;&lt;img alt="Power lines cross near a two-story, brown brick building with tall windows. The sky has large gray clouds." class="wp-image-87553" height="2250" src="https://www.propublica.org/wp-content/uploads/2026/07/20260711-Alvarado-Vouchers-010_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg" width="3000" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;At Atlas Prep, the school’s executive director also serves on the board that oversees the director job. At a public school, these dual roles would not be allowed, but that restriction doesn’t apply to Atlas, even though it depends on public money.&lt;/span&gt; &lt;span class="attribution__credit"&gt;Caleb Alvarado for ProPublica&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/private-schools-vouchers-wisconsin-atlas-preparatory"&gt;At “Quasi-Public” Private Schools, 100% of Students Get Tuition Vouchers. There’s Almost No Accountability.&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Mon, 17 Aug 2026 09:00:00 +0000</pubDate></item><item><title>Inside Trump’s Failed Hunt for Noncitizen Voters</title><link>https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations</link><description>&lt;figure&gt;&lt;img alt="An illustration depicts a law enforcement press briefing where an official in a suit stands with armed guards behind a round table holding scattered papers, set against a backdrop featuring voting booths on the left and surveillance monitors on the right." src="https://www.propublica.org/wp-content/uploads/2026/08/20260813-HSI_lead_fullstatic.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt; Illustration by Matt Rota for ProPublica. Animation by Henrike Lendowski for ProPublica.&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+&lt;p&gt;It was late March when Joe Teirab, the second-in-command at Minnesota&amp;#8217;s U.S. attorney&amp;#8217;s office, received an urgent email from Washington.&lt;/p&gt;
+
+
+
+&lt;p&gt;The federal government was scrambling to find criminal cases to back up President Donald Trump&amp;#8217;s claims that illegal voting by noncitizens was tipping the scales in American elections. Agents from Homeland Security Investigations, a massive federal law enforcement agency, had been dispatched to work leads across the country, including hundreds in Minnesota.&lt;/p&gt;
+
+
+
+&lt;p&gt;Teirab was already under pressure. In an earlier missive, Nick Davis, a high-ranking Justice Department appointee helping to lead the election fraud crusade, had reminded him the cases were so high priority that Teirab and his staff couldn&amp;#8217;t decline to move forward on them without express approval from agency higher-ups. On March 24, Davis demanded a status report — within hours.&lt;/p&gt;
+
+
+
+&lt;p&gt;Teirab, a former Marine and a Harvard Law graduate who’d run unsuccessfully for Congress as a Republican, responded with a blunt reality check.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Bottom line up front,” he replied in an email reviewed by ProPublica. After subpoenaing records on about 130 people, only one had been referred for prosecution, his staff had told him. Agents had deluged local election offices with calls and demands for voting histories, demonstrating “a complete lack of understanding” of illegal voting investigations.&lt;/p&gt;
+
+
+
+&lt;p&gt;“The HSI task force has been disjointed and disorganized,” Teirab wrote. The entire process, he said, had been “dysfunctional.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Since Trump regained the White House, his administration has launched a series of unprecedented initiatives to find and prosecute voting by noncitizens, which he’s long claimed, without evidence, is rampant.&lt;/p&gt;
+
+
+
+&lt;p&gt;He’s stepped up this push in recent weeks, saying in &lt;a href="https://www.cnn.com/interactive/2026/07/politics/annotated-transcript-trump-speech-us-election-vis/"&gt;a nationally televised speech&lt;/a&gt; that the American election system was “so vulnerable that no one can possibly defend it.” To support that assertion, the Department of Homeland Security, HSI’s parent agency, released documents asserting it had found more than 250,000 noncitizens on voter rolls in just four states, all led by Democrats. The documents included no explanation of how that number was calculated.&lt;/p&gt;
+
+
+
+&lt;p&gt;It’s well known the administration has tasked HSI — a force established to combat drug cartels, terrorism and other cross-border criminal enterprises — with leading the campaign to find election fraud cases in the United States.&lt;/p&gt;
+
+
+
+&lt;p&gt;But an investigation by ProPublica reveals for the first time how the Trump administration came to harness HSI’s personnel, technology and sweeping legal authority in service of its election agenda — and how meager the results have been, despite the prodigious resources sunk into the effort.&lt;/p&gt;
+
+
+
+&lt;p&gt;According to interviews and internal emails reviewed by ProPublica, career staffers at the Justice Department warned that transferring voter rolls to HSI to enable it to search for noncitizen voters could violate federal privacy laws. Similarly, longtime HSI insiders cautioned that using the agency’s databases and tools to search these lists would yield mismatches and wildly inflated results.&lt;/p&gt;
+
+
+
+&lt;p&gt;The administration plowed forward anyway.&lt;/p&gt;
+
+
+
+&lt;aside class="wp-block-propublica-aside bb--size-small-right p-bb--size-small-right"&gt;
+	
+	
+
+&lt;p&gt;We are continuing our reporting on how the Trump administration has enlisted HSI agents and technology in unprecedented ways to enforce immigration laws and to bring cases against suspected noncitizen voters. Do you work at HSI and have information you can share with us? You can reach our tip line on Signal at 917-512-0201, or you can contact Peter Elkind at &lt;a href="mailto:peter.elkind@propublica.org"&gt;peter.elkind@propublica.org&lt;/a&gt; or on Signal at 817-691-3110. Please be as specific, detailed and clear as you can.&lt;/p&gt;
+
+
+	&lt;/aside&gt;
+
+
+
+&lt;p&gt;HSI’s involvement in the hunt for election fraud traces at least to summer 2025, when agency supervisors embraced a proposal from a midlevel agent who’d publicly echoed Trump’s claims about elections. He argued the agency&amp;#8217;s powerful databases and tools could find noncitizens even on the voter lists that states make publicly available, from which the most confidential information has been redacted. Under Trump, the Justice Department had collected many public voter rolls as part of a controversial effort to compel states to turn over the unredacted versions.&lt;/p&gt;
+
+
+
+&lt;p&gt;Those searches went forward, ProPublica’s reporting shows, helping to generate tens of thousands of leads regarding illegal voting across the country. But when HSI agents were sent to investigate them, the results were similar to what Teirab reported from Minnesota.&lt;/p&gt;
+
+
+
+&lt;p&gt;Between January 2025 and May 2026, a ProPublica analysis of Justice Department data shows, fewer than 150 alleged noncitizen voters were referred for prosecution. Even fewer — 41 — were charged with voting illegally or other election-related crimes. (More than 150 million people voted in the most recent presidential election.)&lt;/p&gt;
+
+
+
+&lt;p&gt;In response to questions from ProPublica, administration officials insisted the effort spearheaded by HSI was producing meaningful results.&lt;/p&gt;
+
+
+
+&lt;p&gt;“President Trump is committed to ensuring that Americans have full confidence in the administration of elections, and that includes totally accurate and up-to-date voter rolls free of errors and unlawfully registered non-citizen voters,” Abigail Jackson, a White House spokesperson, said in response to ProPublica’s request for comment. “Noncitizens voting is a crime. Anyone breaking the law will be held accountable.”&lt;/p&gt;
+
+
+
+&lt;p&gt;A DHS spokesperson didn’t answer questions about why so few prosecutions have resulted from HSI’s work. The agency wouldn’t specify what tools or techniques HSI had used, but confirmed it had cross-referenced “publicly available data” from state voter rolls with information on “known illegal aliens” in its systems. “It’s not rocket science,” the spokesperson wrote of this initiative in a response to ProPublica’s questions. “It’s an easy step to secure our elections.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Teirab and the U.S. attorney’s office in Minnesota declined to comment.&lt;/p&gt;
+
+
+
+&lt;p&gt;There’s an array of reasons why Trump’s campaign to document claims of widespread voter fraud hasn’t succeeded. Most obviously, it’s exceedingly rare, as &lt;a href="https://electioninnovation.org/research/noncitizen-analysis/"&gt;countless&lt;/a&gt; &lt;a href="https://www.brennancenter.org/our-work/research-reports/noncitizen-voting-missing-millions"&gt;studies&lt;/a&gt; and &lt;a href="https://sos.ga.gov/news/secretary-raffensperger-refers-1600-noncitizen-registrants-local-das-gbi-state-election-board"&gt;state audits&lt;/a&gt; have found. Noncitizens often get on voter rolls by accident or when government officials make errors. Last month, New Jersey &lt;a href="https://www.nj.gov/governor/news/2026/approved/20260721a.shtml"&gt;disclosed&lt;/a&gt; that a mistake involving its Motor Vehicle Commission caused 6,600 noncitizens to be registered (fewer than 400 voted).&lt;/p&gt;
+
+
+
+&lt;p&gt;The administration’s critics say its hunt for noncitizen voters aligns with Trump’s &lt;a href="https://www.propublica.org/article/trump-midterm-elections-takeover"&gt;attempts to seek more federal control over elections&lt;/a&gt; while stoking doubt and fear about the voting process. Since taking back the Oval Office, Trump has tried to impose new restrictions on voter registration, mail-in ballots and voting machines, though judges have shut down most of these efforts.&lt;/p&gt;
+
+
+
+&lt;p&gt;Former officials at DHS and the Justice Department called the move to involve HSI a further escalation and questioned the propriety of aiming the agency’s muscle and technology at individual cases of illegal voting.&lt;/p&gt;
+
+
+
+&lt;p&gt;“It’s one thing if you’re going after Pablo Escobar,” said Steve Bunnell, a former DHS general counsel and senior intelligence adviser who handled voting fraud prosecutions during more than a decade at the Justice Department. “It’s another thing if you’re going after some cleaning lady who’s been working in the United States for 20 years and taking care of her 80-year-old mother and taking her little kids to church.”&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="An illustration of a row of armed personnel in tactical gear and helmets sitting at computer desks in front of glowing cyan monitors." class="wp-image-90470" height="752" src="https://www.propublica.org/wp-content/uploads/2026/08/20260813-HSI_spot1.png?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__credit"&gt;Matt Rota for ProPublica&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-the-swiss-army-knife-of-federal-law-enforcement"&gt;“The Swiss Army Knife of Federal Law Enforcement”&lt;/h3&gt;
+
+
+
+&lt;p&gt;Trump’s enlistment of HSI in his election fight is no accident. Cobbled together in the aftermath of 9/11, &lt;a href="https://www.ice.gov/hsi/careers"&gt;the agency&lt;/a&gt; has 7,100 armed, highly trained agents and another 800 criminal analysts, as well as access to troves of confidential data about hundreds of millions of Americans.&lt;/p&gt;
+
+
+
+&lt;p&gt;Though part of Immigration and Customs Enforcement, the agency has historically stayed out of immigration cases. During the first Trump administration, leaders of 19 HSI regional offices — virtually its entire top field hierarchy — &lt;a href="https://www.aila.org/library/ice-letter-dhs-hsi-ero-separate-entities"&gt;signed a letter calling for HSI to become a standalone agency&lt;/a&gt;, arguing that ICE’s deportation work dissuaded people from cooperating with its investigations. But when Trump returned to the White House, it swiftly became clear that the agency would play a central role in investigations related to the president’s twin obsessions, illegal immigration and noncitizen voting.&lt;/p&gt;
+
+
+
+&lt;p&gt;Trump picked his field general for repurposing HSI even before taking the oath of office. In December 2024, he named Anthony Salisbury, a 50-year-old career agent who’d run the agency’s Miami office, as a &lt;a href="https://www.presidency.ucsb.edu/documents/statement-president-elect-donald-j-trump-announcing-homeland-security-nominees-and"&gt;deputy homeland security adviser&lt;/a&gt;, reporting to White House policy chief Stephen Miller. He was also given a dual appointment as head of HSI.&lt;/p&gt;
+
+
+
+&lt;p&gt;Salisbury was colorful: A mixed martial arts enthusiast, he once appeared at the agency&amp;#8217;s headquarters with his face bruised and eye blackened from a recent bout. He’d sometimes entertain colleagues by pulling out a bridge that covers his missing front teeth.&lt;/p&gt;
+
+
+
+&lt;p&gt;To agency veterans, however, he was forever linked to &lt;a href="https://magazine.atavist.com/2012/agent-zapata"&gt;a 2011 operation he&amp;#8217;d overseen in Mexico in which one agent was killed and another wounded&lt;/a&gt; in a highway ambush by a drug cartel. An &lt;a href="https://www.osc.gov/news/2020-04-23/ice-agents-ambushed-by-mexican-cartel-received-insufficient-support-for-dangerous-mission-investigation-finds/"&gt;agency review&lt;/a&gt; submitted to Trump in April 2020 concluded that errors by HSI supervisors, including Salisbury, contributed to the outcome; it urged the administration to consider disciplinary action. None was taken against Salisbury, however.&lt;/p&gt;
+
+
+
+&lt;p&gt;Salisbury did not respond to requests for comment from ProPublica. A White House official called him “a critical member of the Trump administration” who was “cleared” in every review of the Mexico incident and was subsequently “promoted six times under multiple administrations.”&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-pullquote bb--size-small-left p-bb--size-small-left"&gt;&lt;blockquote&gt;&lt;p&gt;“It’s one thing if you’re going after Pablo Escobar. It’s another thing if you’re going after some cleaning lady who’s been working in the United States for 20 years and taking care of her 80-year-old mother and taking her little kids to church.”&lt;/p&gt;&lt;cite&gt; Steve Bunnell, a former DHS general counsel and senior intelligence adviser&lt;/cite&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;Once elevated to his new posts, Salisbury took charge of carrying out the second Trump administration’s agenda for HSI, personally issuing staffing directives, reassignments and promotions, current and former agency officials told ProPublica. (A number of them spoke on condition of anonymity out of fear of retribution.)&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Starting in early 2025, Salisbury oversaw the unprecedented reassignment of &lt;a href="https://www.cato.org/blog/ice-has-diverted-over-25000-officers-their-jobs"&gt;more than 6,000 agents&lt;/a&gt; to immigration enforcement, &lt;a href="https://www.nytimes.com/2025/11/16/us/politics/dhs-agents-reassigned.html?searchResultPosition=8"&gt;diverting most of the agency from its normal duties&lt;/a&gt;. He then also pointed HSI at noncitizen voting, presiding over multiple meetings with officials at DOJ and Homeland Security focused on election fraud, according to emails reviewed by ProPublica and agency supervisors who worked with him.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Stephen Miller has an HSI deputy for a reason,” said Eric Balliet, a high-level HSI manager who retired in 2024 after 23 years with the agency. (Like many HSI veterans, Balliet has remained in close contact with former colleagues.) “Salisbury is going to salute and execute, and he is going to make sure that from the HSI side, they fall in line, and there&amp;#8217;s going to be no resistance or pushback. HSI has been turned into the Swiss Army knife of federal law enforcement.”&lt;/p&gt;
+
+
+
+&lt;p&gt;In early July 2025, Frank Quiñones, an HSI special agent who’d worked under Salisbury in Florida, approached leaders at the HSI Innovation Lab with an idea for using the agency’s technology to find noncitizen voters on state voter rolls, sources at the agency told ProPublica. Quiñones had been transferred to Washington to oversee a unit that had previously handled cases involving the theft of government benefits but that had been enlisted into voting investigations.&lt;/p&gt;
+
+
+
+&lt;p&gt;The lab, housed in an unmarked office in a D.C. suburb, had access to the government’s most sensitive databases, from suspicious activity reports to arrest records. Staffed by a combination of HSI experts and outside consultants, it developed software tools to comb the data for information that could help agents pursue criminal suspects.&lt;/p&gt;
+
+
+
+&lt;p&gt;Quiñones was a true believer in Trump’s claims about election fraud: In multiple &lt;a href="https://www.documentcloud.org/documents/28557382-1/"&gt;Facebook&lt;/a&gt; &lt;a href="https://www.documentcloud.org/documents/28557384-2/"&gt;posts&lt;/a&gt; &lt;a href="https://www.documentcloud.org/documents/28557385-3/"&gt;and&lt;/a&gt; &lt;a href="https://www.documentcloud.org/documents/28557383-4/"&gt;reposts&lt;/a&gt;, ProPublica found, he promoted claims that the 2020 presidential vote had been stolen. At a meeting with the Innovation Lab’s overseers, according to sources who worked in the lab, he pitched using the lab’s technology to identify illegal voters — even though the agency lacked voter rolls that included identifiers such as partial Social Security numbers. (Quiñones did not respond to ProPublica requests for comment.)&lt;/p&gt;
+
+
+
+&lt;p&gt;For proof of concept, Quiñones proposed using a February 2021 public voter list he’d obtained for New Jersey and running it through HSI’s databases. The lab staff viewed his idea as “a little insane,” one recalled — both unreliable and improper. Since the public rolls don’t include voters’ &lt;a href="https://bipartisanpolicy.org/issue-brief/whats-in-the-new-executive-order-on-elections"&gt;unique identifiers&lt;/a&gt;, people at the lab also knew linking them to HSI’s data would produce mismatches — what the staffer called an “ungodly” number of &lt;a href="https://arstechnica.com/information-technology/2017/10/researchers-warn-state-system-to-catch-voter-fraud-has-99-false-positive-rate/"&gt;false positives&lt;/a&gt;. The lab team also worried about violating longstanding safeguards limiting use of private citizen data. They “didn’t want to touch this,” the staffer added. Quiñones defended his idea, repeatedly declaring: “The president wants this!”&lt;/p&gt;
+
+
+
+&lt;p&gt;Tom Hodge, an HSI data analyst at the meeting, proposed running the voter information through the Athena Toolbox, an analytical platform developed by the Sandia National Laboratories that had access to all of HSI’s databases. (Hodge did not respond to ProPublica requests for comment. Sandia referred ProPublica’s questions to the facilities’ parent agencies, including the Department of Energy, which did not respond to our requests.)&lt;/p&gt;
+
+
+
+&lt;p&gt;Hodge and the Sandia team spent the next six weeks on the project, reporting they’d found large numbers of noncitizens on Quiñones’ 2021 New Jersey list. According to one former HSI official, they said they’d found “5,000 high-confidence illegal voters” in just a single New Jersey county. (Officials at the New Jersey secretary of state’s office, which oversees the state’s voter rolls, declined to comment on the claim. Beth Thompson, head of a group for local New Jersey election officials, called the number impossibly high, even accounting for the mistake disclosed by the state.)&lt;/p&gt;
+
+
+
+&lt;p&gt;The apparent breakthrough couldn&amp;#8217;t have come at a better time.&lt;/p&gt;
+
+
+
+&lt;p&gt;The Trump administration&amp;#8217;s other efforts to identify noncitizens on state voter rolls were running into a variety of roadblocks.&lt;/p&gt;
+
+
+
+&lt;p&gt;The administration had hoped to persuade states to check their voters’ citizenship status using a system called the Systematic Alien Verification for Entitlements, or SAVE, but many didn’t. Most states also refused the Justice Department’s demands to turn over their unredacted voter rolls, including partial Social Security numbers, which thwarted the agency’s plan to run them through SAVE. Courts have stymied the DOJ’s attempts to sue for the records, citing the Constitution, which gives primary control over elections to the states.&lt;/p&gt;
+
+
+
+&lt;p&gt;In an Aug. 21 email to a half dozen administration officials, Quiñones touted the solution he’d brought to the HSI Innovation Lab: using HSI’s platform to search voter rolls. The results, Quiñones noted, could fuel both criminal and immigration investigations.&lt;/p&gt;
+
+
+
+&lt;p&gt;By the end of the month, those in top election-related roles at DHS and the Justice Department were actively promoting what they dubbed the “HSI Tool” as a preferred alternative to SAVE, according to people familiar with the matter. Among them was &lt;a href="https://www.propublica.org/article/heather-honey-dhs-election-security"&gt;Heather Honey, the prominent election denier&lt;/a&gt; appointed as a senior counselor at DHS, who is &lt;a href="https://www.nytimes.com/2025/10/22/us/politics/trump-election-deniers-voting-security.html"&gt;helping lead the government’s efforts&lt;/a&gt; to &lt;a href="https://www.pbs.org/newshour/politics/watch-live-mullin-holds-news-conference-on-election-security-after-trumps-address-to-the-nation"&gt;identify noncitizens on voter rolls&lt;/a&gt;. (Honey did not respond to ProPublica’s requests for comment. In an email responding to questions to her, DHS said Honey’s “expertise in election administration” was “invaluable to the Department’s efforts to protect critical infrastructure.”)&lt;/p&gt;
+
+
+
+&lt;p&gt;The White House, too, got behind the idea. In a November email, J. Brian Sikma, special assistant to the president, excitedly noted that the New Jersey trial cross-checking voter rolls with DHS data appeared to have identified a “very significant number” of “potential non-citizens.” (Sikma didn&amp;#8217;t respond to a request for comment.)&lt;/p&gt;
+
+
+
+&lt;p&gt;The DOJ, Sikma reported, had already obtained public voter rolls for many other states. He included a list of them, adding: “It is of paramount importance that these also be reviewed expeditiously.”&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="An illustration features a framed portrait of a man in a suit on the left hanging next to a large display board showing a red map of the United States crisscrossed with white dotted paths." class="wp-image-90471" height="444" src="https://www.propublica.org/wp-content/uploads/2026/08/20260813-HSI_spot4.png?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__credit"&gt;Matt Rota for ProPublica&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Running “Roughshod” Over Privacy&lt;/h3&gt;
+
+
+
+&lt;p&gt;As the push to use HSI’s tech to search voter information gained momentum, a new problem emerged.&lt;/p&gt;
+
+
+
+&lt;p&gt;Career attorneys at the Justice Department, including specialists on privacy law, raised concerns that transferring voter rolls wholesale from the agency to DHS might not be legal, according to internal emails reviewed by ProPublica and interviews with several former officials.&lt;/p&gt;
+
+
+
+&lt;p&gt;The voter rolls the DOJ had collected contained sensitive information on millions of Americans. Even the public versions, which political parties and candidates routinely obtain to target ads and messages, included voters&amp;#8217; addresses, birth dates and party affiliations. For the &lt;a href="https://www.brennancenter.org/our-work/research-reports/tracker-justice-department-requests-voter-information"&gt;16 states&lt;/a&gt; that have agreed to share their unredacted voter lists, the DOJ had citizens&amp;#8217; partial Social Security numbers or driver’s license information, too.&lt;/p&gt;
+
+
+
+&lt;p&gt;Federal laws, particularly &lt;a href="https://www.justice.gov/opcl/overview-privacy-act-1974-2020-edition"&gt;the Privacy Act&lt;/a&gt;, dictate what data government agencies can collect, what it can be used for, how it can be shared, and how it must be protected. Agencies have to disclose their plans in advance, gathering public comment. A person&amp;#8217;s information can&amp;#8217;t be released or shared without their consent, subject to limited exceptions.&lt;/p&gt;
+
+
+
+&lt;p&gt;From the outset, the Trump administration’s &lt;a href="https://fedscoop.com/irs-ice-data-sharing-watchdog-report/"&gt;effort to combine data &lt;/a&gt;&lt;a href="https://www.washingtonpost.com/business/2025/04/05/irs-tax-data-immigration-enforcement/"&gt;across federal agencies&lt;/a&gt; has &lt;a href="https://fedscoop.com/irs-broke-law-ice-data-sharing-taxpayer-addresses-judge-rules/"&gt;repeatedly drawn criticism&lt;/a&gt; from courts and whistleblowers for failing to adhere to restrictions meant to keep data private and secure. In June, for example, &lt;a href="https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv3501-111"&gt;a judge prohibited the government from using SAVE&lt;/a&gt; for mass searches, ruling the administration had violated federal privacy laws by giving DHS access to Social Security data to enhance the tool. The administration has appealed that ruling.&lt;/p&gt;
+
+
+
+&lt;p&gt;In July 2025, as word got around that the DOJ might hand over voter data to DHS, a half dozen career attorneys who had been reassigned into the voting section voiced their unease to supervisors, according to two former DOJ lawyers. Their concerns were disregarded, prompting most to resign.&lt;/p&gt;
+
+
+
+&lt;p&gt;Instead, the DOJ’s office of legal counsel pushed forward with plans to share the public voter rolls, claiming a Privacy Act exception allowed HSI to receive such data without public notice as long as it was for law enforcement purposes. DHS just needed to submit a letter officially requesting the data for those purposes, an attorney in the legal counsel’s office explained, according to internal emails.&lt;/p&gt;
+
+
+
+&lt;p&gt;But this exception was meant to be used to get information on individual criminal suspects, not to gain mass access to data on people suspected of no wrongdoing, according to Nikhel Sus, chief counsel for Citizens for Responsibility and Ethics in Washington, which has sued the Trump administration on behalf of voter and pro-privacy groups, filing the case that eventually limited SAVE&amp;#8217;s use.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-pullquote bb--size-small-right p-bb--size-small-right"&gt;&lt;blockquote&gt;&lt;p&gt;“[Anthony] Salisbury is going to salute and execute, and he is going to make sure that from the HSI side, they fall in line, and there&amp;#8217;s going to be no resistance or pushback. HSI has been turned into the Swiss Army knife of federal law enforcement.”&lt;br /&gt;&lt;/p&gt;&lt;cite&gt; Eric Balliet, a former high-level HSI manager&lt;br /&gt;&lt;/cite&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;Peter Winn, a 29-year Justice Department veteran who had served as the agency’s acting privacy chief for nearly a decade, drafted a letter to set out the data-sharing agreement between the DOJ and DHS, according to internal documents reviewed by ProPublica.&lt;/p&gt;
+
+
+
+&lt;p&gt;In a Feb. 12 email to two top DOJ officials, he said he’d rewritten an initial draft memo to &amp;#8220;make the information sharing arrangement far easier to defend, if and when it is challenged in court.&amp;#8221;&lt;/p&gt;
+
+
+
+&lt;p&gt;Rather than simply handing over the voter rolls, Winn proposed having DHS request “pertinent and relevant” information about specific people from the DOJ, then having technical staff at Justice and Homeland Security &amp;#8220;coordinate&amp;#8221; to fulfill the requests.&lt;/p&gt;
+
+
+
+&lt;p&gt;&amp;#8220;Having slept on it,” Winn wrote, “I ended up deciding that our initial idea of sending a huge amount of raw unprocessed voter registration data to DHS, involved taking far too much unnecessary legal risk, given that 99% of the data would implicate the privacy and civil liberties of United States Citizens, and would risk adding to the false narrative in the establishment press of DOJ and DHS being unconcerned with the privacy and civil liberties of Americans.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Winn attached his proposed letter, to be signed by Todd Lyons, then the acting director of ICE.&lt;/p&gt;
+
+
+
+&lt;p&gt;Winn’s suggested restrictions were quickly abandoned, however. A second draft of the letter, dated March 4, contained altered language providing that the voter information would be “transferred” to HSI, with one exception: Voters’ party affiliation would be redacted, if possible, it said.&lt;/p&gt;
+
+
+
+&lt;p&gt;The final letter, signed by Lyons and sent to the DOJ just two days later, abandoned even that limitation. Just three paragraphs long, it permitted HSI to use the voter rolls to pursue any “appropriate investigation of potential violations of federal election law.”&lt;/p&gt;
+
+
+
+&lt;p&gt;In response to questions from ProPublica, Winn said “I can’t really comment on internal drafts of correspondence.”&lt;/p&gt;
+
+
+
+&lt;p&gt;A Justice Department spokesperson defended the government’s actions, saying “no one should oppose intergovernmental data sharing and coordination that enable swift investigations and prosecution of illegal alien voting.” DHS echoed the DOJ’s view, calling such information sharing “essential to protecting America’s election process by keeping noncitizens off voter rolls” and “an easy step to secure our elections.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Sus said that by pooling voters’ sensitive personal identifiers, along with their party and voting histories, the administration has “run roughshod” over privacy laws and is creating a “1984-style database” that could be used to surveil political participation.&lt;/p&gt;
+
+
+
+&lt;p&gt;CREW filed a &lt;a href="https://assets.aclu.org/live/uploads/2026/04/2026.05.19.0029-Memorandum-in-Support.pdf"&gt;lawsuit in April on behalf of the nonprofit advocacy group Common Cause&lt;/a&gt; that argues it’s illegal for the administration to use the law enforcement exception to justify mass sharing of voter information.&lt;/p&gt;
+
+
+
+&lt;p&gt;Balliet, the former HSI agent, expressed similar concerns, saying that handing over voter rolls to run through DHS’ systems amounted to “a mass data-collection effort by the government against its own citizens in a non-criminal setting.” On a practical level, he added, the data sharing increased the risk of breaches that can open law-abiding citizens up to identity theft.&lt;/p&gt;
+
+
+
+&lt;p&gt;“As a citizen, I want the government to take seriously the protection of my private data,” he said. “If it falls into the wrong hands, it’s not the government that suffers. It’s me.”&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="" class="wp-image-90583" height="1122" src="https://www.propublica.org/wp-content/uploads/2026/08/20260815-HSI_spot3.png?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__credit"&gt;Matt Rota for ProPublica&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Collapsing Claims&lt;/h3&gt;
+
+
+
+&lt;p&gt;By January 2026, scores of HSI agents were fanning out across the country to investigate thousands of leads about illegal voting.&lt;/p&gt;
+
+
+
+&lt;p&gt;About 25,000 of them involved people SAVE had identified as potential noncitizens on state voter rolls. Another 15,000 were given to HSI&amp;#8217;s cross-border financial crimes unit, which was told to prioritize them over money laundering and fraud cases, a former high-level HSI official said. Quiñones’ unit led a separate effort to find additional cases by reviewing whether people who’d recently become citizens had voted before they were naturalized, then lied about it in naturalization interviews.&lt;/p&gt;
+
+
+
+&lt;p&gt;Still more leads came from running public voter rolls through the HSI lab&amp;#8217;s databases, though it&amp;#8217;s not clear how many. Agency sources told ProPublica that the rolls of New Jersey and Pennsylvania were searched using the Athena Toolbox. When DHS announced it had found more than 250,000 noncitizens on the registered voter lists of four Democrat-led states, it said that included “as many as” 35,152 in New Jersey and 14,576 in Pennsylvania. Both states have asked DHS to provide the source of the numbers.&lt;/p&gt;
+
+
+
+&lt;p&gt;Once federal investigators started digging into these cases, however, they often fell apart.&lt;/p&gt;
+
+
+
+&lt;p&gt;Through May, prosecutors had charged fewer than four dozen people with crimes related to noncitizen voting, ProPublica’s analysis of DOJ data and federal court filings shows, getting convictions or guilty pleas in 14 cases.&lt;/p&gt;
+
+
+
+&lt;p&gt;The largest cluster of cases was brought in the Southern District of Florida, headed by Jason Reding Quiñones (no relation to the HSI agent), a &lt;a href="https://www.nytimes.com/2026/02/26/us/trump-investigations-miami-prosecutor.html"&gt;staunch Trump ally&lt;/a&gt; who has led investigations of the president&amp;#8217;s political opponents. Voters have been sentenced in eight of the office’s cases; seven others are pending.&lt;/p&gt;
+
+
+
+&lt;p&gt;Prosecutors have initiated a total of seven noncitizen voting cases as of May in the four states where DHS claimed to have found more than a quarter million noncitizens on the rolls. Collectively, these states have more than 40 million registered voters.&lt;/p&gt;
+
+
+
+&lt;p&gt;Overall, the paltry numbers reflect the realities HSI investigators confronted on the ground as they tried to convert leads into cases, a ProPublica review of records obtained by voting-advocacy groups Campaign Legal Center and Democracy Forward shows.&lt;/p&gt;
+
+
+
+&lt;p&gt;Emails between agents and local election officials in Texas and Ohio indicate much of the federal information on purported noncitizens was inaccurate, the consequence of flawed data matching. When agents demanded voting histories and registration forms, they often discovered people weren’t registered in the counties where HSI thought they were. When voters register, they must attest that they are U.S. citizens; agents found some, however, who’d been put on voter rolls in error after disclosing they weren’t citizens. Many had never voted.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-pullquote bb--size-small-left p-bb--size-small-left"&gt;&lt;blockquote&gt;&lt;p&gt;“Our initial idea of sending a huge amount of raw unprocessed voter registration data to DHS, involved taking far too much unnecessary legal risk, given that 99% of the data would implicate the privacy and civil liberties of United States Citizens.”&lt;br /&gt;&lt;/p&gt;&lt;cite&gt; Peter Winn, a Justice Department veteran, in an email urging limits on data sharing that were not adopted&amp;nbsp;&lt;/cite&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;Most HSI agents, steeped in pursuing complex international crimes, had no experience in pursuing voting fraud. In his email to Nick Davis at the Justice Department, Teirab, the top deputy in Minnesota’s U.S. attorney’s office, described the chaos that ensued when the state and at least six counties got subpoenas for voters&amp;#8217; records. The demands “presented a host of issues,” Teirab wrote to Davis. (Davis did not respond to a request for comment.)&lt;/p&gt;
+
+
+
+&lt;p&gt;“An unknown number of agents are constantly arriving in Minnesota without any knowledge of the investigation, the issues already discussed and decided, and the processes they need to follow,” Teirab complained. “Instead of getting up to speed and learning, they have demanded many calls and subpoenas, most of which demonstrate a complete lack of understanding of the investigation.”&lt;/p&gt;
+
+
+
+&lt;p&gt;In Stearns County in central Minnesota, HSI agents subpoenaed voting histories on 13 people, county officials told ProPublica. Only six turned out to live there.&lt;/p&gt;
+
+
+
+&lt;p&gt;Minnesota Secretary of State Steve Simon, a Democrat, said the effort revealed federal investigators’ ignorance about “the nuance of elections administration.” The rate of purposeful election crime is “microscopic,” he said. “The very human errors that can happen are not some sort of plot or scheme to dirty up the voting rolls, but are just everyday human beings making mistakes, not intending at all to violate any law.”&lt;/p&gt;
+
+
+
+&lt;p&gt;As of May, only one illegal voting case has been referred for prosecution in Minnesota. The state has more than 3.8 million registered voters.&lt;/p&gt;
+
+
+
+&lt;p&gt;Even Republican-led states like Ohio, which has shared its unredacted voter rolls with the DOJ and run them through the SAVE system, have struggled to meet Trump administration demands to deliver cases.&lt;/p&gt;
+
+
+
+&lt;p&gt;In October, the Ohio secretary of state referred more than 1,000 voters identified as possible noncitizens to the federal government, claiming 167 had voted at least once since 2018. At least nine HSI agents in Cincinnati and Cleveland began to investigate, emails obtained by Campaign Legal Center and shared with ProPublica show.&lt;/p&gt;
+
+
+
+&lt;p&gt;The agents bombarded local election officials with requests for voting histories and other records, some dating back decades. “Sorry again for piecemealing these to you,” one agent wrote to an official in Butler County, outside Cincinnati, after making five separate requests over two weeks. Mohamed Al-Hamdani, a Democratic member of Montgomery County’s Board of Elections, which received similar inquiries, said they amounted to “witch hunts” that ate up staff time.&lt;/p&gt;
+
+
+
+&lt;p&gt;In February, Davis sent an email pressing Ohio’s two U.S. attorneys’ offices for an “election integrity” update, asking: “How close are we to complaints/indictments, how many subjects, what issues you’ve run into, how many referrals have been closed and why, how helpful HSI has been.”&lt;/p&gt;
+
+
+
+&lt;p&gt;As of May, just two voting cases had been referred for prosecution in Ohio and no one had been charged, federal data shows. The state has nearly 8 million voters.&lt;/p&gt;
+
+
+
+&lt;p&gt;In the past, it was uncommon for federal prosecutors to pursue charges against &lt;a href="https://scholarship.law.wm.edu/wmborj/vol33/iss3/3/"&gt;noncitizen voters who didn&amp;#8217;t understand that it was against the law for them to vote&lt;/a&gt;. Without evidence of a coordinated effort or plot, it didn’t make sense to put resources into such prosecutions, a former DOJ official who oversaw election cases said.&lt;/p&gt;
+
+
+
+&lt;p&gt;Now, however, U.S. attorneys’ offices are taking a different approach, pursuing prosecutions that could result in prison terms or deportation.&lt;/p&gt;
+
+
+
+&lt;p&gt;In May 2025, federal prosecutors in Florida filed illegal voting charges against a mother and daughter, both Ukrainian citizens, who’d registered after becoming permanent U.S. residents, then voted in the 2024 presidential election. They’ve pleaded not guilty, with the mother saying in an interview with investigators that she thought having a green card meant she could vote. They and their attorneys didn&amp;#8217;t respond to requests for comment from ProPublica. The prosecutor handling the case for the Southern District of Florida also didn’t respond to questions. The mother and daughter are scheduled to go to trial in September.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="An illustration of a person leaning over a voting booth to cast a ballot, closely watched by a guard in tactical gear and a helmet standing beside the booth." class="wp-image-90473" height="752" src="https://www.propublica.org/wp-content/uploads/2026/08/20260813-HSI_spot2.png?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__credit"&gt;Matt Rota for ProPublica&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;“Far-Reaching Consequences”&lt;/h3&gt;
+
+
+
+&lt;p&gt;Experts on both elections and national security warn there may be profound longer-term costs to unleashing the federal government’s investigative and prosecutorial might to try to prove the president’s claims about noncitizen voting.&lt;/p&gt;
+
+
+
+&lt;p&gt;Current and former HSI agents say critical investigations — including task forces aimed at drug rings, human trafficking and money laundering — have languished as the agency has pivoted to take on noncitizen voting and immigration enforcement.&lt;/p&gt;
+
+
+
+&lt;p&gt;In February 2026, according to court files and emails reviewed by ProPublica, an HSI agent in Ohio who’d been leading a multistate child sex abuse investigation was abruptly assigned to pursue dozens of leads on suspected noncitizen voters, work that took months. It wasn’t until May that he made an arrest in the other case. Prosecutors have filed child exploitation and pornography charges against the man, 38, in connection with acts involving at least five 14-year-old girls.&lt;/p&gt;
+
+
+
+&lt;p&gt;Cases like this “don’t just stop,” said Balliet, the 23-year HSI veteran. “When you pull people off them for an extended period of time, those criminal networks will adapt, and people get killed and kidnapped.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Federal data hints at a broader slowdown in what had been HSI’s most urgent work. According to &lt;a href="https://www.uscourts.gov/data-news/reports/statistical-reports/wiretap-reports/wiretap-report-2025"&gt;an annual government report&lt;/a&gt;, the number of wiretaps obtained by DHS — often to investigate drug trafficking — plummeted to 23 in 2025, from 133 the previous year. In the report, DHS attributed the decline to several factors, including “changes in administration enforcement and prosecutorial priorities.”&lt;/p&gt;
+
+
+
+&lt;p&gt;“It’s never been a better time to be involved in transnational organized crime,” said John Tobon, a high-ranking HSI official who retired in early 2025.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-pullquote bb--size-small-right p-bb--size-small-right"&gt;&lt;blockquote&gt;&lt;p&gt;“The very human errors that can happen are not some sort of plot or scheme to dirty up the voting rolls, but are just everyday human beings making mistakes, not intending at all to violate any law.”&lt;/p&gt;&lt;cite&gt; Minnesota Secretary of State Steve Simon&lt;/cite&gt;&lt;/blockquote&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;In its statement, DHS denied HSI has neglected its core mission, saying the agency has increased its efforts to combat criminal cartels, gangs and drug traffickers in response to multiple Trump executive orders.&lt;/p&gt;
+
+
+
+&lt;p&gt;Though HSI’s voting-related investigations have yielded only a small number of prosecutions, voter advocacy groups worry the Trump administration will use them to justify more extreme interventions.&lt;/p&gt;
+
+
+
+&lt;p&gt;Its latest tactics include &lt;a href="https://responsivegov.org/research/analysis-of-secretary-mullins-july-17th-address/"&gt;threatening to withhold funds&lt;/a&gt; from states it says are refusing to check their voter rolls for noncitizens and &lt;a href="https://x.com/JenAFifield/status/2074616749107093624"&gt;saying it will prosecute state election officials who &amp;#8220;knowingly&amp;#8221; fail to remove noncitizens&lt;/a&gt;. Trump has also continued to press Congress to enact the &lt;a href="https://www.whitehouse.gov/saveamerica/"&gt;SAVE America Act&lt;/a&gt;, which would require people to provide proof of citizenship when registering to vote, a measure advocates have criticized as a barrier to voting. &lt;a href="https://www.nytimes.com/2026/07/24/us/politics/democrats-trump-election-interference.html"&gt;Democrats are preparing for the prospect&lt;/a&gt; of federal troops being sent to the polls to intimidate voters.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Those concerns are playing out in real time, with far-reaching consequences,” said Dax Goldstein, a director at the States United Democracy Center, a nonprofit group that works to build confidence in elections. “When federal agencies are misused and weaponized, people lose trust in government itself.”&lt;/p&gt;
+
+
+
+&lt;aside class="wp-block-propublica-aside bb--size-medium p-bb--size-medium"&gt;
+	
+	
+
+&lt;h3 class="wp-block-heading"&gt;How We Counted Voter Fraud Cases&lt;/h3&gt;
+
+
+
+&lt;p&gt;To count voter fraud case referrals, we analyzed the May 2026 release of the Justice Department’s &lt;a href="https://www.justice.gov/usao/resources/foia-library/national-caseload-data"&gt;national caseload data&lt;/a&gt;. We examined both active and closed criminal referrals made between Jan. 20, 2025, and May 31, 2026. We counted referrals the DOJ listed as election fraud or where the lead charge was one of a set of voting fraud statutes identified in internal memos. We also examined public court documents to identify every prosecution where those statutes were charged. All prosecutions we included involve alleged noncitizen voters.&lt;/p&gt;
+
+
+	&lt;/aside&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations"&gt;Inside Trump’s Failed Hunt for Noncitizen Voters&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Fri, 14 Aug 2026 10:00:00 +0000</pubDate></item><item><title>Wall Street’s Nonprofits Use Selective, Opaque Logic to Defund Charities</title><link>https://www.propublica.org/article/donor-advised-funds-charity-contributions</link><description>&lt;figure&gt;&lt;img alt="A pattern of green check marks made of hundred-dollar bills surround a red X in the center, also formed of hundred-dollar bills." src="https://www.propublica.org/wp-content/uploads/2026/07/20260721-Gordon-SPLC-DAF-illo-3x2-2.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt; Illustration by Shoshana Gordon/ProPublica. Source image: U.S. Treasury via Wikimedia Commons.&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+&lt;p&gt;When the Justice Department indicted the Southern Poverty Law Center in April on &lt;a href="https://www.nytimes.com/2026/04/21/us/politics/southern-poverty-law-center-doj-investigation.html"&gt;controversial fraud charges&lt;/a&gt;, the storied civil rights organization faced a major threat to its lifeblood — the flow of donor dollars.&lt;/p&gt;
+
+
+
+&lt;p&gt;Not because it was convicted or because the Internal Revenue Service revoked its tax-exempt status. Not even because individual donors stopped writing checks.&lt;/p&gt;
+
+
+
+&lt;p&gt;Instead, three Wall-Street-affiliated grantmaking giants each made a decision, one they refused to fully explain, to prevent donors from using their platforms to give to the embattled nonprofit.&lt;/p&gt;
+
+
+
+&lt;p&gt;Vanguard Charitable, Fidelity Charitable and Charles Schwab’s DAFgiving360 sponsor donor-advised funds, offering account holders immediate tax deductions on contributions they can later recommend be granted to charities.&lt;/p&gt;
+
+
+
+&lt;p&gt;Once niche, donor-advised fund sponsors controlled more than &lt;a href="https://static1.squarespace.com/static/6011def87418a462fcb03978/t/69e91dfad34ffd5d1cb6aea5/1776885242265/Annual+DAF+Report+2025+Updated+Analysis.pdf"&gt;$327 billion in assets&lt;/a&gt; as of 2024, over 10 times their footprint two decades ago. They are the conduit for about a quarter of all individual giving in the U.S.&lt;/p&gt;
+
+
+
+&lt;p&gt;After the three sponsors cut off the SPLC, ProPublica investigated how the new gatekeepers of American philanthropy make these opaque, high-stakes decisions.&lt;/p&gt;
+
+
+
+&lt;p&gt;In examining the treatment of dozens of nonprofits, we uncovered troubling inconsistencies in how some DAF sponsors applied their policies and found that donors and affected charities are routinely left in the dark about how decisions are made.&lt;/p&gt;
+
+
+
+&lt;p&gt;The three sponsors are nonprofits spun off from major brokerages. Their accounts, used largely by high-income earners, charge administrative fees while sponsors retain legal control over the charitable assets. (ProPublica has received donations through each of the groups.) Donors “advise” the sponsors on where to send grants, but sponsors can deny requests for any reason.&lt;/p&gt;
+
+
+
+&lt;p&gt;They say decisions stem from policy triggers. Vanguard Charitable &lt;a href="https://www.vanguardcharitable.org/company-policies/policies-and-guidelines"&gt;pauses payments&lt;/a&gt; when an organization faces formal charges, while &lt;a href="https://www.fidelitycharitable.org/content/dam/fc-public/docs/programs/fidelity-charitable-program-guidelines.pdf"&gt;Fidelity Charitable&lt;/a&gt; and &lt;a href="https://www.dafgiving360.org/explore-charities"&gt;DAFgiving360&lt;/a&gt; say they “may” or “might” stop donations if organizations come under investigation by government or law enforcement agencies.&lt;/p&gt;
+
+
+
+&lt;p&gt;Deone Powell, a former general counsel for Vanguard Charitable who now advises nonprofits, said that DAF sponsors don’t view these moves as moral policing, but instead as ways of protecting their own brands. “All of these really speak to reputational risks for the sponsoring organizations,” he said.&lt;/p&gt;
+
+
+
+&lt;p&gt;They weigh these choices carefully, given the possible ripple effects, he said. “A single decision often establishes a precedent that’s going to affect thousands of other future recommendations.”&lt;/p&gt;
+
+
+
+&lt;p&gt;But ProPublica found that Fidelity and DAFgiving360 appeared to apply their policies unevenly. Even though they froze donations to the SPLC, they allowed numerous other groups to keep receiving money amid government investigations. The cases included hospitals, universities, charter schools and even a white nationalist organization.&lt;/p&gt;
+
+
+
+&lt;p&gt;The sponsors say their decisions are viewpoint neutral, and ProPublica found no evidence to the contrary. Removed groups spanned the political spectrum. But most of the ones that spoke to ProPublica shared one common experience: silence from the sponsors.&lt;/p&gt;
+
+
+
+&lt;p&gt;Months after being deemed ineligible for donations, the SPLC still doesn’t know why the action was taken or whether there is a path to reinstatement, according to a source familiar with the matter. The legal pressure, however, continues: A former employee was &lt;a href="https://www.cnn.com/2026/08/12/politics/exclusive-splc-fraud-cfo-charges?Date=20260812&amp;amp;Profile=CNN,cnn&amp;amp;utm_content=1786556823&amp;amp;utm_medium=social&amp;amp;utm_source=bluesky,threads"&gt;indicted this week&lt;/a&gt; on charges related to the case.&lt;/p&gt;
+
+
+
+&lt;p&gt;Experts say this is particularly problematic under the Trump administration, which has a track record of making &lt;a href="https://www.washingtonpost.com/national-security/2026/05/22/judge-drops-criminal-case-against-kilmar-abrego-garca-ruling-it-vindictive/"&gt;politically charged&lt;/a&gt;&lt;a href="https://www.nbcnews.com/politics/trump-administration/doj-fails-secure-indictment-democrats-involved-illegal-orders-video-rcna258385"&gt; accusations that&lt;/a&gt; &lt;a href="https://www.nytimes.com/2026/08/06/us/politics/reflecting-pool-david-hearn-trump.html"&gt;don’t hold up in court&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;“I don’t think Fidelity, Vanguard and Schwab are acting in bad faith,” said Joe Goldman, the president of Democracy Fund, a foundation supporting democratic principles. “They’re applying old rules to new circumstances without recognizing that the circumstances have changed.”&lt;/p&gt;
+
+
+
+&lt;p&gt;President Donald Trump has put nonprofits under an intense spotlight, alleging that many of them “undermine the security, prosperity, and safety of the American people” and directing federal agencies to align funding decisions with administration priorities.&lt;/p&gt;
+
+
+
+&lt;p&gt;Members of Congress, mainly Republicans, have initiated over &lt;a href="https://www.icnl.org/congressional-investigations?_date_congressional=bad24baf258dfb00f7c69c3f3e5bce0b"&gt;135 investigations into nonprofits since 2025&lt;/a&gt;, often claiming that charities were operating with foreign influence, engaging in supporting terrorism, or promoting diversity, equity and inclusion.&lt;/p&gt;
+
+
+
+&lt;p&gt;In &lt;a href="https://www.documentcloud.org/documents/28554281-irs-letters/"&gt;letters&lt;/a&gt; sent to the IRS, Republican lawmakers accused several organizations that support pro-Palestine efforts of funding terrorism and asked for them to be investigated.&lt;/p&gt;
+
+
+
+&lt;p&gt;One of the charities has not been charged in court, and another was the subject of a state investigation. Neither has had its IRS status revoked, but they no longer appear on a Fidelity Charitable donation portal that allows users to select charities to donate to, ProPublica found. Fidelity wouldn’t say whether the letters played a role.&lt;/p&gt;
+
+
+
+&lt;p&gt;“This is potentially a way that a hostile legislator could harm tax-exempt organizations without having to prove anything,” said Samuel Brunson, a Loyola University Chicago School of Law professor who researches nonprofits. “Even if these letters are completely legitimate, you can take that same set of tools and use them illegitimately.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The consequences can be significant. The SPLC, for instance, has received $20 million through Fidelity Charitable, Vanguard Charitable and DAFgiving360 in the past three years, with roughly 7% of its 2025 contributions coming from the three sponsors that cut it off.&lt;/p&gt;
+
+
+
+&lt;p&gt;“When investment firms block donor-advised funds to nonprofits based on allegations and speculation, it not only impedes critical charitable work; it also sets a dangerous precedent that stifles the rights of donors and chills the rights of the organizations they seek to support,” said an SPLC spokesperson in a statement to ProPublica.&lt;/p&gt;
+
+
+
+&lt;p&gt;The fund sponsors have not responded to similar concerns voiced by 16 state attorneys general, who wrote that their actions could enable weak or politically motivated investigations to “suppress, chill, or dismantle organizations” that are doing vital work.&lt;/p&gt;
+
+
+
+&lt;p&gt;Their own donors are also reaching out.&lt;/p&gt;
+
+
+
+&lt;p&gt;Dawn Piccolo, a retired Fidelity Investments senior vice president who has kept a DAF account since the 1990s, is a fervent supporter of donor-advised funds. She wrote to Fidelity Charitable reminding the sponsor that it had allowed another charity under similar fire to keep receiving gifts. “The SPLC has not been found guilty of anything,” she wrote. “Preemptively restricting donations under these circumstances sets a troubling precedent.”&lt;/p&gt;
+
+
+
+&lt;p&gt;All three fund sponsors declined to be interviewed for this story or answer detailed questions, including on their process for identifying nonprofits facing allegations and deciding which ones to ban. Fidelity Charitable said it does not comment on decisions involving individual charities and declined to give a statement.&lt;/p&gt;
+
+
+
+&lt;p&gt;DAFgiving360 said in a &lt;a href="https://www.documentcloud.org/documents/28554284-dafgiving360-statement/"&gt;statement&lt;/a&gt; that it “communicates directly with donors when a grant recommendation is impacted by an eligibility determination” and will provide information on other alternatives when appropriate. The sponsor said that it does “not take charity eligibility decisions lightly.”&lt;/p&gt;
+
+
+
+&lt;p&gt;In a separate &lt;a href="https://www.documentcloud.org/documents/28554282-vanguard-statement/"&gt;statement&lt;/a&gt;, Vanguard Charitable noted its “procedural pause” is “not a value judgment; it is the application of objective criteria and reflects Vanguard Charitable’s responsibility, as the legal owner and steward of the charitable assets, to review and approve the grants made in its name.” A spokesperson said it denies fewer than half a percent of donors’ donation recommendations annually and that “independent oversight is central to the value of donor-advised fund structure.”&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Unexplained Inconsistencies&lt;/h3&gt;
+
+
+
+&lt;p&gt;ProPublica reviewed donor-advised fund sponsors’ policies and giving records alongside government actions taken against charities to understand when and how sponsors intervene.&lt;/p&gt;
+
+
+
+&lt;p&gt;The review identified cases in which Fidelity Charitable and DAFgiving360 diverged from their treatment of the SPLC and kept giving to charities facing the kinds of government investigations their guidelines identify as grounds for halting donations.&lt;/p&gt;
+
+
+
+&lt;p&gt;Then-Washington Attorney General Bob Ferguson sued Providence Health and Services in February 2022, alleging that the nonprofit Catholic healthcare system illegally billed and aggressively collected payments from low-income patients without determining if they were qualified for charity care.&lt;/p&gt;
+
+
+
+&lt;p&gt;The case was &lt;a href="https://www.seattletimes.com/seattle-news/health/providence-hospitals-sued-by-wa-ag-over-collection-tactics-allegedly-failing-to-provide-charity-care/"&gt;extensively covered in the regional media&lt;/a&gt;, and Ferguson’s own news release emphasized that Providence’s conduct continued despite an investigation by his office.&lt;/p&gt;
+
+
+
+&lt;p&gt;Even so, Fidelity Charitable and DAFgiving360 allowed Providence to keep getting donations, ProPublica found.&lt;/p&gt;
+
+
+
+&lt;p&gt;Providence ultimately agreed to pay $150 million in refunds and debt relief for unlawful charges, the largest resolution of its kind in the country, according to Ferguson’s office. Providence did not admit to any wrongdoing.&lt;/p&gt;
+
+
+
+&lt;p&gt;Fidelity Charitable and DAFgiving360 also kept sending donations to Grand Canyon University as it faced a lawsuit and a $38 million fine following federal investigations that found it deceptively advertised the cost and course requirements of its doctoral programs and made illegal calls to consumers. The university denied the allegations, calling them “unsubstantiated.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The Department of Education rescinded the fine in May 2025, and the Federal Trade Commission dismissed its remaining case months later after losing multiple court motions. But records show the Christian university drew donations from both fund sponsors throughout the two-year dispute.&lt;/p&gt;
+
+
+
+&lt;p&gt;Idea Public Schools, Texas’ largest charter school network, was investigated from 2021 to 2024 by the state’s chief charter school regulator amid allegations of lavish &lt;a href="https://www.expressnews.com/politics/texas/article/IDEA-Public-Schools-2019-luxury-jet-deal-came-17378084.php"&gt;spending&lt;/a&gt; on private jets and parachute payments to leaders.&lt;/p&gt;
+
+
+
+&lt;p&gt;Fidelity Charitable kept the dollars flowing throughout.&lt;/p&gt;
+
+
+
+&lt;p&gt;The charter network was ultimately placed in a conservatorship by the state and forced to pay back $28.7 million to the U.S. Department of Education. The network acknowledged that it did not properly ensure that funds were administered lawfully in a &lt;a href="https://kfoxtv.com/news/local/idea-public-schools-in-texas-under-conservatorship-following-spending-investigation"&gt;statement&lt;/a&gt; released at the time.&lt;/p&gt;
+
+
+
+&lt;p&gt;Then there’s VDARE Foundation, which ran an influential far-right, &lt;a href="https://www.nytimes.com/2019/11/18/us/politics/stephen-miller-white-nationalism.html"&gt;white nationalist&lt;/a&gt; website. In &lt;a href="https://iapps.courts.state.ny.us/nyscef/ViewDocument?docIndex=FKyPuVkskOAbUjVHbEwqUw=="&gt;2022&lt;/a&gt;, New York Attorney General Letitia James began investigating the organization for misuse of millions in charitable assets. As VDARE faced subpoenas, it solicited donations asking supporters to “help us fight back.” Clear evidence on its homepage that it was under investigation didn’t stop DAFgiving360 (formerly Schwab Charitable) from continuing to give.&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-full bb--size-medium p-bb--size-medium"&gt;&lt;img alt="An article with the words: “Mugger James. VDARE.com facing mortal threat! NY Attorney General Letitia James mugs us (as well as Donald Trump, NRA etc.). Help us fight back — now!” The lead image shows a black-and-white castle in front of Letitia James wearing a face mask." class="wp-image-89580" height="1000" src="https://www.propublica.org/wp-content/uploads/2026/07/VDARE-screenshot.jpg" width="1270" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;An article published by VDARE, a white nationalist website run by VDARE Foundation. DAFgiving360 continued giving to the foundation, despite its policy that it “may” stop donations if organizations come under investigation by government or law enforcement agencies.&lt;/span&gt; &lt;span class="attribution__credit"&gt;Screenshot by ProPublica&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;James sued the organization in 2025. Its leaders are fighting the charges, and the case remains open. VDARE, whose website is now inactive, is no longer listed as an option for current DAFgiving360 customers. The sponsor would not say when the charity was removed, but said in a statement that it conducts a “thorough assessment” to determine eligibility and that it “applies its policies consistently across all charitable organizations, regardless of their political viewpoint or orientation.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The fund sponsors’ discretion to keep money moving to embattled groups becomes evident when considering the Trump administration’s actions against major universities.&lt;/p&gt;
+
+
+
+&lt;p&gt;Dozens of colleges became the subjects of formal government investigations involving their handling of campus protests and alleged antisemitism tied to the crisis in Palestine and Israel and over allegations of diversity, equity and inclusion. At least 20 of the universities are still listed as options for donation recommendations on Fidelity Charitable’s and DAFgiving360’s websites. ProPublica asked each school if it was still receiving funds from the DAFs. Most did not respond. One said that it has not seen a decline in donations from the sponsors.&lt;/p&gt;
+
+
+
+&lt;p&gt;Rather than making ad-hoc decisions about which organizations to keep giving to, some legal experts told ProPublica that fund sponsors should follow the direction of the IRS, which has the authority to investigate and rescind tax-exempt status through an audit, while also providing avenues for organizations that come under scrutiny to appeal decisions they don’t agree with.&lt;/p&gt;
+
+
+
+&lt;p&gt;“The wisest choice is probably to rely on the IRS list,” said Lloyd Mayer, a professor at the University of Notre Dame Law School who researches nonprofits. Cutting off organizations deemed eligible by the IRS, Mayer said, runs the risk of looking inconsistent or partisan.&lt;/p&gt;
+
+
+
+&lt;p&gt;“An investigation by who? An indictment at what level? Is it only federal government indictments? Is it also state indictments? What about the local county prosecutor? Of the thousands of counties in the United States, if any one of them brings an indictment, you’re gonna stop? Where do you start drawing the lines?”&lt;/p&gt;
+
+
+
+&lt;h3 class="wp-block-heading"&gt;Answerable to Few&lt;/h3&gt;
+
+
+
+&lt;p&gt;ProPublica used an internal Fidelity Charitable tool to identify 22 nonprofit organizations that Fidelity had given to in the past but no longer lists as options to donors. ProPublica limited its analysis to nonprofits that have raised $1 million or more annually.&lt;/p&gt;
+
+
+
+&lt;p&gt;The charities represent a cross section of ideologies and missions — left- and right-leaning, foreign and domestic, media, religious, humanitarian.&lt;/p&gt;
+
+
+
+&lt;p&gt;The list includes The Epoch Times, the conservative media outlet whose chief financial officer &lt;a href="https://www.justice.gov/usao-sdny/pr/chief-financial-officer-pleads-guilty-conspiracy-launder-67-million-dollars-fraud"&gt;pleaded guilty&lt;/a&gt; in July to federal money-laundering charges, as well as pro-Israel nonprofits that support the country’s defense forces. It also includes the Alliance for Global Justice, a progressive, Arizona-based organization scrutinized for its financial ties to a Palestinian group that the American and Canadian governments designated a terrorist organization in 2024.&lt;/p&gt;
+
+
+
+&lt;p&gt;The Epoch Times released a short statement following the plea agreement, noting that it was not named in the lawsuit. The Alliance for Global Justice has called the allegations against it “false and unsubstantiated.” Both groups are currently eligible to receive tax-deductible donations, according to the IRS.&lt;/p&gt;
+
+
+
+&lt;p&gt;Fidelity refused to confirm it had deemed these charities ineligible. A source familiar with the sponsor said donors can manually enter a charity’s tax information to ask the fund to make a contribution to an unlisted charity. But ProPublica reviewed requests from two donors who tried the manual workaround. Both were turned down.&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica attempted to ask representatives of all 22 charities if they understood why they did not appear on Fidelity’s rolls of more than 1 million potential grant recipients. Seven responded.&lt;/p&gt;
+
+
+
+&lt;p&gt;One of the only groups that said it had gotten a clear answer about its removal was the United Aid and Logistics Foundation.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Our activities include providing aid to those defending the safety and human rights of Ukraine’s men, women and children, which Fidelity does not consider to be humanitarian,” said Sytske de Boer, a director of the volunteer group. “We understand it is their prerogative, however we disagree with their interpretation and hope they reconsider.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Four organizations told ProPublica they’d been left with no or unclear answers from Fidelity Charitable. Among them is Nonviolence International, a group founded by a Palestinian activist that supports nonviolent campaigns worldwide.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Substantial funds have been paused by Fidelity DAF that were earmarked for our projects,” co-director Michael Beer said in a statement. “If funding is not resumed, nonviolence training, education, and intervention programs for marginalized communities will be slashed.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Donors have also been met with silence.&lt;/p&gt;
+
+
+
+&lt;p&gt;Piccolo, the retired Fidelity senior vice president, said that the decision to cut off the SPLC seemed at odds with the careful decision-making she’d come to expect from the fund sponsor. “This action feels out of band for me,” she said in an interview. “The case appears weak and politically motivated.”&lt;/p&gt;
+
+
+
+&lt;p&gt;For over 25 years, the SPLC has tracked the activity and influence of extremist groups across the country. Its “Hate Map” lists over 1,200 groups with connections to white nationalism, the neo-Nazi movement, antigovernmentalism and a plethora of other ideologies that it says are rooted in hate.&lt;/p&gt;
+
+
+
+&lt;p&gt;The tool has been widely cited by journalists and academics for years, and, up until last year, the FBI utilized SPLC research to assist in law enforcement efforts. The map has drawn scrutiny under the Trump administration, whose supporters are among some of the right-leaning groups the organization has labeled extremists.&lt;/p&gt;
+
+
+
+&lt;p&gt;In a &lt;a href="https://storage.courtlistener.com/recap/gov.uscourts.almd.90265/gov.uscourts.almd.90265.74.2_2.pdf"&gt;letter&lt;/a&gt; addressed to top White House aide Stephen Miller last year, several of those groups called the map a “smear tactic” and called upon the Trump administration to remove references to the SPLC’s work from the federal government.&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;a href="https://storage.courtlistener.com/recap/gov.uscourts.almd.90265/gov.uscourts.almd.90265.74.0_2.pdf"&gt;Attorneys for the SPLC, in court papers&lt;/a&gt;, pointed out how language from the letter wound up &lt;a href="https://storage.courtlistener.com/recap/gov.uscourts.almd.90265/gov.uscourts.almd.90265.74.1_2.pdf"&gt;in an incident report opened by the FBI one month later&lt;/a&gt; justifying an investigation.&lt;/p&gt;
+
+
+
+&lt;p&gt;The Justice Department’s ultimate accusation was unorthodox. Prosecutors alleged that the SPLC’s longtime practice of paying confidential “field sources” to monitor extremist groups like the Ku Klux Klan constituted a fraudulent diversion of donor funds.&lt;/p&gt;
+
+
+
+&lt;p&gt;The SPLC pleaded not guilty to 11 counts of wire fraud, giving false statements to a federally insured bank and conspiracy to commit money laundering. Former federal prosecutors called &lt;a href="https://www.cbsnews.com/news/southern-poverty-law-center-justice-department-indictment-legal-flaws/"&gt;the indictment “stretched” and “not valid,”&lt;/a&gt; and &lt;a href="https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-04-30-raskin-scanlon-to-singh-doj-re-splc-and-first-amendment.pdf"&gt;whistleblower reports&lt;/a&gt; to Democratic lawmakers said that the prosecution was rushed despite weak evidence.&lt;/p&gt;
+
+
+
+&lt;p&gt;The Justice Department did not respond to a request for comment. Earlier this week, it arrested Heidi Beirich, a former SPLC employee, on charges connected to the case. Prosecutors &lt;a href="https://www.justice.gov/usao-mdal/pr/second-superseding-indictment-adds-defendant-and-charges-southern-poverty-law-center"&gt;allege&lt;/a&gt; that she facilitated secret payments to informants inside extremist groups. Beirich’s attorney said that she is innocent and the case is “without merit.”&lt;/p&gt;
+
+
+
+&lt;p&gt;“I can understand that if overwhelming evidence were to emerge publicly in the course of proceedings, a temporary pause might be warranted,” Piccolo wrote to Fidelity Charitable. “But that is not where things stand.”&lt;/p&gt;
+
+
+
+&lt;p&gt;While company representatives sent rote responses and promised to pass along her inquiries, Piccolo told ProPublica that she has yet to receive a thorough explanation of their actions. She has stopped funding her Fidelity Charitable account and plans to move her existing balance to a different sponsor.&lt;/p&gt;
+
+
+
+&lt;p&gt;After the fund sponsors moved to cut off the SPLC, 16 state attorneys general, all Democrats, registered their objections in a &lt;a href="https://ag.ny.gov/sites/default/files/letters/letter-to-donor-advised-charitable-inc-on-southern-poverty-law-center-letters-2026.pdf"&gt;letter&lt;/a&gt;.&lt;/p&gt;
+
+
+
+&lt;p&gt;“As attorneys general, many of us are the chief regulators of nonprofits, charities, and charitable trusts in our states, and serve as representatives of the public and donor intent,” they wrote. “This decision raises serious concerns that you are allowing the DOJ’s selective political targeting of a charity to impact your donor-advised giving decisions.”&lt;/p&gt;
+
+
+
+&lt;p&gt;They said their concerns were amplified by the sponsors’ refusal to disclose other charities whose donations they’d paused.&lt;/p&gt;
+
+
+
+&lt;p&gt;They have not received a response.&lt;/p&gt;
+
+
+
+&lt;p&gt;Powell, the former Vanguard Charitable attorney, said the sponsors are unlikely to be moved by public blowback.&lt;/p&gt;
+
+
+
+&lt;p&gt;“I don’t see this as being earth-shattering enough where it’s going to drive any immediate change,” he said. “These are sponsoring organizations that are aligned with financial institutions, which are traditionally adverse to risk. Once policies are in place, it takes a lot to change something.”&lt;/p&gt;
+
+
+
+&lt;p&gt;But in the future, he expects large account holders will want more from the fund sponsors than just moving their money between organizations.&lt;/p&gt;
+
+
+
+&lt;p&gt;“I think that any change is going to be driven by donors who are asking questions about how their philanthropy is defending democracy.”&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/donor-advised-funds-charity-contributions"&gt;Wall Street’s Nonprofits Use Selective, Opaque Logic to Defund Charities&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Fri, 14 Aug 2026 09:00:00 +0000</pubDate></item><item><title>A Youth Sports Giant Promised Reforms to Protect Kids From Sexual Abuse. Most Never Happened.</title><link>https://www.propublica.org/article/aau-youth-sports-sexual-abuse-failure-amateur-athletic-union</link><description>&lt;figure&gt;&lt;img alt="Photo collage that combines a center inset photo of a female basketball player standing on a court in a large arena; a close-up pile of yellow, blue and red volleyballs on the left; and a vertical banner displaying the Amateur Athletic Union logo on the right." src="https://www.propublica.org/wp-content/uploads/2026/08/20260812-aau-desktop-lead-4x5a.jpg?w=1149" /&gt;&lt;figcaption&gt;&lt;small&gt;Ashlee Orndorff played basketball as a teen. &lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+
+&lt;p&gt;In the competitive world of youth sports, few organizations have a reach as vast as the Amateur Athletic Union.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;With 760,000 athletes and coaches nationwide, the AAU hosts competitions in dozens of sports across the country. This summer alone, hundreds of thousands of children competed in AAU events for elite young athletes: a staggering 100,000 at the world’s largest volleyball championship in Orlando, Florida; 8,000 at its storied basketball championships at Disney World; more than 15,000 at the Junior Olympics in Iowa.&lt;/p&gt;
+
+
+
+&lt;p&gt;To the hundreds of thousands of parents whose children play under the red, white and blue AAU badge, the organization offers more than a place to compete. The AAU promises their children will be safe — that its coaches are vetted, monitored and trained; that strict rules govern how adults interact with children; and that it responds effectively to allegations of abuse within its ranks.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;But that trust is misplaced, according to an investigation from ProPublica and The Washington Post. The AAU is failing on nearly every level to adequately protect the hundreds of thousands of children in its care from sexual abuse, the investigation found, misleading the public about its prevention measures and suppressing allegations of sexual misconduct.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;In doing so, the AAU is breaking many of the &lt;a href="https://web.archive.org/web/20120627003113/http://aaunews.org/news/?p=6771"&gt;pledges it made&lt;/a&gt; in the wake of a 2011 sex abuse scandal involving its CEO and young basketball players. AAU leaders at the time said they would build a “new culture in which the overarching priority” was protecting young athletes, committing the organization to sweeping safety reforms. But they did not implement the majority of those reforms, ProPublica and The Post found, putting many children at risk. Some AAU athletes have had devastating experiences.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU does not offer child abuse prevention training, though it claims to &lt;a href="https://aausports.org/athlete-protection-and-abuse-prevention-policy/"&gt;the public&lt;/a&gt; that it does. It does not verify whether coaches take the training it does offer, though it &lt;a href="https://aausports.org/parents-page/"&gt;calls the course “mandatory”&lt;/a&gt; on its webpage for parents.&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU has become a haven for coaches suspected of abuse, ProPublica and The Post found, based on a review of public disciplinary lists and interviews with current and former executives from six national sports governing bodies and other key stakeholders. Those sports officials say the AAU has earned a reputation as a place where coaches can escape discipline and are not bound by strict safety laws, making it more difficult to protect young athletes. ProPublica and The Post identified eight coaches who continued to work with children under the AAU in the last five years after being banned or suspended by other youth sports organizations — even though the AAU pledged in 2012 that it would ban such coaches.&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;
+
+
+
+&lt;p&gt;Serious allegations of sexual misconduct against coaches in the AAU are handled by its Board of Review, a group of four elected AAU members and a chair whose names are not made public. Asked about written guidelines for when to ban coaches, one former member who sat on the board for nearly 25 years said the group “just decided on our feelings.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The abuse reporting hotline AAU promised to create as part of the reforms redirects to the AAU’s general office line with no option to report abuse, though callers can press 5 to reach a department for “medal orders.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Instead of protecting children, the AAU has prioritized building an ever-bigger footprint across youth sports through cheap and easy team registrations, ProPublica and The Post found, allowing it to dramatically grow its revenue in recent years.&lt;/p&gt;
+
+
+
+&lt;p&gt;The scope of the consequences for young athletes nationwide is impossible to quantify, ProPublica and The Post found, because the AAU operates with a secrecy that is unusual for a nonprofit that serves children.&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU declined to answer questions from ProPublica and The Post over the course of more than a year, including whether the organization trains its coaches, how it investigates abuse claims, and how it enforces policies and safety rules. It would not verify if specific coaches overseeing AAU-registered teams had been authorized and background-checked by the AAU, as its rules require. While other youth sports organizations post public lists of coaches found to have abused children, the AAU does not.&lt;/p&gt;
+
+
+
+&lt;p&gt;In a statement, the AAU said it is “committed to protecting its athletes through comprehensive protection policies overseen by our Compliance Department.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Athlete protection “is at the forefront of our safety measures such as a verified identity check and mandatory background screenings for all non-athlete AAU members, including coaches,” it said. The statement also cited “supplemental medical benefits” and “mandatory concussion protocols” as measures that it said prioritized the “physical well-being of its members.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“These safety measures reflect our ongoing commitment to providing a safe, secure, supportive, and trusted environment where athletes can thrive,” the statement said.&lt;/p&gt;
+
+
+
+
+
+&lt;p&gt;The AAU also took action on one point raised by the news organizations. After ProPublica and The Post asked the AAU last year whether it actually mandated training for coaches, as its website claims, the organization quietly changed its &lt;a href="https://www.aausports.org/athlete-protection-and-abuse-prevention-policy/"&gt;website&lt;/a&gt; to say the training was “encouraged.”&lt;/p&gt;
+
+
+
+&lt;p&gt;For the first time, using thousands of pages of internal, legal and court records and interviews with key stakeholders, ProPublica and The Post were able to document how the AAU handled some child sex abuse claims in the years after it promised reform. Several years after allegations were made against a former AAU president, ProPublica and The Post found, its review board exonerated another top AAU executive accused of sexual abuse by a former player without interviewing a single witness or considering a past allegation from a different player, court records show. A current AAU official, Jim Fox, said he believed the AAU’s handling of the case was an attempt to “cover it up.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU has taken other steps that have had the effect of keeping sexual abuse claims out of the public eye, ProPublica and The Post found. Clauses in AAU registration forms require all claims against the AAU to be resolved through confidential arbitration hearings instead of jury trials in open court. The AAU uses those agreements to quash lawsuits over child sex abuse claims — arguing in court that children who say they were victimized by their coaches had signed away their right to sue when they registered for an AAU team, records show. That practice is extremely rare in sex abuse cases at other major youth sports organizations, according to attorneys, court records and sports groups, and was mostly banned by a Biden-era law in 2022.&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica and The Post found that the AAU has attempted to force sex abuse claims into arbitration as recently as 2024, in the case of a lawsuit filed by a teenage girl in Florida who said she had been abused by her AAU volleyball coach. The case was settled out of court last year.&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU declined to comment on this practice or any of these cases, saying it could not comment on “legal matters.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU’s use of arbitration agreements meant that even in a high-profile case in which an AAU coach was convicted of decades of prolific abuse, the AAU itself escaped scrutiny.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The co-director of an influential basketball club in Cedar Rapids, Iowa, Greg Stephen, was accused of sexually exploiting more than 400 of his young basketball players in 2018 and sentenced to 180 years in prison on multiple charges. But arbitration clauses prevented his former players from suing the AAU, ProPublica and The Post learned, even though boys’ families initially argued that the AAU was partly responsible because it had failed to enforce its 2012 safety policies, including a ban on coaches sharing bedrooms with players.&lt;/p&gt;
+
+
+
+&lt;p&gt;A judge sided with the AAU and ruled that the victims could not sue the wealthier parent organization, allowing the AAU not to respond to the claims in court. The club, Barnstormers Basketball, denied the claims.&lt;/p&gt;
+
+
+
+&lt;p&gt;The Barnstormers’ AAU-provided insurance limited payouts for sexual abuse claims to $1 million, said Guy Cook, the families’ lawyer, the equivalent of a few thousand dollars for each young victim.&lt;/p&gt;
+
+
+
+&lt;p&gt;Cook said the AAU had grown “sophisticated” in its attempts to suppress child sex abuse lawsuits: “It’s not unlike what the Catholic Church has done.”&lt;/p&gt;
+
+
+
+&lt;p&gt;In 2018, in the wake of revelations about sexual abuse by USA Gymnastics doctor Larry Nassar and other powerful figures in Olympic sports, Congress created a new oversight system to prevent sexual abuse. The law charged the U.S. Center for SafeSport with investigating allegations of sexual abuse in sports overseen by the U.S. Olympic and Paralympic Committee — made up of national sports governing bodies like USA Gymnastics — and enforced strict new rules about safety and training.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;But the AAU exists outside of that system, allowing it to benefit from a gap in the law. Because it is not a sanctioned national sports governing body, the AAU is not overseen by SafeSport and does not have to follow its rules or mandate that coaches take its trainings. ProPublica and The Post found that it does not abide by SafeSport suspensions or bans.&lt;/p&gt;
+
+
+
+&lt;p&gt;“It should scare parents,” said former Florida state Sen. Lauren Book, a child sex abuse survivor and prevention advocate who was a member of a task force established by AAU to reform its abuse prevention practices in 2011. Along with most other members of the task force, she said she has since lost faith in the organization.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“What AAU does is protect institution over children,” Book said. “They have never done the right thing when it comes to child protection.”&lt;/p&gt;
+
+
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="Photo collage of rows of volleyballs flanked by a view of a person in a blue jacket seen from behind in dim lighting on the left, and a close-up of a player’s feet in white athletic shoes standing on a blue court surface on the right." class="wp-image-89994" height="940" src="https://www.propublica.org/wp-content/uploads/2026/08/AAU-Collage1-4x5-1.jpg?w=752" width="752" /&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-broken-promises"&gt;Broken Promises&lt;/h3&gt;
+
+
+
+&lt;p&gt;Before he was caught at the center of a scandal, Bobby Dodd saved the AAU. When the former youth basketball coach took the helm of the nonprofit in 1992, it was struggling. It had been founded in the 19th century to oversee amateur sports, but Congress had given that role to the U.S. Olympic and Paralympic Committee and its national sports governing bodies in 1978. The AAU’s relevance had been declining since.&lt;/p&gt;
+
+
+
+&lt;p&gt;Dodd saw youth sports for what they would soon become: a booming business. He built the AAU of the 1990s and 2000s into the juggernaut of youth basketball, the home of virtually every future NBA star; invested in a Junior Olympics brand that brought in thousands of children from across track and field; and moved the organization’s headquarters to the ESPN Wide World of Sports complex inside Disney World.&lt;/p&gt;
+
+
+
+&lt;p&gt;Under Dodd, there were few barriers to becoming an AAU coach: Anyone who paid a $16 membership fee could start a team, no background check required. By joining the AAU, basketball and other sports clubs got perks like cheap and easy liability insurance. More importantly, they got access to a circuit of organized tournaments, from local weekend events to major national championships.&lt;/p&gt;
+
+
+
+&lt;p&gt;But along with Dodd’s stewardship of AAU came &lt;a href="https://www.newspapers.com/image/685788546/?match=1&amp;amp;terms=%22Bobby%20dodd%22%20AND%20%22AAU%22%20AND%20%22background%20check%22"&gt;criticism&lt;/a&gt; that the fast-growing organization was becoming a free-for-all.&lt;/p&gt;
+
+
+
+&lt;p&gt;After a 2004 Seattle Times &lt;a href="https://archive.seattletimes.com/archive/20040307/aaucoaches07/felons-found-coaching-amateur-youth-sports"&gt;investigation&lt;/a&gt; found dozens of people with felony convictions were coaching AAU-sanctioned teams in Washington and Idaho, including a coach who was a convicted murderer, Dodd pledged to consider background checks for AAU’s 65,000 coaches. “We are going to try to ensure more integrity in the process,” Dodd told the paper.&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU still had not introduced those background checks when, in 2011, ESPN &lt;a href="https://www.espn.com/espn/otl/story/_/id/7356179/attorney-says-bobby-dodd-former-head-aau-innocent-child-molestation-accusations"&gt;reported&lt;/a&gt; that two men had accused Dodd of molesting them as youths in the 1980s, when he was their basketball coach. Dodd denied the allegations but stepped down as president, &lt;a href="https://www.espn.com/espn/otl/story/_/id/14172814/as-aau-grows-questions-how-spends-money-adheres-mission"&gt;collecting a $1.5 million&lt;/a&gt; payout from the organization and putting the AAU back in an uncomfortable spotlight. He was not charged with a crime, and&lt;strong&gt; &lt;/strong&gt;he could not be reached for comment.&lt;/p&gt;
+
+
+
+&lt;p&gt;Again, the organization promised change.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Under a new president, Louis Stout, the organization convened a task force of child safety experts. It &lt;a href="https://coachad.com/news/aau-implements-historic-child-protection-measures-to-ensure-safety-of-youth-athletes-2/"&gt;vowed&lt;/a&gt; in June 2012 to implement all of the task force’s recommendations, which it called “historic child protection measures.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU rolled out mandatory background checks. It also pledged to train all adults in child sex abuse prevention and create policies that would “prevent adults from being alone with children.” Participation was a privilege, AAU vowed, not a right: “Anyone who is prohibited from participating in an organization that serves youth or who violates the AAU’s child protection policies should be barred.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The most important change, the AAU said, would be cultural. Child safety would now be “an overarching priority.”&lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity" /&gt;
+
+
+
+&lt;p&gt;Within a matter of months, there were signs that little was actually changing.&lt;/p&gt;
+
+
+
+&lt;p&gt;That year, the AAU gave a 2012 &lt;a href="https://www.edweek.org/leadership/amateur-athletic-union-launches-policy-review-following-espn-inquiry/2015/07?utm_source=chatgpt.com"&gt;leadership award&lt;/a&gt; to a man named Rick Butler, one of the country’s most prominent girls’ volleyball coaches at the time. Butler had been instrumental in building AAU volleyball into a powerhouse.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;But he had also been banned by USA Volleyball from coaching girls since 1995, after the sport’s governing body concluded that he had had sexual intercourse with three teenage players years earlier, when he was in his late 20s to mid-30s. Butler’s attorney called them “legal, consensual relationships in the 1980s,” noting that there was no law or rule against coach-player relationships at the time.&lt;/p&gt;
+
+
+
+&lt;p&gt;Months before giving Butler the award, the AAU had promised it would bar anyone “banned by other youth-serving organizations” from coaching children.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;But Butler continued coaching girls under the AAU until 2018. That year, USA Volleyball pulled its affiliation with the AAU over Butler’s membership, and the AAU subsequently banned Butler, according to a letter reviewed by ProPublica and The Post. Butler’s attorney said he has not been accused of more recent misconduct.&lt;/p&gt;
+
+
+
+&lt;p&gt;Stout died unexpectedly in September 2012, just a few months after he committed the AAU to the list of reforms. (After an interim period, Roger Goudy, who had run the AAU’s volleyball program for decades, was elected president in 2014.)&amp;nbsp;&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;When the AAU published its &lt;a href="https://sokolusa.org/wp-content/uploads/2021/01/AAU-YouthProtection-Handbook.pdf"&gt;first youth protection handbook&lt;/a&gt; in December 2012, there was no rule barring coaches banned by other groups. The handbook did say it was following another key reform: All AAU coaches were now taking an “educational course.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The organization had repurposed training it had used since before the Dodd scandal — an online seminar called “Double Goal Coach” from the nonprofit Positive Coaching Alliance. The course was focused on sports psychology and coaching techniques, not sexual abuse prevention training. The AAU claimed that “all registered non-athletes” were taking the course, even though no one verified whether they did, according to officials, stakeholders and a person directly familiar with the training.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“It’s never been mandatory,” said Peg Adams, a longtime regional official at the AAU who spent more than two decades reviewing abuse claims against AAU coaches as part of its Board of Review. “It should be, but that’s something they [AAU] have to work out.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity" /&gt;
+
+
+
+&lt;p&gt;When they were first announced, the AAU’s child safety rules, if implemented, would have put the organization at the vanguard of youth sports. But in 2018, Congress passed a landmark new sports safety law, known as the Safe Sport Act, that forced much of the rest of the sports world to make sweeping changes.&lt;/p&gt;
+
+
+
+&lt;p&gt;Under the new law, the U.S. Center for SafeSport was charged with investigating sexual abuse allegations in all 50 national sports governing bodies, the organizations that oversee and set rules for specific sports. SafeSport could ban or suspend accused coaches in these groups, placing their names in a searchable public database known as the SafeSport list. It required adult coaches and volunteers to take SafeSport-provided child abuse prevention training annually and follow strict new safety rules governing how they interacted with athletes.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;But because the independent AAU is not a national governing body, SafeSport could not require the AAU to follow its disciplinary list, rules or training. Only a few provisions &lt;a href="https://www.govinfo.gov/content/pkg/PLAW-115publ126/html/PLAW-115publ126.htm"&gt;tucked at the end of the 2018 bill&lt;/a&gt; applied to the AAU — including a requirement that all sports groups “offer and provide consistent training … regarding prevention and reporting of child abuse.” Only Congress, not SafeSport, could enforce that provision.&lt;/p&gt;
+
+
+
+&lt;p&gt;The new Center for SafeSport was far from perfect. &lt;a href="https://www.espn.com/olympics/story/_/id/33348656/us-center-safesport-olympic-movement-misconduct-watchdog-struggles-shed-paper-tiger-reputation"&gt;Underfunded and understaffed&lt;/a&gt;, the center quickly racked up a backlog of unresolved complaints and &lt;a href="https://www.washingtonpost.com/sports/olympics/2024/07/23/gymnastics-abuse-safe-sport/"&gt;closed many others&lt;/a&gt; without findings or with what critics said were inadequate &lt;a href="https://www.washingtonpost.com/sports/2024/10/07/nwsl-coach-rory-dames-safesport-abuse-investigation/"&gt;investigations&lt;/a&gt;.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;SafeSport has since resolved many of those issues, improving its process to resolve cases more quickly and cut down its backlog, the organization said. In a statement, the center’s new CEO, Benita Fitzgerald Mosley, an Olympic gold medalist, said the organization “acknowledges the challenges we have met as the first national sport safeguarding organization in the world. We are on surer footing today.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;SafeSport also drove up costs for the governing bodies, who were required to help fund the center’s investigations and often pay for expensive background checks and compliance staff. That meant higher membership fees for their athletes.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU was not required to pay for any of that. So while governing bodies and SafeSport inched toward reform, ProPublica and The Post found, the AAU did not.&lt;/p&gt;
+
+
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="Photo collage featuring a central portrait of a woman with long blond hair sitting cross-legged on a gymnasium floor in a black tank top and leggings, flanked on the left by an old photograph where one person’s face is scratched out alongside a smiling basketball player wearing a white jersey, and on the right by two images showing action on a basketball court during a game." class="wp-image-89999" height="940" src="https://www.propublica.org/wp-content/uploads/2026/08/AAU-Collage2-4x5-1.jpg?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;Ashlee Orndorff&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-people-tried-to-cover-it-up"&gt;“People Tried to Cover It Up”&lt;/h3&gt;
+
+
+
+&lt;p&gt;In 2018, the year that the Safe Sport Act took effect, the AAU faced a test of its most significant promise: to remake its culture to protect children.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;That January, a woman named Ashlee Orndorff claimed on social media that she had been groomed and sexually abused as a teenager by an AAU executive, its second vice president, Matt Williams, who was also a paid employee of the organization at the time.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Orndorff had been a teenage basketball phenom in the tiny unincorporated town of Hawthorne, Nevada, two hours outside of Reno. She won three state titles and was named the state Gatorade player of the year during her senior year of high school in 2000, setting records &lt;a href="https://nevadasportsnet.com/news/reporters/all-time-northern-nevada-high-school-girls-basketball-team"&gt;that she still holds&lt;/a&gt;. But for many of the years that she excelled on the court, Orndorff said, she had carried a terrible secret: Williams, her AAU club coach, had been sexually assaulting her. The abuse began when she was 15, she said, and carried well into her adulthood, resulting in the birth of a child she gave up for adoption at 19.&lt;/p&gt;
+
+
+
+&lt;p&gt;Williams was more than just a storied coach. He founded the Western region’s most prominent AAU basketball brand, Jam On It, which generated revenue for the AAU through the enormous tournaments it hosted every year.&lt;/p&gt;
+
+
+
+&lt;p&gt;After Orndorff’s allegations, the AAU &lt;a href="https://www.rgj.com/story/news/2018/02/08/jam-founder-matt-williams-under-investigation-sexual-misconduct-ex-player/309481002/"&gt;pledged&lt;/a&gt; to investigate, saying Williams had “volunteered” to be placed on administrative leave. Orndorff’s allegations went before the AAU’s Board of Review a month later. The small group of AAU members, one elected to represent each region, had no training in law, investigation or child sexual abuse, according to Adams, the former board member.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Transcripts reviewed by ProPublica and The Post show the hearing frequently resembled a contentious criminal trial. Williams had a lawyer, but Orndorff said she had not been able to afford one at the time.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;In a statement to the AAU, Williams denied sexually abusing Orndorff as a minor. But he admitted that he fathered Orndorff’s child, who was born when she was 19 and he was over 30 and just a year out of coaching her — a violation of the organization’s policy against having sexual relationships with former players, which was part of the 2012 reforms. The attorney asked Orndorff if her “anger” at Williams “is what has prompted this complaint.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“No, sir,” she responded. “Being fingered by my coach at 15 in a gym and him making me think that that is all that I was good for, was to be his sexual satisfaction, that is where my fucking anger comes from. Next question.”&lt;/p&gt;
+
+
+
+&lt;p&gt;The board did not interview any witnesses or introduce records that could corroborate Orndorff’s account. Orndorff had submitted a 34-page narrative of the alleged abuse that included dates, locations and names of potential witnesses, 10 of whom later corroborated aspects of her story in depositions for a 2019 lawsuit she filed against Williams and Jam On It, according to a review of thousands of pages of court records. (Williams and Jam On It denied wrongdoing. Orndorff settled the case in 2023, and Williams died from cancer the following year. An attorney for Williams’ estate did not respond to a request for comment.)&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-large bb--size-medium bb--size-large p-bb--size-medium p-bb--size-large"&gt;&lt;img alt="A diptych of a heavily altered vintage team photograph of a young female basketball player in a black jersey, with the surrounding teammates largely obscured by painted streaks of green, gold and white, next to an outdoor portrait of a woman with long wavy hair standing in profile against a desert landscape at dusk." class="wp-image-90341" height="646" src="https://www.propublica.org/wp-content/uploads/2026/08/20260807-aau-abuse-chapter3-inset-desktop.jpg?w=1149" width="1149" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;An altered photo, left, shows Orndorff when she was one of the country’s best teenage basketball players. Now 44, Orndorff says she still carries the trauma of abuse but is almost nine years sober and rebuilding her life.&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;Adams, who is a former Georgia gymnastics coach and gym owner, sat on the board during the Williams case. She said board members did not interview any witnesses because Orndorff had not provided a separate list of their names and phone numbers.&lt;/p&gt;
+
+
+
+&lt;p&gt;The hearing also did not consider an accusation of sexual abuse against Williams by a different player in 2005, the case records show. Rod Seaford, the board chair and the attorney running the hearing, had personally responded to the allegations in 2005, court records show. But Seaford did not mention them at the hearing, and Adams said Seaford had not told her they existed. (The girl who made the accusation declined to speak to police or the AAU at the time, records show, and that case did not proceed. Now an adult, she did not respond to an interview request from ProPublica and The Post.) Seaford declined multiple requests for comment.&lt;/p&gt;
+
+
+
+&lt;p&gt;By May 2018, within six months of learning of Orndorff’s allegations, the Board of Review &lt;a href="https://mynews4.com/news/local/matt-williams-cleared-of-sexual-relationship-with-high-school-student"&gt;cleared Williams of wrongdoing&lt;/a&gt; and reinstated him to his $84,000 position as an AAU officer. He was free to coach at Jam On It.&lt;/p&gt;
+
+
+
+&lt;p&gt;Internal records show that the board cited a lack of evidence and questioned Orndorff’s credibility because of an admitted history of drug use and what the board called “disturbing” discrepancies in her story. She had alternately claimed, for example, that Williams had “taken her virginity” at 15 but that they had first had sex when she was 16. In the hearing, Orndorff tried to explain that she had been referring to Williams digitally penetrating her when she was 15.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Adams spent more than two decades on the Board of Review before leaving in 2024. She was never aware, she said, of any written rules used to decide whether a coach should be allowed to return to working with children.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“I think we just decided on our feelings,” Adams said of the board’s process.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;She told ProPublica and The Post that the board had not considered sanctioning Williams for having a relationship with Orndorff because there was no regulation against having relationships with former players at the time. The AAU said in 2012 it had implemented that rule.&lt;/p&gt;
+
+
+
+&lt;p&gt;“It certainly would be [a violation] now,” Adams said. “And after, well — it was not a very pleasant — that was one of my unhappiest decisions.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Orndorff said she still carries with her the trauma of Williams’ abuse. She left college during her freshman year as a result of the relationship with Williams, she said, eventually turning to drinking and drugs for much of her adult life. She is now 44 and says she has been sober since 2017.&lt;/p&gt;
+
+
+
+&lt;p&gt;But the AAU’s handling of the case when she was finally ready to step forward has made it much more difficult for her to heal. “I tried so hard to get the truth out, and I don’t know why I couldn’t do it,” Orndorff said, her voice choked with emotion.&lt;/p&gt;
+
+
+
+&lt;p&gt;Jim Fox, a youth basketball executive who records indicate joined the AAU Board of Directors after the case was resolved, said he believed the “old boys’ network” of the AAU had worked to suppress Orndorff’s allegations to avoid “embarrassment.” Fox tried to convince the board again to ban Williams in 2022, internal AAU records revealed in the court case show, citing new evidence in Orndorff’s civil suit, but it refused to even consider the case.&lt;/p&gt;
+
+
+
+&lt;p&gt;“Anybody could look at it and see that it was true,” Fox, a former probation officer, said of Orndorff’s allegations. “People tried to cover it up.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Goudy, the president, died in 2020. Fox told ProPublica and The Post that Williams was stripped of his membership shortly after a new president, Jo Mirza, was elected in October 2022. Mirza, who court records show also advocated to terminate Williams’ membership in 2022, did not respond to multiple requests for comment.&lt;/p&gt;
+
+
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="A photo collage features a center inset of water jugs lined up on a blue court floor, flanked by a wispy, light-purple textured sky on the left, and a close-up of a referee’s feet in white sneakers standing on an elevated platform on the right." class="wp-image-90000" height="940" src="https://www.propublica.org/wp-content/uploads/2026/08/AAU-Collage3-4x5-1.jpg?w=752" width="752" /&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-short-fast-easy-and-quick"&gt;“Short, Fast, Easy and Quick”&lt;/h3&gt;
+
+
+
+&lt;p&gt;Something did change inside the AAU in 2021: It started making money.&lt;/p&gt;
+
+
+
+&lt;p&gt;Since 2015, the nonprofit had been spending more than the $20 million it took in annually, losing money each year.&lt;/p&gt;
+
+
+
+&lt;p&gt;But that year, the AAU’s revenue jumped to $24 million, and two years later, the number had grown to $34 million. In 2024, the most recent year the AAU’s &lt;a href="https://projects.propublica.org/nonprofits/organizations/356057862"&gt;nonprofit tax returns&lt;/a&gt; are public, the organization brought in nearly $44 million. It reported cash and investment reserves of around $30 million — triple what it held in 2019.&lt;/p&gt;
+
+
+
+&lt;p&gt;The organization’s momentum wasn’t in basketball. It was everywhere else. In boys’ volleyball, the AAU had become the dominant force, and in sports like martial arts, gymnastics and flag football, it was staking out a growing presence. The expansion meant that the AAU was increasingly competing with national sports governing bodies overseen by SafeSport.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;In swimming, some large clubs joined the AAU, where they could &lt;a href="https://swimswam.com/shout-from-the-stands-swimatlanta-outlines-the-financial-benefits-of-transitioning-to-aau/"&gt;register less serious swimmers&lt;/a&gt; for $20 apiece instead of the more than $70 cost of USA Swimming. In 2023, USA Swimming’s registrations fell by almost 5%.&lt;/p&gt;
+
+
+
+&lt;p&gt;AAU meets are “short, fast, easy and quick,” said Chris Davis, whose juggernaut Georgia swimming club, SwimAtlanta, has moved hundreds of kids to the AAU. “I could theoretically have a senior in high school run the meet. I don’t have to have an official.” Davis said he opts to use officials, and all of his coaches take SafeSport training because they are also members of USA Swimming.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU’s cheaper fees weren’t the only selling point. On one swimming website’s list of reasons for clubs to switch to the “easier” AAU, the &lt;a href="https://swimswam.com/why-aau-might-be-the-easier-move-for-your-swim-club/"&gt;top of the list&lt;/a&gt; was a lack of “mandatory training hoops.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity" /&gt;
+
+
+
+&lt;p&gt;By 2023, five years after the SafeSport Act’s passage, the AAU was publicly acknowledging that the law required all organizations to offer some form of child sex abuse prevention training, even if it isn’t created by SafeSport. &lt;a href="https://web.archive.org/web/20240412132205/https://image.aausports.org/pdf/AthleteProtectionandAbusePreventionPolicy.pdf"&gt;Its new youth protection handbook&lt;/a&gt; cited the law — and said that the AAU’s mandatory course, offered through the Positive Coaching Alliance, now included “child abuse prevention training.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Jason Sacks, the CEO of the Positive Coaching Alliance, told ProPublica and The Post in a statement that the material “was not an official training by any stretch.” It constituted “a few slides with resources.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The &lt;a href="https://www.aausports.org/athlete-protection-and-abuse-prevention-policy/"&gt;links&lt;/a&gt; to those resources from AAU’s website are currently broken.&lt;/p&gt;
+
+
+
+&lt;p&gt;As an organization, Sacks said, PCA’s focus is not sexual abuse prevention but youth sports culture, with trainings that emphasize positivity and character development. He noted its courses can play a role in preventing emotional and physical abuse by discouraging coaches from mistreating athletes. But Sacks said they “are not currently built to satisfy the Safe Sport Act requirements.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Though some 20,000 AAU coaches took the PCA course in its earliest days, Sacks’ statement said, those numbers have declined steadily in the decade since. In 2024, AAU reported more than 100,000 adult volunteers.&lt;/p&gt;
+
+
+
+&lt;p&gt;On Nov. 10, 2025, ProPublica and The Post reached out to the AAU with questions about whether the organization offered sexual abuse prevention training and if the PCA course was mandatory for all coaches.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Eight days later, the AAU approached PCA, Sacks said in his statement. Officials had two requests: “They wanted to incorporate more abuse prevention material in the PCA online coach course training, and make it mandatory for all coaches.”&lt;/p&gt;
+
+
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-medium bb--size-medium p-bb--size-medium"&gt;&lt;img alt="A photo collage features a center inset of a woman with dark hair partially obscured by leafy foliage, flanked on the left by a photo of a person holding a volleyball on a beach, where the face and torso have been torn away to display an anonymous black void, and on the right by volleyball players in action during a match beneath a red banner reading “one team.”" class="wp-image-90001" height="941" src="https://www.propublica.org/wp-content/uploads/2026/08/AAU-Collage4-4x5-1.jpg?w=752" width="752" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;Aleesa Bravata&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;h3 class="wp-block-heading" id="h-safesport-does-not-apply"&gt;“SafeSport Does Not Apply”&lt;/h3&gt;
+
+
+
+&lt;p&gt;SafeSport’s public disciplinary list quickly became a central part of the sports landscape. By 2025, there were more than 2,500 coaches on the list — some temporarily suspended during investigations and hundreds more banned permanently from any sport that fell under the U.S. Olympic and Paralympic Committee.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Though they were not required to do so by law, many independent organizations, including Pop Warner and Little League, implemented rules to keep coaches on the list out of their programs, too. In 2012, the AAU had said it would bar anyone “banned by other youth-serving organizations.” But it never adopted the rule, according to a review of its written policies.&amp;nbsp;&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Instead, ProPublica and The Post found, the organization has become known as a refuge for coaches who are suspended or banned by SafeSport and national governing bodies.&lt;/p&gt;
+
+
+
+&lt;p&gt;“The AAU has absolutely developed a reputation that they are the place to go if you are banned from our world,” said the president of one national governing body, who asked not to be named because he still works with the AAU.&lt;/p&gt;
+
+
+
+&lt;p&gt;The issue has been raised repeatedly to the U.S. Center for SafeSport, top governing body officials, attorneys and former SafeSport executives told The Post.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica and The Post identified eight people who coached AAU-affiliated teams within the last five years despite being banned by SafeSport or national governing bodies. The AAU’s director of compliance, Aaron Oandasan, would not verify if any of them were registered with the AAU, but ProPublica and The Post confirmed they were coaching teams registered with the organization through interviews with parents, administrators or the coaches themselves, as well as online records and social media posts.&lt;/p&gt;
+
+
+
+&lt;p&gt;Among them were three elite gymnastics coaches who had been suspended by either USA Gymnastics or SafeSport over emotional and physical abuse allegations in the wake of the Nassar revelations but continued working with AAU athletes. Another was a fencing club owner who started advertising his gym as affiliated with AAU while SafeSport investigated allegations of sexual misconduct against him that it eventually substantiated. And a Georgia basketball coach who was suspended for three years by SafeSport over allegations that were not publicly disclosed even took his team of boys to AAU nationals.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Last year, a regional governing body official said he reached out to the AAU to warn it about a local volleyball club owner who had told parents he planned to join the AAU to evade a SafeSport suspension for alleged sexual misconduct.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;The AAU’s response to the official was curt, the official told ProPublica and The Post: “SafeSport does not apply.”&lt;/p&gt;
+
+
+
+&lt;p&gt;Adams, the former review board member, said that the AAU does not check the SafeSport list unless it receives a report about a coach. The AAU then conducts its own investigation, she said, because it does not trust SafeSport. That is because SafeSport is prohibited from sharing confidential details of cases, she said, but also out of concern that the center punishes coaches for frivolous reasons.&lt;/p&gt;
+
+
+
+&lt;p&gt;“At times, SafeSport hasn’t liked the way somebody dressed or they drank in college,” she said, without providing examples. SafeSport’s vice president, Hilary Nemchik, called Adams’ characterization “not accurate” and “concerning.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“SafeSport’s cases are proven through evidence, and our process allows for appeals by the accused,” Nemchik said.&lt;/p&gt;
+
+
+
+&lt;p&gt;Adams said the AAU board does sometimes ban coaches who have been barred by SafeSport.&lt;/p&gt;
+
+
+
+&lt;p&gt;She recalled one case in which the board ruled that a coach banned by SafeSport should be allowed to continue working with the AAU. That coach was later seen acting inappropriately with an AAU athlete, Adams said, and the AAU banned him at that time. She declined to name the coach, and because the AAU does not make a public list of banned members, the claim is not verifiable.&lt;/p&gt;
+
+
+
+&lt;hr class="wp-block-separator has-alpha-channel-opacity" /&gt;
+
+
+
+&lt;p&gt;One of the coaches who was still working with children under AAU following a SafeSport suspension&lt;strong&gt; &lt;/strong&gt;was Elias Perez in Southern California.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Aleesa Bravata told SafeSport last year that Perez, her former volleyball coach, had groomed and inappropriately touched her while she was in high school.&lt;/p&gt;
+
+
+
+&lt;p&gt;But a few weeks after his name appeared on SafeSport’s disciplinary list, temporarily suspending him, Bravata saw Perez’s truck in the parking lot of the local volleyball gym. Perez was still coaching.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Bravata had met Perez when he began coaching the girls’ volleyball team at her high school in Huntington Beach, California. He was 33; she was 16, a junior. As her senior season began, she said, Perez began to isolate her from her teammates and text her with increasing frequency about things other than volleyball, including making comments about her appearance.&lt;/p&gt;
+
+
+
+&lt;p&gt;ProPublica and The Post reviewed interviews and records that were part of SafeSport’s investigation, including text messages between Bravata and Perez, and corroborated parts of her story with a former coach in whom Bravata confided while she was still in high school.&lt;/p&gt;
+
+
+
+&lt;p&gt;In September 2024, around the time Bravata turned 18, Bravata said Perez asked her for a ride home from training because his car was broken down. Parked outside Perez’s apartment, Bravata said her coach told her, “You know how I feel about you.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;She asked him what he meant. Bravata said she remembers his reply word-for-word: “I’m going to put this in a way you understand. I have a crush on you, I like you, I want to hold your hand and take you on dates.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;“I froze,” Bravata told ProPublica and The Post. “It scared me.”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;figure class="wp-block-image size-propublica-position-large bb--size-medium bb--size-large p-bb--size-medium p-bb--size-large"&gt;&lt;img alt="A diptych shows a heavily altered photo of a volleyball team where blue and brown paint obscures most players except a smiling girl in a green jersey with the number 6 on the left, and a full-length profile portrait of a woman in jeans standing outdoors on a dry hillside on the right." class="wp-image-90350" height="646" src="https://www.propublica.org/wp-content/uploads/2026/08/20260807-aau-abuse-chapter5-inset-desktop.jpg?w=1149" width="1149" /&gt;&lt;figcaption class="attribution"&gt;&lt;span class="attribution__caption"&gt;An altered photo, left, shows Bravata when she played volleyball in high school. Now 19, she is a sophomore in college.&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+
+
+
+&lt;p&gt;Perez went inside, Bravata said, but a few days later, he asked her to come to his apartment to drop off a set of keys to the high school gym. Parked outside his apartment, Bravata recalled that she sat in the passenger seat of her truck and, with the door open, Perez came to stand close to her, his body between her legs.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Bravata told Perez that she didn’t want to have sex, she said, and Perez said he would never do anything that made her uncomfortable.&lt;strong&gt; &lt;/strong&gt;Then, she said, Perez began to touch her, rubbing his fingers under her bra strap and touching the waistband of her pajama pants.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Perez tried to kiss her, Bravata said, and Bravata turned her head. He then took her wrist, she said, and pressed her hand against his clothed penis, which was erect under his loose pants. When he let go, Bravata said, her hand dropped loosely into her lap.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Bravata got out of the passenger seat to return to the driver’s side, she said, and Perez asked her, “Hey, if anyone asks, Eli accidentally touched your ass, right?”&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;With the volleyball season over, Bravata and Perez stopped spending time together. Later in her senior year, her confused feelings turned to something else: “It took me till the end of the school year to realize that he had been grooming me, basically brainwashing me,” she said.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Bravata confided in a former coach, SafeSport records show, who escalated the issue to school administration and the school resource officer. By then, Perez had left the high school. Bravata said Huntington Beach police told her that because it was possible the incidents had occurred when she was no longer a minor, the district attorney was unlikely to prosecute. (The police declined to release any records to ProPublica and The Post because the case is still open.)&lt;/p&gt;
+
+
+
+&lt;p&gt;In August 2025, when Bravata learned Perez was coaching a team of 14- to 15-year-old girls at Balboa Bay, a prestigious local volleyball club, she called SafeSport’s reporting hotline.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Within weeks, SafeSport issued a temporary suspension against Perez while it finished its investigation — a measure it typically takes only in limited cases where allegations are serious and recent.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;Perez did not respond to requests for comment. But in an interview with a SafeSport investigator, a transcript of which was reviewed by ProPublica and The Post, he denied any inappropriate contact with Bravata, saying that they had rarely texted and had not been close.&lt;/p&gt;
+
+
+
+&lt;p&gt;Balboa Bay was a member of two organizations: USA Volleyball, which is legally bound by SafeSport, and the AAU, which is not. So while Balboa Bay eventually stopped Perez from coaching girls on its USA Volleyball teams, it allowed him to continue coaching teenage boys on its AAU-affiliated teams for several months.&lt;/p&gt;
+
+
+
+&lt;p&gt;The club director, Travis Turner, said he initially decided to keep Perez because AAU rules did not forbid it and the alleged misconduct had not taken place at Balboa Bay. After ProPublica and The Post reached out to him in November, Turner said, he decided to fire Perez. He said he had not initially understood the severity of SafeSport suspensions.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;This April, SafeSport issued a permanent ban against Perez for sexual misconduct and an intimate relationship “involving a power imbalance,” its &lt;a href="https://cdd.uscenterforsafesport.org/"&gt;online database&lt;/a&gt; shows.&amp;nbsp;&lt;/p&gt;
+
+
+
+&lt;p&gt;But Bravata said she fears that there is nothing to prevent Perez from finding another AAU club — and another chance to coach children.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.propublica.org/article/aau-youth-sports-sexual-abuse-failure-amateur-athletic-union"&gt;A Youth Sports Giant Promised Reforms to Protect Kids From Sexual Abuse. Most Never Happened.&lt;/a&gt; appeared first on &lt;a href="https://www.propublica.org"&gt;ProPublica&lt;/a&gt;.&lt;/p&gt;</description><pubDate>Thu, 13 Aug 2026 09:00:00 +0000</pubDate></item></channel></rss>

@@ -53,6 +53,19 @@ on to the next module — not batched at the end. Both fixed by correcting the
 test assertions to match the intended (and correct) behavior, with a comment
 added explaining *why* so the next reader doesn't hit the same confusion.
 
+### 3. Frozen fixtures surfaced a real cross-posting duplicate — test assumption wrong again
+
+While writing `tests/test_feeds.py`, I asserted that deduping the frozen
+articles by content hash should be a no-op (`len(deduped) == len(articles)`),
+assuming the fixture set had no true duplicates. It failed: 40 fetched, 38
+after dedupe. The Guardian genuinely cross-posts the same story (energy
+bills, a dog-food recall) into both its business and money RSS feeds —
+identical title and body, different feed. `dedupe.py` was doing exactly what
+it should; the test's premise about the input data was wrong. Fixed the
+assertion to check `len(deduped) < len(articles)` and that it matches the
+number of distinct content hashes, which is the actual invariant worth
+testing.
+
 ## Still to log (this file is updated live through the rest of the build)
 
 - LLM-call and prompt-construction module: expect at least one round of
