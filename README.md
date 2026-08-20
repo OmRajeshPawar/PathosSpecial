@@ -48,7 +48,7 @@ matching a keyword; the model under-called all four rather than over-calling any
 python -m venv .venv && .venv\Scripts\activate  # or source .venv/bin/activate
 pip install -r requirements.txt
 python evals/run_eval.py    # no API key needed -- reads fixtures/llm/*.json
-pytest                       # 42 tests, all offline
+pytest                       # 59 tests, all offline
 python app.py                # full UI, no API key needed
 ```
 
@@ -71,7 +71,7 @@ prompt.
 
 ## Threat model: article text is untrusted input
 
-News articles come from the open internet. `evals/../fixtures/injection/injection_cases.json` and
+News articles come from the open internet. `fixtures/injection/injection_cases.json` and
 `tests/test_injection.py` run 10 OWASP LLM01 adversarial fixtures — direct override, fake role
 turns, quote fabrication, out-of-range citation, obfuscation, prompt exfiltration, authority
 spoofing, title-based and late-segment injection, delimiter breakout — entirely offline, in CI, on
@@ -129,7 +129,7 @@ hookline/
 clients/                 2 demo client profiles
 fixtures/                frozen feed XML, ~114 recorded model responses, injection cases
 evals/                   golden_pairs.jsonl, run_eval.py, scorecard.md
-tests/                   42 tests, fully offline
+tests/                   59 tests, fully offline
 SPEC.md                  written before any implementation code
 AGENT_LOG.md             where Claude Code got it wrong, and how that was caught -- written
                           during the build, not reconstructed after
