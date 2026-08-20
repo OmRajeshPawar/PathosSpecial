@@ -177,6 +177,49 @@ correctly identified article text as untrusted and built real structural
 defenses at the LLM boundary, but the same untrusted data flows through to
 the browser and that boundary had no equivalent defense until asked.
 
+### 9. No test ever called build_hook_board() directly, and requirements.txt/CI pins were never actually run against
+
+Also caught in the same "are you sure this is done properly" review pass,
+not proactively:
+
+- `tests/test_pipeline_replay.py` was named in the original plan but never
+  actually written -- every other test file covers one module in isolation
+  (`resolve.py`, `textnorm.py`, `feeds.py`, ...), and `evals/run_eval.py`
+  calls `score_article`/`draft_pitch`/`resolve_claims` directly rather than
+  going through `pipeline.build_hook_board()`. The main orchestration
+  function -- the one thing that wires the whole system together -- had
+  zero direct test coverage. Added 8 tests covering the accounting
+  invariant (every deduped article ends up in exactly one bucket: a card or
+  `abstained`, nothing silently disappears), cross-post dedupe, sort order,
+  determinism (identical input twice -> byte-identical `HookBoard`), the
+  frozen clock, both client profiles running cleanly end to end, and a
+  cross-check that every verified claim on a real board traces to real
+  source text. One of those tests was wrong on the first write too -- I
+  pre-deduped the test's input articles before passing them to
+  `build_hook_board`, which made the pipeline's own internal dedupe step a
+  no-op and produced `articles_fetched == articles_after_dedupe` for a
+  reason that had nothing to do with a pipeline bug. Fixed by passing the
+  raw (non-deduped) fetch to the function under test, which is what a real
+  caller does.
+- `requirements.txt` was pinned to versions (`gradio==5.9.1`, `groq==0.13.0`,
+  `pytest==8.3.4`, ...) that had never once actually been installed or run
+  --  every command throughout the build had let pip resolve latest, so the
+  pins were fiction. Re-pinned to what `pip freeze` showed was actually
+  installed and verified working (`gradio==6.25.0`, etc.), which also
+  surfaced a real Gradio 6 deprecation (`css=` moved off the `Blocks()`
+  constructor to `launch()`) that the stale, never-tested pin had been
+  silently hiding.
+- `.github/workflows/ci.yml` pinned Python 3.12, while every local run all
+  along was on 3.13 -- also never actually exercised. Aligned to 3.13.
+- No `LICENSE` file existed despite the README's HF Spaces frontmatter
+  claiming `license: mit`.
+
+None of these were found by me proactively; all four came from being asked
+directly "are you sure this is done properly," which is a more useful
+prompt than it might look like -- it's what actually triggered re-reading
+the plan against what was really shipped, rather than trusting my own
+earlier "done" summary.
+
 ## Summary
 
 Seven real, specific mistakes across the build, each caught before the next
