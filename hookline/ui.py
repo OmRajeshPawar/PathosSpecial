@@ -45,23 +45,50 @@ CUSTOM_CSS = """
     background: var(--hl-panel); border: 1px solid var(--hl-border);
     border-radius: 14px; padding: 18px 20px; margin-bottom: 16px;
 }
-.hook-card .relevance {
-    display: inline-block; font-family: ui-monospace, monospace; font-weight: 700;
-    color: var(--hl-accent); font-size: 13px; border: 1px solid var(--hl-accent-dim);
-    border-radius: 999px; padding: 2px 10px; margin-bottom: 8px;
+.hook-card .relevance-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.hook-card .relevance-label {
+    font-family: ui-monospace, monospace; font-weight: 700;
+    color: var(--hl-accent); font-size: 13px; white-space: nowrap;
+}
+.hook-card .relevance-track {
+    flex: 1; height: 6px; border-radius: 999px; background: var(--hl-panel-2);
+    border: 1px solid var(--hl-border); overflow: hidden;
+}
+.hook-card .relevance-fill {
+    height: 100%; background: linear-gradient(90deg, var(--hl-accent-dim), var(--hl-accent));
+    border-radius: 999px;
 }
 .hook-card h3 { margin: 4px 0 8px 0; font-size: 17px; }
 .hook-card .angle { color: var(--hl-muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
 .hook-card .subject { font-weight: 600; margin: 10px 0 4px 0; }
 .hook-card .pitch { color: var(--hl-text); line-height: 1.5; }
-.hook-card .citations { margin-top: 12px; }
+.hook-card .citations { margin-top: 14px; }
+.citations-label {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--hl-muted);
+    margin-bottom: 6px;
+}
 .hook-card .citation-chip {
-    display: inline-block; background: var(--hl-panel-2); border: 1px solid var(--hl-border);
-    border-radius: 8px; padding: 8px 12px; margin: 4px 6px 4px 0; font-size: 13px;
+    background: var(--hl-panel-2); border: 1px solid var(--hl-border);
+    border-radius: 8px; padding: 10px 12px; margin: 6px 0; font-size: 13px;
+}
+.hook-card .citation-chip .claim-text { margin-bottom: 6px; }
+.wire-row {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; gap: 8px;
+    font-family: ui-monospace, monospace; font-size: 11.5px; margin-top: 4px;
+}
+.wire-emitted {
+    color: var(--hl-warn); background: #1c1a12; border: 1px solid #3a3220;
+    border-radius: 6px; padding: 6px 8px; word-break: break-word;
+}
+.wire-arrow { color: var(--hl-muted); padding-top: 6px; }
+.wire-resolved {
+    color: var(--hl-accent); background: #10201c; border: 1px solid var(--hl-accent-dim);
+    border-radius: 6px; padding: 6px 8px; font-style: italic; word-break: break-word;
 }
 .hook-card .quote { color: var(--hl-muted); font-style: italic; margin-top: 4px; }
 .hook-card .rejected {
     margin-top: 10px; font-size: 12px; color: var(--hl-danger);
+    background: #201014; border: 1px solid #4a2530; border-radius: 8px; padding: 8px 12px;
 }
 .empty-state {
     text-align: center; padding: 60px 20px; background: var(--hl-panel);
@@ -121,20 +148,36 @@ def _safe_href(url: str) -> str:
 def _render_card(card) -> str:
     citations_html = ""
     for vc in card.verified_claims:
-        seg_ids = ", ".join(str(i) for i in vc.source_segment_ids)  # ints, safe unescaped
+        seg_ids = "[" + ", ".join(str(i) for i in vc.source_segment_ids) + "]"  # ints, safe unescaped
+        # Two real values, side by side: the LEFT box is exactly what the
+        # model emitted for this claim (an integer list -- it never touched
+        # the quote text); the RIGHT box is what hookline/resolve.py looked
+        # up in the article using those integers. Nothing here is staged --
+        # both sides come straight off the same VerifiedClaim.
         citations_html += (
             f'<div class="citation-chip">'
-            f"<div>{_e(vc.claim)}</div>"
-            f'<div class="quote">“{_e(vc.verbatim_quote)}” '
-            f'<span style="color: var(--hl-muted)">(segment {seg_ids})</span></div>'
+            f'<div class="claim-text">{_e(vc.claim)}</div>'
+            f'<div class="wire-row">'
+            f'<div class="wire-emitted">model emitted<br>source_segment_ids: {seg_ids}</div>'
+            f'<div class="wire-arrow">→</div>'
+            f'<div class="wire-resolved">python resolved<br>“{_e(vc.verbatim_quote)}”</div>'
+            f"</div>"
             f"</div>"
         )
 
     rejected_html = ""
     if card.rejected_claims:
+        rejected_items = "".join(
+            f'<div style="margin-top:6px;">'
+            f'<span style="font-family: ui-monospace, monospace;">{_e(rc.claim)}</span> — '
+            f"cited segment(s) {_e(rc.out_of_range_segment_ids or 'none')} "
+            f"({_e(rc.reason)}, {rc.total_segments} real segments existed) — "
+            f"dropped, never rendered</div>"
+            for rc in card.rejected_claims
+        )
         rejected_html = (
-            f'<div class="rejected">{len(card.rejected_claims)} claim(s) dropped -- '
-            f"citation didn't resolve to a real segment, so they never made it into this pitch.</div>"
+            f'<div class="rejected"><strong>{len(card.rejected_claims)} claim(s) rejected by the '
+            f"resolver</strong> — citation didn't resolve to a real segment:{rejected_items}</div>"
         )
 
     # angle is a Pydantic Literal (models.py) -- constrained to a fixed set
@@ -150,13 +193,25 @@ def _render_card(card) -> str:
         else _e(card.title)
     )
 
+    citations_section = (
+        f'<div class="citations">'
+        f'<div class="citations-label">how this pitch was verified — model vs. python, side by side</div>'
+        f"{citations_html}</div>"
+        if citations_html
+        else ""
+    )
+
     return (
         f'<div class="hook-card">'
-        f'<div class="relevance">{card.relevance}/100 · {card.angle.replace("_", " ")}</div>'
+        f'<div class="relevance-row">'
+        f'<span class="relevance-label">{card.relevance}/100</span>'
+        f'<div class="relevance-track"><div class="relevance-fill" style="width:{card.relevance}%"></div></div>'
+        f'<span style="color: var(--hl-muted); font-size: 12px;">{card.angle.replace("_", " ")}</span>'
+        f"</div>"
         f"<h3>{title_html}</h3>"
         f'<div class="subject">{_e(card.subject_line)}</div>'
         f'<div class="pitch">{_e(card.pitch_body)}</div>'
-        f'<div class="citations">{citations_html}</div>'
+        f"{citations_section}"
         f"{rejected_html}"
         f"</div>"
     )
