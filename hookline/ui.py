@@ -340,6 +340,24 @@ def _run(client_id: str):
             yield _render_progress(progress.stage, progress.done, progress.total)
 
 
+def _on_page_load(client_id: str):
+    """Bound to app.load(). In replay mode, running automatically on page
+    load is harmless (well under a second) and gives a visitor content
+    immediately with no click needed. In live/record mode it would instead
+    fire an uncontrolled real model call (tens of seconds against Ollama)
+    the instant the page finishes loading -- fine for a casual visitor, but
+    wrong for a live demo/recording where the presenter needs to control
+    exactly when that call starts. So live/record mode shows a neutral
+    prompt instead and waits for an explicit button click."""
+    if config.MODE == "replay":
+        yield from _run(client_id)
+    else:
+        yield (
+            '<div class="run-counter">Click "Generate hook board" to run a live model call '
+            "against this client.</div>"
+        )
+
+
 def _render_demo_note(note: str) -> str:
     return (
         f'<div class="empty-state">'
@@ -402,7 +420,7 @@ def build_app() -> gr.Blocks:
         demo_output = gr.HTML()
 
         run_btn.click(fn=_run, inputs=[client_dropdown], outputs=[output])
-        app.load(fn=_run, inputs=[client_dropdown], outputs=[output])
+        app.load(fn=_on_page_load, inputs=[client_dropdown], outputs=[output])
         demo_btn.click(fn=_run_guardrail_demo, inputs=[client_dropdown], outputs=[demo_output])
 
     return app
