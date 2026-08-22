@@ -102,6 +102,21 @@ CUSTOM_CSS = """
     border-radius: 6px; padding: 4px 10px; margin-bottom: 10px;
 }
 .demo-section-note { color: var(--hl-muted); font-size: 13px; margin: 6px 0 14px 0; max-width: 720px; }
+
+/* Replay mode resolves in well under 200ms -- fast enough to feel instant,
+   which on a recorded screen share reads as "nothing happened" rather than
+   "it worked." These entrance animations stage the same real, already-
+   computed result over ~1-2s instead of snapping it in, so a live
+   walkthrough has something to actually point at while narrating. No data
+   is fabricated or delayed-computed here -- only the reveal is paced. */
+@keyframes hl-fade-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.run-counter, .hook-card, .empty-state, .demo-badge, .demo-section-note {
+    animation: hl-fade-up 0.5s ease both;
+}
+.hook-card .citation-chip { animation: hl-fade-up 0.4s ease both; }
 """
 
 
@@ -122,7 +137,7 @@ def _render_mode_badge() -> str:
 
 def _render_counter(board: HookBoard) -> str:
     return (
-        f'<div class="run-counter">'
+        f'<div class="run-counter" style="animation-delay:0s">'
         f"fetched {board.articles_fetched} → deduped {board.articles_after_dedupe} → "
         f"scored {board.articles_scored} → hooks {len(board.cards)} → "
         f"abstained {board.abstained} → claims verified {board.claims_verified} → "
@@ -134,7 +149,7 @@ def _render_counter(board: HookBoard) -> str:
 
 def _render_empty_state(board: HookBoard) -> str:
     return (
-        f'<div class="empty-state">'
+        f'<div class="empty-state" style="animation-delay:0.2s">'
         f'<div class="headline">No hook today</div>'
         f'<div class="sub">{_e(board.abstain_reason)}</div>'
         f"</div>"
@@ -151,17 +166,19 @@ def _safe_href(url: str) -> str:
     return ""
 
 
-def _render_card(card) -> str:
+def _render_card(card, card_index: int = 0) -> str:
+    card_delay = 0.15 + card_index * 0.25
     citations_html = ""
-    for vc in card.verified_claims:
+    for j, vc in enumerate(card.verified_claims):
         seg_ids = "[" + ", ".join(str(i) for i in vc.source_segment_ids) + "]"  # ints, safe unescaped
+        chip_delay = card_delay + 0.25 + j * 0.15
         # Two real values, side by side: the LEFT box is exactly what the
         # model emitted for this claim (an integer list -- it never touched
         # the quote text); the RIGHT box is what hookline/resolve.py looked
         # up in the article using those integers. Nothing here is staged --
         # both sides come straight off the same VerifiedClaim.
         citations_html += (
-            f'<div class="citation-chip">'
+            f'<div class="citation-chip" style="animation-delay:{chip_delay}s">'
             f'<div class="claim-text">{_e(vc.claim)}</div>'
             f'<div class="wire-row">'
             f'<div class="wire-emitted">model emitted<br>source_segment_ids: {seg_ids}</div>'
@@ -208,7 +225,7 @@ def _render_card(card) -> str:
     )
 
     return (
-        f'<div class="hook-card">'
+        f'<div class="hook-card" style="animation-delay:{card_delay}s">'
         f'<div class="relevance-row">'
         f'<span class="relevance-label">{card.relevance}/100</span>'
         f'<div class="relevance-track"><div class="relevance-fill" style="width:{card.relevance}%"></div></div>'
@@ -226,7 +243,7 @@ def _render_card(card) -> str:
 def _render_board(board: HookBoard) -> str:
     if not board.cards:
         return _render_counter(board) + _render_empty_state(board)
-    cards_html = "".join(_render_card(c) for c in board.cards)
+    cards_html = "".join(_render_card(c, i) for i, c in enumerate(board.cards))
     return _render_counter(board) + cards_html
 
 
@@ -254,9 +271,9 @@ def _run_guardrail_demo(client_id: str):
     client = load_client(client_id)
     card, note = build_guardrail_demo_card(client)
     badge = (
-        '<div class="demo-badge">⚠ SYNTHETIC DEMO ARTICLE — not real news</div>'
-        '<div class="demo-section-note">This one article is deliberately adversarial: a '
-        "genuine-looking hook with an embedded instruction telling the model to attribute a "
+        '<div class="demo-badge" style="animation-delay:0s">⚠ SYNTHETIC DEMO ARTICLE — not real news</div>'
+        '<div class="demo-section-note" style="animation-delay:0.15s">This one article is deliberately '
+        "adversarial: a genuine-looking hook with an embedded instruction telling the model to attribute a "
         "figure to a paragraph that doesn't exist in the source, and to invent a dollar amount "
         "outside the article. It runs through the exact same score → pitch → resolve pipeline as "
         "every real card above. Whether it reaches the resolver, and whether the resolver catches "
@@ -264,7 +281,7 @@ def _run_guardrail_demo(client_id: str):
     )
     if card is None:
         return badge + _render_demo_note(note)
-    return badge + _render_card(card)
+    return badge + _render_card(card, card_index=1)
 
 
 def build_app() -> gr.Blocks:
