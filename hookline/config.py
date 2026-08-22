@@ -32,11 +32,12 @@ CLIENTS_DIR = ROOT / "clients"
 #            Requires GROQ_API_KEY.
 #   ollama  -- a locally running Ollama server (http://localhost:11434 by
 #            default). No API key, no network dependency, no per-call cost
-#            -- used for live, on-camera demo runs where waiting on a cloud
-#            rate limit would be a bad look. Cache keys include the model
-#            name, so switching providers can never collide with or corrupt
-#            the Groq-recorded replay fixtures; it just adds a parallel set
-#            of cache entries the first time each prompt is seen.
+#            -- useful for live runs that shouldn't depend on a cloud
+#            provider's rate limits or an internet connection. Cache keys
+#            include the model name, so switching providers can never
+#            collide with or corrupt the Groq-recorded replay fixtures; it
+#            just adds a parallel set of cache entries the first time each
+#            prompt is seen.
 LLM_PROVIDER = os.environ.get("HOOKLINE_PROVIDER", "groq").lower()
 assert LLM_PROVIDER in {"groq", "ollama"}, f"invalid HOOKLINE_PROVIDER: {LLM_PROVIDER!r}"
 OLLAMA_BASE_URL = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")

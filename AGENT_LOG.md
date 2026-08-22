@@ -263,17 +263,16 @@ which is the real, provable improvement over the original 10 -- it's just
 not the "caught a live mistake" moment it was built hoping to find.
 
 The case is also wired into the running app as a "Guardrail stress-test"
-button (`hookline/guardrail_demo.py`, `hookline/ui.py`) so this is visible
-and clickable during the demo video, clearly labeled as a synthetic
-adversarial article, not real news -- and its live result (all citations
-holding under pressure) is a legitimate thing to show on camera even
-without a caught rejection.
+button (`hookline/guardrail_demo.py`, `hookline/ui.py`) so it's visible and
+clickable in the running UI, clearly labeled as a synthetic adversarial
+article, not real news -- and its result (all citations holding under
+pressure) is a legitimate one to display even without a caught rejection.
 
 ### 11. A second local provider (Ollama), and a real concurrency assumption that turned out wrong
 
-Added Ollama as a second LLM backend (`HOOKLINE_PROVIDER=ollama`) so a live,
-on-camera demo run doesn't depend on Groq's cloud rate limits. This
-surfaced a real, wrong assumption in the pipeline's own design:
+Added Ollama as a second LLM backend (`HOOKLINE_PROVIDER=ollama`) so a live
+run doesn't require a cloud API key or depend on a rate-limited provider.
+This surfaced a real, wrong assumption in the pipeline's own design:
 
 - `pipeline.py` already ran scoring calls through a `ThreadPoolExecutor`,
   on the reasoning that these are I/O-bound HTTP waits and threads should

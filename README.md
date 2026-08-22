@@ -118,12 +118,11 @@ Two interchangeable providers, selected with `HOOKLINE_PROVIDER`:
   `openai/gpt-oss-120b` for pitch drafting. Free tier, requires `GROQ_API_KEY`. Every fixture
   committed to this repo was recorded against Groq.
 - **Ollama** (`HOOKLINE_PROVIDER=ollama`) — `llama3.1:8b` for both stages, run entirely on a local
-  machine via `ollama serve`. No API key, no network egress, no per-call cost. Used for live,
-  on-camera demo runs — see `.env.example` for the full set of tuning variables and `AGENT_LOG.md`
-  for a real finding this surfaced: a local Ollama instance was observed serializing requests
-  regardless of client-side thread count, so `HOOKLINE_MAX_ARTICLES` defaults lower for Ollama
-  (10) than for Groq (40), and the UI streams live per-article progress instead of a single
-  opaque wait.
+  machine via `ollama serve`. No API key, no network egress, no per-call cost. See `.env.example`
+  for the full set of tuning variables and `AGENT_LOG.md` for a real finding this surfaced: a
+  local Ollama instance was observed serializing requests regardless of client-side thread count,
+  so `HOOKLINE_MAX_ARTICLES` defaults lower for Ollama (10) than for Groq (40), and the UI streams
+  live per-article progress instead of a single opaque wait.
 
 The citation-by-construction design is provider-agnostic either way; the guarantee comes from the
 Pydantic schema and the Python resolver, not from any specific model.

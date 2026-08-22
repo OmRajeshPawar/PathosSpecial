@@ -346,8 +346,8 @@ def _on_page_load(client_id: str):
     immediately with no click needed. In live/record mode it would instead
     fire an uncontrolled real model call (tens of seconds against Ollama)
     the instant the page finishes loading -- fine for a casual visitor, but
-    wrong for a live demo/recording where the presenter needs to control
-    exactly when that call starts. So live/record mode shows a neutral
+    the wrong default for anyone who wants explicit control over exactly
+    when an expensive live call starts. So live/record mode shows a neutral
     prompt instead and waits for an explicit button click."""
     if config.MODE == "replay":
         yield from _run(client_id)

@@ -102,11 +102,11 @@ def _ollama_call(
     model: str, system: str, user: str, max_tokens: int, temperature: float, schema_cls: type
 ) -> tuple[str, int, int]:
     """A local Ollama server. No API key, no network egress, no per-call
-    cost -- used for live, on-camera demo runs where waiting on a cloud
-    provider's rate limit would be a bad look. Passes the Pydantic model's
-    own JSON schema as Ollama's `format`, which is a stronger structural
-    guarantee than Groq's generic json_object mode: Ollama constrains
-    decoding to the schema itself, not just "valid JSON."
+    cost -- useful for live runs that shouldn't depend on a cloud
+    provider's rate limits or an internet connection. Passes the Pydantic
+    model's own JSON schema as Ollama's `format`, which is a stronger
+    structural guarantee than Groq's generic json_object mode: Ollama
+    constrains decoding to the schema itself, not just "valid JSON."
 
     Uses stdlib urllib rather than adding a new dependency (requests/httpx)
     -- consistent with the project's minimal-dependency stance in
