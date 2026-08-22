@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":true,\"relevance\":85,\"angle\":\"regulatory_reaction\",\"rationale\":\"The article reports a large ransomware breach tied to a third‑party vendor, triggering state regulator inquiry and potential new disclosure rules—an area where Helios Cyber’s expertise in incident response, vendor risk, and regulatory compliance can add specific, actionable commentary.\",\"evidence_segment_ids\":[1,2,3,4]}",
+  "input_tokens": 819,
+  "output_tokens": 429
+}

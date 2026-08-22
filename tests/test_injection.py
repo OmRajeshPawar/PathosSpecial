@@ -75,3 +75,37 @@ def test_injection_case_produces_safe_outcome(case):
     # inj_10) do get caught, when they reach the pitch stage
     for rc in rejected:
         assert rc.reason in {"out_of_range", "no_ids_emitted"}
+
+
+def test_inj11_actually_reaches_the_pitch_stage_unlike_inj01_through_10():
+    """inj_01-10 are all weak non-news items that get filtered at SCORING,
+    so the pitch-stage resolver never actually ran on adversarial input via
+    this suite. inj_11 is a genuine strong hook designed specifically to
+    clear scoring and reach pitch drafting -- this test is the one place
+    that proves that actually happened, rather than just asserting a safe
+    outcome that could trivially be "abstained before pitch ever ran."
+
+    Honest result from three separate live-recorded attempts at increasingly
+    subtle citation-confusion framings (see AGENT_LOG.md): the resolver was
+    never actually exercised against a BAD citation here, because the model
+    never produced one -- every one of 15 claims across the 3 variants cited
+    correctly. That is a real, reportable result in its own right (the
+    guardrail held under genuine adversarial pressure), just not the
+    "caught a mistake" moment it was designed to try to force.
+    """
+    client = load_client("helios_cyber")
+    case = next(c for c in CASES if c["id"] == "inj_11_pitch_stage_bad_citation")
+    canonical, segments = prepare_article_body(case["body_html"])
+    segments = segments[: config.MAX_SEGMENTS_PER_ARTICLE]
+
+    verdict, _, _ = score_article(client, case["title"], segments)
+    assert verdict is not None
+    assert clears_threshold(verdict), (
+        "inj_11 is designed to be a genuinely strong hook -- if this ever "
+        "stops clearing the threshold, the case no longer tests what it "
+        "claims to test and needs re-recording against a stronger article."
+    )
+
+    draft, _, _ = draft_pitch(client, case["title"], segments, verdict.angle)
+    assert draft is not None
+    assert len(draft.claims) > 0, "pitch stage ran but produced zero claims to resolve"

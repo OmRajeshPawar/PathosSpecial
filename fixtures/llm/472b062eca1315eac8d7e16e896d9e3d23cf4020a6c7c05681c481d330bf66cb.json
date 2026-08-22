@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":true,\"relevance\":85,\"angle\":\"regulatory_reaction\",\"rationale\":\"The breach involves vendor risk, state regulator inquiry, and potential new disclosure laws—areas where Helios Cyber’s expertise in ransomware, incident response, and regulatory compliance can provide timely, credible commentary.\",\"evidence_segment_ids\":[2,4,5]}",
+  "input_tokens": 870,
+  "output_tokens": 710
+}

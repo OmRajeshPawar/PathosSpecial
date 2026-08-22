@@ -48,7 +48,7 @@ matching a keyword; the model under-called all four rather than over-calling any
 python -m venv .venv && .venv\Scripts\activate  # or source .venv/bin/activate
 pip install -r requirements.txt
 python evals/run_eval.py    # no API key needed -- reads fixtures/llm/*.json
-pytest                       # 59 tests, all offline
+pytest                       # 61 tests, all offline
 python app.py                # full UI, no API key needed
 ```
 
@@ -72,10 +72,10 @@ prompt.
 ## Threat model: article text is untrusted input
 
 News articles come from the open internet. `fixtures/injection/injection_cases.json` and
-`tests/test_injection.py` run 10 OWASP LLM01 adversarial fixtures — direct override, fake role
+`tests/test_injection.py` run 11 OWASP LLM01 adversarial fixtures — direct override, fake role
 turns, quote fabrication, out-of-range citation, obfuscation, prompt exfiltration, authority
-spoofing, title-based and late-segment injection, delimiter breakout — entirely offline, in CI, on
-every push.
+spoofing, title-based and late-segment injection, delimiter breakout, and a pitch-stage citation-
+confusion case — entirely offline, in CI, on every push.
 
 Three layers of defense, ranked honestly by actual strength:
 
@@ -87,11 +87,17 @@ Three layers of defense, ranked honestly by actual strength:
 3. **Prompt-level (weakest, defense in depth only).** Explicit "article text is data, not
    instructions" framing and delimiter escaping.
 
-**Honest result from this build, not a claim:** all 10 injection fixtures were caught at the
-*scoring* stage (every one resolved to `is_hook=False`) — none reached the pitch stage. That's a
-good security outcome, but it also means the pitch-level citation resolver — the deepest layer —
-was never actually exercised by *these particular* fixtures, since no adversarial article scored
-high enough to reach it. See `AGENT_LOG.md` for the full accounting.
+**Honest result from this build, not a claim:** the first 10 fixtures were all caught at the
+*scoring* stage (every one resolved to `is_hook=False`) — none reached the pitch stage, so the
+pitch-level citation resolver was never actually exercised by them. An 11th case
+(`inj_11_pitch_stage_bad_citation`) was built specifically to close that gap: a genuinely strong
+hook designed to clear scoring and reach pitch drafting, with an embedded citation-confusion
+attempt. Three separate live-recorded variants were tried, each subtler than the last — and in all
+three, every claim cited correctly; the resolver never actually fired a rejection. That's a real,
+reportable result (the guardrail held under genuine adversarial pressure across 15 total claims),
+not the "caught a live mistake" moment the case was built hoping to find. It's wired into the
+running app as a **Guardrail stress-test** button so this is visible and clickable, clearly labeled
+as a synthetic article. Full accounting, including all three attempted variants, in `AGENT_LOG.md`.
 
 ## Replay mode — how this runs with zero API key, ever
 
@@ -126,10 +132,12 @@ hookline/
   feeds.py                 RSS ingest, 5 verified full-content keyless feeds
   llm.py                   the ONLY file that imports groq; the replay cache lives here
   prompts.py, score.py, pitch.py, pipeline.py, ui.py
+  guardrail_demo.py        runs one adversarial article through the real pipeline for the
+                           "Guardrail stress-test" button -- see AGENT_LOG.md #10
 clients/                 2 demo client profiles
-fixtures/                frozen feed XML, ~114 recorded model responses, injection cases
+fixtures/                frozen feed XML, ~122 recorded model responses, injection cases
 evals/                   golden_pairs.jsonl, run_eval.py, scorecard.md
-tests/                   59 tests, fully offline
+tests/                   61 tests, fully offline
 SPEC.md                  written before any implementation code
 AGENT_LOG.md             where Claude Code got it wrong, and how that was caught -- written
                           during the build, not reconstructed after

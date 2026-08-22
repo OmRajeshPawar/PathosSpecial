@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":true,\"relevance\":85,\"angle\":\"regulatory_reaction\",\"rationale\":\"The breach involves ransomware, vendor risk, and a state regulator inquiry, all within Helios Cyber’s expertise. Amara Nkosi can provide credible commentary on incident response and regulatory implications, making this a clear newsjacking opportunity.\",\"evidence_segment_ids\":[1,2,4]}",
+  "input_tokens": 864,
+  "output_tokens": 513
+}

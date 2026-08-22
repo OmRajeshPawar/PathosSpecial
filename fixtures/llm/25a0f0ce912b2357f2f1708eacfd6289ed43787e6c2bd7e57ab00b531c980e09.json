@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"regulatory_reaction\",\"rationale\":\"The article focuses on a healthcare ransomware breach and regulatory inquiry, with no reference to freight, shipping, or supply‑chain disruptions. Northwind’s expertise is in logistics and warehouse tech, not hospital cyber‑security, so there is no credible angle for Daniel Osei.\",\"evidence_segment_ids\":[1,2,3,4,5]}",
+  "input_tokens": 868,
+  "output_tokens": 617
+}

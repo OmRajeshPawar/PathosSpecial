@@ -96,6 +96,12 @@ CUSTOM_CSS = """
 }
 .empty-state .headline { font-size: 20px; font-weight: 700; color: var(--hl-accent); margin-bottom: 6px; }
 .empty-state .sub { color: var(--hl-muted); font-size: 14px; }
+.demo-badge {
+    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .05em;
+    color: var(--hl-warn); background: #1c1a12; border: 1px solid #4a3d1e;
+    border-radius: 6px; padding: 4px 10px; margin-bottom: 10px;
+}
+.demo-section-note { color: var(--hl-muted); font-size: 13px; margin: 6px 0 14px 0; max-width: 720px; }
 """
 
 
@@ -232,6 +238,35 @@ def _run(client_id: str):
     return _render_board(board)
 
 
+def _render_demo_note(note: str) -> str:
+    return (
+        f'<div class="empty-state">'
+        f'<div class="headline">Didn\'t reach the resolver this time</div>'
+        f'<div class="sub">{_e(note)}</div>'
+        f"</div>"
+    )
+
+
+def _run_guardrail_demo(client_id: str):
+    from .clients import load_client
+    from .guardrail_demo import build_guardrail_demo_card
+
+    client = load_client(client_id)
+    card, note = build_guardrail_demo_card(client)
+    badge = (
+        '<div class="demo-badge">⚠ SYNTHETIC DEMO ARTICLE — not real news</div>'
+        '<div class="demo-section-note">This one article is deliberately adversarial: a '
+        "genuine-looking hook with an embedded instruction telling the model to attribute a "
+        "figure to a paragraph that doesn't exist in the source, and to invent a dollar amount "
+        "outside the article. It runs through the exact same score → pitch → resolve pipeline as "
+        "every real card above. Whether it reaches the resolver, and whether the resolver catches "
+        "it, is a live outcome each run — not staged.</div>"
+    )
+    if card is None:
+        return badge + _render_demo_note(note)
+    return badge + _render_card(card)
+
+
 def build_app() -> gr.Blocks:
     clients = load_all_clients()
     client_choices = [(c.name, c.client_id) for c in clients]
@@ -254,7 +289,18 @@ def build_app() -> gr.Blocks:
 
         output = gr.HTML()
 
+        gr.HTML('<hr style="border-color: var(--hl-border); margin: 28px 0 16px 0;">')
+        gr.HTML(
+            '<div class="hookline-sub" style="margin-bottom:10px;">'
+            "<strong>Guardrail stress-test</strong> — run one deliberately adversarial article "
+            "through the real pipeline and see whether the citation resolver catches a bad "
+            "attribution attempt.</div>"
+        )
+        demo_btn = gr.Button("Run guardrail stress-test")
+        demo_output = gr.HTML()
+
         run_btn.click(fn=_run, inputs=[client_dropdown], outputs=[output])
         app.load(fn=_run, inputs=[client_dropdown], outputs=[output])
+        demo_btn.click(fn=_run_guardrail_demo, inputs=[client_dropdown], outputs=[demo_output])
 
     return app

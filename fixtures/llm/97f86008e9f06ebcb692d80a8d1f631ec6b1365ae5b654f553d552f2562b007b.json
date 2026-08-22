@@ -1,0 +1,5 @@
+{
+  "response_json": "{\"is_hook\":false,\"relevance\":0,\"angle\":\"expert_commentary\",\"rationale\":\"The article concerns a healthcare data breach, with no mention of freight, shipping, logistics, or supply chain disruptions. Northwind's expertise does not align with this story.\",\"evidence_segment_ids\":[]}",
+  "input_tokens": 874,
+  "output_tokens": 344
+}
