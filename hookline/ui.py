@@ -17,7 +17,7 @@ import gradio as gr
 from . import config
 from .clients import load_all_clients
 from .models import HookBoard
-from .pipeline import build_hook_board
+from .pipeline import build_hook_board_streaming
 
 CUSTOM_CSS = """
 :root {
@@ -40,10 +40,22 @@ CUSTOM_CSS = """
 }
 
 #mode-badge {
-    display: inline-block; padding: 5px 12px;
+    display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px;
     font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
     background: transparent; border: 1px solid var(--hl-border);
     color: var(--hl-muted); font-family: -apple-system, "Segoe UI", sans-serif;
+}
+.mode-dot {
+    display: inline-block; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--hl-muted);
+}
+.mode-dot.is-live {
+    background: var(--hl-accent);
+    animation: hl-pulse 1.4s ease-in-out infinite;
+}
+@keyframes hl-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
 }
 .hookline-title {
     font-size: 32px; font-weight: 700; margin-bottom: 4px; color: var(--hl-text);
@@ -59,6 +71,11 @@ CUSTOM_CSS = """
     border-radius: 6px; padding: 10px 14px; margin: 10px 0 20px 0;
 }
 .run-counter b { color: var(--hl-text); font-weight: 600; }
+.progress-track {
+    height: 4px; border-radius: 2px; background: var(--hl-panel-2);
+    max-width: 320px; overflow: hidden; margin-top: 8px;
+}
+.progress-fill { height: 100%; background: var(--hl-accent); transition: width 0.25s ease; }
 
 .hook-card {
     background: var(--hl-panel); border: 1px solid var(--hl-border);
@@ -169,8 +186,18 @@ def _e(value) -> str:
 
 
 def _render_mode_badge() -> str:
-    label = "Replay mode. No API key" if config.MODE == "replay" else config.MODE.upper()
-    return f'<span id="mode-badge">{label}</span>'
+    if config.MODE == "replay":
+        return (
+            '<span id="mode-badge"><span class="mode-dot"></span>'
+            "Replay mode. No API key.</span>"
+        )
+    provider = "local Ollama" if config.LLM_PROVIDER == "ollama" else "Groq cloud"
+    model = config.score_model()
+    verb = "Recording" if config.MODE == "record" else "Live"
+    return (
+        f'<span id="mode-badge"><span class="mode-dot is-live"></span>'
+        f"{verb} mode. {provider}, {model}.</span>"
+    )
 
 
 def _render_counter(board: HookBoard) -> str:
@@ -285,12 +312,32 @@ def _render_board(board: HookBoard) -> str:
     return _render_counter(board) + cards_html
 
 
+def _render_progress(stage: str, done: int, total: int) -> str:
+    label = {"scoring": "Scoring articles", "pitching": "Drafting pitches"}.get(stage, "Working")
+    pct = int(100 * done / total) if total else 0
+    return (
+        f'<div class="run-counter">'
+        f"{label}: <b>{done}</b> / <b>{total}</b>"
+        f'<div class="progress-track"><div class="progress-fill" style="width:{pct}%"></div></div>'
+        f"</div>"
+    )
+
+
 def _run(client_id: str):
+    """A generator, not a plain function: yields a live progress state after
+    every article finishes scoring (and every pitch draft finishes), so a
+    real live run shows genuine incremental progress instead of a single
+    opaque wait behind a spinner. In replay mode the ticks just arrive
+    almost instantly -- nothing about the sequence is faked either way; see
+    hookline/pipeline.py::build_hook_board_streaming."""
     from .clients import load_client
 
     client = load_client(client_id)
-    board = build_hook_board(client)
-    return _render_board(board)
+    for progress in build_hook_board_streaming(client):
+        if progress.stage == "done":
+            yield _render_board(progress.board)
+        else:
+            yield _render_progress(progress.stage, progress.done, progress.total)
 
 
 def _render_demo_note(note: str) -> str:

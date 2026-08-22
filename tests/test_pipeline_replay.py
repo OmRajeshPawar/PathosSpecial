@@ -31,11 +31,39 @@ def test_pipeline_runs_fully_offline_with_no_api_key():
 
 
 def test_pipeline_accounting_invariant_holds():
-    """Every deduped article ends up in exactly one bucket: a rendered card,
-    or counted as abstained. Nothing should silently vanish."""
+    """Every article actually SCORED ends up in exactly one bucket: a
+    rendered card, or counted as abstained. Nothing should silently vanish.
+
+    Deliberately checked against articles_scored, not articles_after_dedupe
+    -- see config.MAX_ARTICLES_PER_BOARD. In this fixture set (38 articles,
+    well under the 40 cap) the two numbers happen to be equal, but the
+    invariant that actually always holds is against the scored count."""
     client = load_client("helios_cyber")
     board = build_hook_board(client, articles=_articles())
-    assert len(board.cards) + board.abstained == board.articles_after_dedupe
+    assert len(board.cards) + board.abstained == board.articles_scored
+
+
+def test_articles_per_board_cap_limits_what_gets_scored():
+    """With the cap temporarily lowered below the real (deduped) article
+    count, articles_scored must shrink to the cap while articles_after_dedupe
+    still reports the TRUE, uncapped count -- the cap only ever slices what
+    actually gets scored (the first N, cheaply, before any model call), it
+    never lies about how many real deduped articles existed. The capped-out
+    articles are never scored at all here, so this stays offline: only the
+    first 5 (already among the recorded fixtures) ever hit score_article."""
+    import hookline.config as config_module
+
+    client = load_client("helios_cyber")
+    articles = _articles()  # 40 raw, dedupes to 38
+    original_cap = config_module.MAX_ARTICLES_PER_BOARD
+    try:
+        config_module.MAX_ARTICLES_PER_BOARD = 5
+        board = build_hook_board(client, articles=articles)
+        assert board.articles_scored == 5
+        assert board.articles_after_dedupe > 5
+        assert len(board.cards) + board.abstained == board.articles_scored
+    finally:
+        config_module.MAX_ARTICLES_PER_BOARD = original_cap
 
 
 def test_pipeline_dedupes_cross_posted_articles():

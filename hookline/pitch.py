@@ -15,11 +15,11 @@ def draft_pitch(
     user = build_pitch_prompt(client, title, segments, angle)
     try:
         draft, in_tok, out_tok = call_json(
-            config.PITCH_MODEL,
+            config.pitch_model(),
             PITCH_SYSTEM,
             user,
             PitchDraft,
-            max_tokens=config.MAX_TOKENS_PITCH,
+            max_tokens=config.max_tokens_pitch(),
         )
     except LlmValidationError:
         return None, 0, 0

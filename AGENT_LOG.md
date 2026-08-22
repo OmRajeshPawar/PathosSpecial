@@ -269,17 +269,54 @@ adversarial article, not real news -- and its live result (all citations
 holding under pressure) is a legitimate thing to show on camera even
 without a caught rejection.
 
+### 11. A second local provider (Ollama), and a real concurrency assumption that turned out wrong
+
+Added Ollama as a second LLM backend (`HOOKLINE_PROVIDER=ollama`) so a live,
+on-camera demo run doesn't depend on Groq's cloud rate limits. This
+surfaced a real, wrong assumption in the pipeline's own design:
+
+- `pipeline.py` already ran scoring calls through a `ThreadPoolExecutor`,
+  on the reasoning that these are I/O-bound HTTP waits and threads should
+  parallelize them. That's true for Groq. It is not true for a local
+  Ollama instance on ordinary hardware: four genuinely concurrent trivial
+  requests took 12.7s wall-clock, versus roughly 3s for one request alone
+  -- Ollama was serializing them regardless of how many were dispatched
+  at once, almost certainly single-GPU/single-model-instance behavior.
+  Client-side threading cannot fix server-side serialization; the fix had
+  to be a smaller article cap for Ollama specifically
+  (`config.MAX_ARTICLES_PER_BOARD` now defaults to 10 for Ollama, 40 for
+  Groq), not more parallelism.
+- Separately, tried using a smaller model (`gemma:2b`) for scoring to cut
+  per-call latency, on the assumption that a smaller model would simply be
+  faster. It was much slower on the first call: 53.7s, because Ollama had
+  to unload the already-loaded `llama3.1:8b` and cold-load `gemma:2b`
+  first. Reverted to one model for both scoring and pitch drafting
+  (`llama3.1:8b` for both) specifically to avoid ever triggering a model
+  swap mid-run.
+- The real user-facing fix wasn't speed at all -- it was honesty about
+  the wait. Rather than trying to force a live run to feel instant, the UI
+  now streams genuine per-article progress (`pipeline.py`'s
+  `build_hook_board_streaming`, a generator yielding a tick after every
+  completed scoring/pitch call) instead of a single opaque spinner. A
+  ~30-60s live run with a real incrementing "Scoring articles: 4/10"
+  counter is a better and more honest representation of what's actually
+  happening than either a fake progress animation or silence.
+
 ## Summary
 
-Seven real, specific mistakes across the build, each caught before the next
-step compounded it: a rejected initial RSS feed set (checked before writing
-any pipeline code, not after), two wrong test expectations (caught by
-running tests immediately, not batched), a real cross-posting duplicate the
-first dedupe test didn't anticipate, a full provider swap forced mid-build
-by missing credentials, two Groq-specific integration bugs (wrong model
-names, `max_tokens` too low for a reasoning model), and a rate-limit stall
-that looked like a hang until the driver script was rewritten to show
-progress instead of running silently. None of these were hidden or smoothed
-over in the final code or in this log -- the citation resolver, the abstain
-path, and the honest scorecard numbers are the actual deliverable; the rest
-is how getting there really went.
+Eleven real, specific mistakes across the build, each caught before the
+next step compounded it: a rejected initial RSS feed set (checked before
+writing any pipeline code, not after), two wrong test expectations (caught
+by running tests immediately, not batched), a real cross-posting duplicate
+the first dedupe test didn't anticipate, a full provider swap forced
+mid-build by missing credentials, two Groq-specific integration bugs (wrong
+model names, `max_tokens` too low for a reasoning model), a rate-limit
+stall that looked like a hang until the driver script was rewritten to show
+progress instead of running silently, an XSS gap found only on a direct
+"are you sure this is done" review, a main orchestration function with zero
+direct test coverage until the same review pass, and a wrong assumption
+that client-side threads would parallelize a local Ollama instance the way
+they do a cloud API. None of these were hidden or smoothed over in the
+final code or in this log -- the citation resolver, the abstain path, and
+the honest scorecard numbers are the actual deliverable; the rest is how
+getting there really went.

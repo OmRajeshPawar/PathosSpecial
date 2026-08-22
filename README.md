@@ -109,14 +109,24 @@ the full injection gate, deterministically, offline, for free.
 ```
 HOOKLINE_MODE=replay   # default. read-only from fixtures, no key needed, hard error on cache miss.
 HOOKLINE_MODE=record   # make live calls AND write fixtures. used once, locally, to build the set.
-HOOKLINE_MODE=live     # make live calls, no writes. requires GROQ_API_KEY.
+HOOKLINE_MODE=live     # make live calls, no writes.
 ```
 
-Model provider is [Groq](https://console.groq.com) (`openai/gpt-oss-20b` for scoring,
-`openai/gpt-oss-120b` for pitch drafting) — a free-tier, OpenAI-compatible API, chosen specifically
-so this submission requires no paid key from anyone. The citation-by-construction design is
-provider-agnostic; the guarantee comes from the Pydantic schema and the Python resolver, not from
-any specific model.
+Two interchangeable providers, selected with `HOOKLINE_PROVIDER`:
+
+- **Groq** (default, `HOOKLINE_PROVIDER=groq`) — `openai/gpt-oss-20b` for scoring,
+  `openai/gpt-oss-120b` for pitch drafting. Free tier, requires `GROQ_API_KEY`. Every fixture
+  committed to this repo was recorded against Groq.
+- **Ollama** (`HOOKLINE_PROVIDER=ollama`) — `llama3.1:8b` for both stages, run entirely on a local
+  machine via `ollama serve`. No API key, no network egress, no per-call cost. Used for live,
+  on-camera demo runs — see `.env.example` for the full set of tuning variables and `AGENT_LOG.md`
+  for a real finding this surfaced: a local Ollama instance was observed serializing requests
+  regardless of client-side thread count, so `HOOKLINE_MAX_ARTICLES` defaults lower for Ollama
+  (10) than for Groq (40), and the UI streams live per-article progress instead of a single
+  opaque wait.
+
+The citation-by-construction design is provider-agnostic either way; the guarantee comes from the
+Pydantic schema and the Python resolver, not from any specific model.
 
 ## What's actually in the repo
 

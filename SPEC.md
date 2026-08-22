@@ -100,12 +100,15 @@ Every LLM call is content-addressed and cached to `fixtures/llm/<sha256>.json`. 
   loudly rather than silently serving stale fixtures.
 
 `record` mode makes live calls and writes fixtures (used once, locally, to build the fixture set).
-`live` mode makes live calls without writing. The model provider is Groq (OpenAI-compatible API,
-free tier, `openai/gpt-oss-20b` for scoring / `openai/gpt-oss-120b` for pitch drafting) — chosen
-so this submission requires no paid API key from a reviewer at all. The key, when used at all, is
-supplied only as an environment variable / HF Space secret — never committed, never logged. The
-citation-by-construction design is provider-agnostic: the guarantee comes from the Pydantic output
-schema and the Python-side resolver, not from any specific model.
+`live` mode makes live calls without writing. Two interchangeable providers, selected via
+`HOOKLINE_PROVIDER`: Groq (default, OpenAI-compatible API, free tier, `openai/gpt-oss-20b` for
+scoring / `openai/gpt-oss-120b` for pitch drafting — chosen so this submission requires no paid
+API key from a reviewer at all) and Ollama (`llama3.1:8b` for both stages, run entirely locally —
+no key, no network, used for live demo runs; see AGENT_LOG.md for why a smaller article cap and
+streamed progress were needed to make that practical on ordinary hardware). Any key, when used at
+all, is supplied only as an environment variable / HF Space secret — never committed, never
+logged. The citation-by-construction design is provider-agnostic: the guarantee comes from the
+Pydantic output schema and the Python-side resolver, not from any specific model.
 
 ## Success criteria for this submission
 

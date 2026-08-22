@@ -17,11 +17,11 @@ def score_article(
     user = build_score_prompt(client, title, segments)
     try:
         verdict, in_tok, out_tok = call_json(
-            config.SCORE_MODEL,
+            config.score_model(),
             SCORE_SYSTEM,
             user,
             HookVerdict,
-            max_tokens=config.MAX_TOKENS_SCORE,
+            max_tokens=config.max_tokens_score(),
         )
     except LlmValidationError:
         return None, 0, 0
