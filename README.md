@@ -48,7 +48,7 @@ matching a keyword; the model under-called all four rather than over-calling any
 python -m venv .venv && .venv\Scripts\activate  # or source .venv/bin/activate
 pip install -r requirements.txt
 python evals/run_eval.py    # no API key needed -- reads fixtures/llm/*.json
-pytest                       # 61 tests, all offline
+pytest                       # 62 tests, all offline
 python app.py                # full UI, no API key needed
 ```
 
@@ -146,7 +146,7 @@ hookline/
 clients/                 2 demo client profiles
 fixtures/                frozen feed XML, ~122 recorded model responses, injection cases
 evals/                   golden_pairs.jsonl, run_eval.py, scorecard.md
-tests/                   61 tests, fully offline
+tests/                   62 tests, fully offline
 SPEC.md                  written before any implementation code
 AGENT_LOG.md             where Claude Code got it wrong, and how that was caught -- written
                           during the build, not reconstructed after
