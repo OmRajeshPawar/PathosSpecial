@@ -87,7 +87,7 @@ Three layers of defense, in decreasing order of actual strength (stated honestly
    instructions" framing and delimiter escaping. Some vectors (in-body override, authority spoof)
    rely partly on this layer and are the ones worth continued red-teaming.
 
-A fixed adversarial fixture suite (10 cases) is run in CI on every push, offline, no API key.
+A fixed adversarial fixture suite (11 cases) is run in CI on every push, offline, no API key.
 
 ## Replay mode (how this is evaluated with zero secrets and zero API cost)
 

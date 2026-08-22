@@ -154,10 +154,12 @@ scraping was ruled out (scope, SSRF surface, robots.txt). Full accounting in `AG
 ## Deploying to Hugging Face Spaces
 
 1. Create a new Space (SDK: Gradio) at huggingface.co/new-space.
-2. Push this repo to it (`git remote add hf <space-url> && git push hf master`) — the frontmatter
+2. Push this repo to it (`git remote add hf <space-url> && git push hf main`) — the frontmatter
    at the top of this README configures the Space automatically.
-3. Optional: add `GROQ_API_KEY` as a Space secret to enable a live-mode toggle. Not required —
-   the Space works fully in replay mode with no key at all.
+3. Optional: add `GROQ_API_KEY` as a Space secret and set `HOOKLINE_MODE=live` in the Space's
+   environment variables to make live calls instead of replaying cached ones. Not required —
+   the Space works fully in replay mode with no key at all. There is no in-app toggle; the mode is
+   set once per deployment via that environment variable.
 
 ## What this is not
 
