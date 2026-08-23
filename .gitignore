@@ -16,3 +16,12 @@ build/
 Thumbs.db
 gradio_cached_examples/
 flagged/
+
+# Local, one-off developer tooling -- not part of the shipped app, kept on
+# disk for reproducibility but not published. See AGENT_LOG.md/README.md
+# for what each one did; the fixtures they produced are still committed.
+scripts_trim_feeds.py
+scripts_*.py
+notes.md
+NOTES.md
+scratch_*.py
