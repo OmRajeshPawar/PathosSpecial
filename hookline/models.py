@@ -122,6 +122,22 @@ class HookCard(BaseModel):
     citation_integrity: float  # verified / (verified + rejected), 1.0 if none
 
 
+class ClosestMiss(BaseModel):
+    """Shown only in the empty state, only when board.cards is empty. This
+    is deliberately NOT a pitch: it never went through draft_pitch or
+    resolve_claims, so there are no citations to show and none are implied.
+    It's just the highest-scoring article among today's abstains, with the
+    model's own scoring rationale -- the same honest signal a human PR
+    consultant would want when nothing clears the bar: "here's the closest
+    thing, and here's specifically why it didn't make the cut."""
+
+    article_id: str
+    title: str
+    url: str
+    relevance: int
+    rationale: str
+
+
 class HookBoard(BaseModel):
     client_id: str
     generated_at: str
@@ -134,6 +150,7 @@ class HookBoard(BaseModel):
     cost_usd: float
     cards: list[HookCard]  # ranked desc by (relevance, article_id)
     abstain_reason: str | None = None  # populated iff cards == []
+    closest_miss: ClosestMiss | None = None  # populated iff cards == [] and at least one article scored
 
 
 # ─── Client profile ─────────────────────────────────────────────────────

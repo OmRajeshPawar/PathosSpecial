@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from . import config
 from .dedupe import dedupe
 from .feeds import fetch_all_feeds
-from .models import ClientProfile, HookBoard, HookCard, RawArticle
+from .models import ClientProfile, ClosestMiss, HookBoard, HookCard, RawArticle
 from .pitch import draft_pitch
 from .resolve import citation_integrity, render_pitch_body, resolve_claims
 from .score import clears_threshold, score_article
@@ -182,11 +182,32 @@ def build_hook_board_streaming(
     cards.sort(key=lambda c: (-c.relevance, c.article_id))
 
     abstain_reason = None
+    closest_miss = None
     if not cards:
         abstain_reason = (
             f"No genuine hooks in {articles_after_dedupe} articles today "
             f"for {client.name}. Next scan recommended in a few hours."
         )
+        # Surface the single highest-scoring article among today's abstains,
+        # with the model's own scoring rationale -- never a pitch (it never
+        # went through draft_pitch/resolve_claims, so there's nothing to
+        # cite). Ties broken by article_id for the same determinism reason
+        # cards.sort() is. Only articles with a valid verdict are eligible;
+        # a validation-failure abstain (verdict is None) has no relevance
+        # score to rank by.
+        ranked = sorted(
+            (s for s in scored if s.verdict is not None),
+            key=lambda s: (-s.verdict.relevance, s.article.article_id),
+        )
+        if ranked:
+            top = ranked[0]
+            closest_miss = ClosestMiss(
+                article_id=top.article.article_id,
+                title=top.article.title,
+                url=top.article.url,
+                relevance=top.verdict.relevance,
+                rationale=top.verdict.rationale,
+            )
 
     board = HookBoard(
         client_id=client.client_id,
@@ -200,6 +221,7 @@ def build_hook_board_streaming(
         cost_usd=round(total_cost, 6),
         cards=cards,
         abstain_reason=abstain_reason,
+        closest_miss=closest_miss,
     )
     yield BoardProgress("done", articles_scored, articles_scored, board=board)
 

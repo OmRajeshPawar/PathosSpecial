@@ -146,6 +146,21 @@ CUSTOM_CSS = """
 .empty-state .sub {
     color: var(--hl-muted); font-size: 14px; font-family: -apple-system, "Segoe UI", sans-serif;
 }
+.closest-miss {
+    margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--hl-border);
+    font-family: -apple-system, "Segoe UI", sans-serif;
+}
+.closest-miss-label {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--hl-muted);
+    margin-bottom: 6px;
+}
+.closest-miss-title { font-size: 14.5px; font-weight: 600; color: var(--hl-text); }
+.closest-miss-score {
+    font-size: 12px; font-weight: 400; color: var(--hl-muted); margin-left: 6px;
+}
+.closest-miss-rationale {
+    margin-top: 4px; font-size: 13px; color: var(--hl-muted); font-style: italic; line-height: 1.5;
+}
 
 .demo-badge {
     display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .05em;
@@ -212,11 +227,38 @@ def _render_counter(board: HookBoard) -> str:
     )
 
 
+def _render_closest_miss(board: HookBoard) -> str:
+    """Only rendered inside the empty state, only when at least one article
+    was actually scored. Deliberately NOT styled like a hook card -- no
+    citation wiring, no pitch, because none was ever drafted for it. Just
+    the model's own score and reasoning for why this was the closest thing
+    today, still honestly below the bar."""
+    cm = board.closest_miss
+    if cm is None:
+        return ""
+    safe_href = _safe_href(cm.url)
+    title_html = (
+        f'<a href="{safe_href}" target="_blank" rel="noopener noreferrer" '
+        f'style="color: inherit;">{_e(cm.title)}</a>'
+        if safe_href
+        else _e(cm.title)
+    )
+    return (
+        f'<div class="closest-miss">'
+        f'<div class="closest-miss-label">Closest candidate today &mdash; did not clear the bar</div>'
+        f'<div class="closest-miss-title">{title_html} '
+        f'<span class="closest-miss-score">{cm.relevance}/100</span></div>'
+        f'<div class="closest-miss-rationale">{_e(cm.rationale)}</div>'
+        f"</div>"
+    )
+
+
 def _render_empty_state(board: HookBoard) -> str:
     return (
         f'<div class="empty-state" style="animation-delay:0.2s">'
         f'<div class="headline">No hook today</div>'
         f'<div class="sub">{_e(board.abstain_reason)}</div>'
+        f"{_render_closest_miss(board)}"
         f"</div>"
     )
 

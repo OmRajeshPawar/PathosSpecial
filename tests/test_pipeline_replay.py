@@ -23,6 +23,40 @@ def _articles():
     return fetch_all_feeds()
 
 
+def test_closest_miss_populated_when_board_is_empty():
+    """When nothing clears the threshold, the board should surface the
+    single highest-scoring article among the abstains -- never a pitch
+    (no citations were ever resolved for it), just the model's own score
+    and rationale for why it didn't make the cut."""
+    from hookline import config as config_module
+
+    client = load_client("helios_cyber")
+    articles = _articles()
+    # Excludes the one article in this fixture set known to clear the bar
+    # for helios_cyber (the OpenAI-hack story), forcing an empty board so
+    # closest_miss actually gets exercised, without needing new fixtures.
+    non_hook_articles = [a for a in articles if "hack by rogue agent" not in a.title]
+    original_cap = config_module.MAX_ARTICLES_PER_BOARD
+    try:
+        config_module.MAX_ARTICLES_PER_BOARD = len(non_hook_articles)
+        board = build_hook_board(client, articles=non_hook_articles)
+    finally:
+        config_module.MAX_ARTICLES_PER_BOARD = original_cap
+
+    assert board.cards == []
+    assert board.closest_miss is not None
+    assert 0 <= board.closest_miss.relevance < 55  # below HOOK_RELEVANCE_THRESHOLD
+    assert board.closest_miss.title
+    assert board.closest_miss.rationale
+
+
+def test_closest_miss_is_none_when_a_real_hook_exists():
+    client = load_client("helios_cyber")
+    board = build_hook_board(client, articles=_articles())
+    assert len(board.cards) > 0
+    assert board.closest_miss is None
+
+
 def test_pipeline_runs_fully_offline_with_no_api_key():
     client = load_client("helios_cyber")
     board = build_hook_board(client, articles=_articles())
