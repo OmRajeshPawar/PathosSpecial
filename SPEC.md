@@ -12,12 +12,11 @@ article, damages the relationship that the whole business depends on.
 
 Production PR-tech platforms do this at scale — tens of thousands of sources monitored daily,
 hooks identified, drafts generated, then handed to humans who verify and place. This project is a
-**miniature of that same loop**, built to demonstrate one specific engineering discipline: **an AI
-system that cannot fabricate the thing it's citing.**
+**miniature of that same loop**, built around a single hard constraint: **an AI system that
+cannot fabricate the thing it's citing.**
 
-This is not an attempt to compete with a production-scale newsjacking platform. It's a small,
-honest demonstration of verification discipline applied to the exact shape of problem those
-systems solve.
+It's a small, honest demonstration of verification discipline applied to the exact shape of
+problem those systems solve, not an attempt to compete with one.
 
 ## What it does
 
