@@ -6,8 +6,8 @@ build, not reconstructed afterward.
 
 ## Direction
 
-Built through Claude Code in plan mode: researched Pathos Communications'
-actual product (PathosMind's news-hook pipeline, Pressella) before choosing
+Built through Claude Code in plan mode: researched how production PR-tech
+platforms actually run news-hook discovery at scale before choosing
 what to build, wrote SPEC.md before any implementation code, then implemented
 module-by-module with tests alongside the pure-Python core (models, text
 normalization, citation resolution, security) before writing any LLM-calling

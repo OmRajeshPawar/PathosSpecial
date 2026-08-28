@@ -12,9 +12,9 @@ license: mit
 
 # Hookline
 
-Newsjacking, verified — a miniature of the news-hook-discovery loop at the core of
-[Pathos Communications](https://pathoscommunicationsplc.com/)'s PathosMind stack, built to
-demonstrate one specific discipline: **the model cannot fabricate the thing it's citing.**
+Newsjacking, verified — a miniature of the news-hook-discovery loop at the core of how modern PR
+firms use AI to scan the news at scale, built to demonstrate one specific discipline: **the model
+cannot fabricate the thing it's citing.**
 
 Pick a client → the engine reads current news → scores each article as a "hook" (a story the
 client's spokesperson could credibly comment on) → **abstains** when nothing is genuinely
@@ -172,7 +172,8 @@ scraping was ruled out (scope, SSRF surface, robots.txt). Full accounting in `AG
 
 ## What this is not
 
-Not a competitor to PathosMind — Pathos monitors 50,000+ sources at production scale with a
-CRM-integrated, human-verified placement pipeline. This is a miniature of one loop inside that
-system, built to demonstrate verification discipline on a small, honest scope: 5 feeds, 2 clients,
-one screen, and a scorecard that reports the failure rate along with the success rate.
+Not a competitor to a real production newsjacking system — commercial PR platforms monitor
+50,000+ sources at production scale with a CRM-integrated, human-verified placement pipeline.
+This is a miniature of one loop inside that kind of system, built to demonstrate verification
+discipline on a small, honest scope: 5 feeds, 2 clients, one screen, and a scorecard that reports
+the failure rate along with the success rate.

@@ -10,13 +10,14 @@ manually, every day, across dozens of sources. It's slow, and it's easy to over-
 journalist an angle that doesn't actually fit, or a "fact" that isn't actually in the source
 article, damages the relationship that the whole business depends on.
 
-Pathos Communications' own stack (PathosMind) does this at scale — 50,000+ sources monitored
-daily, hooks identified, drafts generated, then handed to humans who verify and place. This
-project is a **miniature of that same loop**, built to demonstrate one specific engineering
-discipline: **an AI system that cannot fabricate the thing it's citing.**
+Production PR-tech platforms do this at scale — tens of thousands of sources monitored daily,
+hooks identified, drafts generated, then handed to humans who verify and place. This project is a
+**miniature of that same loop**, built to demonstrate one specific engineering discipline: **an AI
+system that cannot fabricate the thing it's citing.**
 
-This is not an attempt to compete with PathosMind. It's a small, honest demonstration of
-verification discipline applied to the exact shape of problem their production system solves.
+This is not an attempt to compete with a production-scale newsjacking platform. It's a small,
+honest demonstration of verification discipline applied to the exact shape of problem those
+systems solve.
 
 ## What it does
 
@@ -56,7 +57,8 @@ lines and turns a partial, trust-based guarantee into a total, checkable one.
 - Not a multi-tenant SaaS. Two demo client profiles, static, in the repo.
 - Not scraping full article pages — RSS content only. If a feed's body is a teaser, the feed is
   dropped rather than scraped (scope and SSRF surface both explode otherwise).
-- Not a replacement for PathosMind's actual scale (50k sources) or its human placement step.
+- Not a replacement for a production system's actual scale (tens of thousands of sources) or its
+  human placement step.
 - No login, no persistence, no multi-user state.
 - No live mode required to evaluate this repo — see Replay Mode below.
 
